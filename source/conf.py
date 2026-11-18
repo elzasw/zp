@@ -53,6 +53,12 @@ exclude_patterns = []
 # a list of builtin themes.
 #
 html_theme = 'sphinx_rtd_theme'
+html_theme_options = {
+    # Show the whole tree in the sidebar (not only the current chapter),
+    # with +/- toggles so subchapters of any chapter can be opened.
+    'collapse_navigation': False,
+    'navigation_depth': 3,
+}
 
 # Add any paths that contain custom static files (such as style sheets) here,
 # relative to this directory. They are copied after the builtin static files,
