@@ -42,7 +42,7 @@ html_theme_options = {
     # Show the whole tree in the sidebar (not only the current chapter),
     # with +/- toggles so subchapters of any chapter can be opened.
     'collapse_navigation': False,
-    'navigation_depth': 3,
+    'navigation_depth': 5,
 }
 html_static_path = ['_static']
 # These paths are either relative to html_static_path
