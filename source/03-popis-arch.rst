@@ -39,7 +39,7 @@ Záměrem je sdílení mnoha dílčích informací v rámci komplexního
 archivního popisu. Výsledný celek vzniká propojením popisu archiválií,
 který zpřístupňuje jejich obsah, s informacemi o původcích, které
 dokumentují jejich vývoj a existenci v souvislostech, dále s připojením
-rejstříkových hesel a přístupových bodů, které jsou navázané na popis
+rejstříkových hesel a přístupových bodů, které jsou navázány na popis
 archiválie nebo popis původce a udržovány v podobě archivních
 autoritních záznamů v IS CAM, [2]_ a konečně spojením s detailním
 popisem instituce, která o archiválie pečuje. Přehledně jsou tyto vztahy
@@ -51,8 +51,8 @@ vyjádřeny následujícím schématem:
 Základní principy víceúrovňového popisu
 -------------------------------------------
 
-Obecně lze uvést, že při uplatnění víceúrovňového popisu se archiválie
-popisují jednotně od shora dolů, přičemž se udržuje neustálá vazba
+Obecně lze uvést, že při uplatnění víceúrovňového popisu se archiválie popisují
+jednotně shora dolů, přičemž se udržuje neustálá vazba
 s archivním souborem jako celkem, jehož popis se dále upřesňuje.
 
 Popis od obecného ke specifickému
@@ -60,11 +60,11 @@ Popis od obecného ke specifickému
 
 Archivní soubor se popisuje podle logických celků od celku nejvyššího
 (archivního fondu nebo sbírky) přes podřízené celky nižší (série a nižší
-série, složky a podsložky) až k jednotlivým archiváliím, nebo jejich
-částem (jednotlivosti a části jednotlivostí). Těmto rovinám popisu se
+série, složky a podsložky) až k jednotlivým archiváliím nebo jejich částem
+(jednotlivosti a části jednotlivostí). Těmto rovinám popisu se
 říká úrovně (**viz podrobněji 3.3**). Archiválie (popř. jejich části)
 nebo skupiny archiválií pojímané jako celek, které jsou vyjádřeny
-záznamem v informačním systému archivní pomůcky, se nazývají jednotkami
+záznamem v informačním systému archivního popisu, se nazývají jednotkami
 popisu. Uplatněním tohoto pravidla dochází k postupnému popisování
 archivního souboru, přičemž se informace uváděné na jednotlivých nižších
 úrovních neustále konkretizují, a to v souvislosti s postupným
@@ -98,13 +98,21 @@ konkretizace popisu. Používané úrovně popisu **jsou uvedeny v kapitole
 Neopakování informací
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Popis z vyšších úrovní popisu se automaticky dědí na nižší úrovně, což
+Popis z vyšších úrovní popisu se v uvedených případech dědí na nižší úrovně,
+což
 znamená, že informace uvedené u vyšších jednotek popisu nemusí být znovu
 explicitně opakovány u jednotek nižších. Jejich působnost na nižších
 úrovních je zaručena dědičností. Na nižších úrovních se tak popis
 obohacuje jen o informace, které jsou aktuální pro danou jednotku popisu
 a které nebyly aktuální (společné) pro úroveň vyšší ve smyslu druhého
 pravidla.
+
+Jednotná interpretace datové podoby archivního popisu ve vztahu
+k dědičnosti a způsob přenášení hodnot prvků popisu na nižší úrovně jsou
+řešeny v prostředí pořádacích softwarů. Metody uplatnění dědičnosti,
+technická řešení indexace a zobrazování informací musí být specifikovány
+v příslušné provozní dokumentaci a shodně reprezentovány v exportu dat,
+včetně standardizovaných výměnných datových formátů. [3]_
 
 Úrovně popisu
 -----------------
@@ -124,7 +132,7 @@ Série je jednotka popisu, která vyjadřuje souvislosti mezi skupinami
 archiválií v rámci archivního souboru. Série jsou zpravidla tvořeny buď
 na základě původní spisové manipulace (například podle manipulačního
 období, organizačního členění původce, způsobu shromažďování a správy
-dokumentů) nebo na základě umělého pořádacího schématu, věcné (agendové)
+dokumentů), nebo na základě umělého pořádacího schématu, věcné (agendové)
 souvislosti, formální nebo obsahové příbuznosti. V případě, že si
 vnitřní uspořádání celku vyžaduje další členění, obsahuje každá série
 tolik nižších sérií (2. až n úrovně), kolik je potřeba k vyjádření všech
@@ -140,20 +148,17 @@ prostřednictvím evidenčních jednotek karton, fascikl, digitální archivní
 jednotka (například spisy a typové spisy, korespondence, účty) a soubory
 jednotlivostí (např. soubor fotografií). Pokud jsou věcně související
 archiválie uloženy ve více evidenčních jednotkách (karton, fascikl,
-DAJ), [3]_ nebo pokud je třeba vyjádřit souvislosti mezi částmi jedné
-složky, [4]_ vytvoří se podsložky (1. až n úrovně). Podsložky se tedy
+DAJ) [4]_ nebo pokud je třeba vyjádřit souvislosti mezi částmi jedné
+složky, [5]_ vytvoří se podsložky (1. až n úrovně). Podsložky se tedy
 tvoří z důvodu konkrétní manipulační situace či věcných souvislostí,
 přičemž tato pojetí se mohou v jednom popisu dle potřeby
-kombinovat. [5]_ V případě spisu s částí digitální i analogovou se
+kombinovat. [6]_ V případě spisu s částí digitální i analogovou se
 nemusí tyto podsložky tvořit, pokud jsou archiválie v dané složce
 uloženy v jednom kartonu a jedné digitální archivní jednotce. Minimální
-rozsah složky nebo podsložky tvoří dvě jednotlivosti. Zvláštním případem
-složky je „složka manipulačního seznamu“. Pouze v ní je možné popsat
-více druhů evidenčních jednotek (s výjimkou výše uvedené složky
-obsahující analogovou i digitální část) a její popis nelze prohloubit
-(**viz kapitolu 3.4.1**). V rámci implementace složky v příslušných
+rozsah složky nebo podsložky tvoří dvě jednotlivosti. V rámci
+implementace složky v příslušných
 softwarech je možné určit více typů složek vzhledem k jejich
-specifickému použití. [6]_ Příklady použití složek jsou uvedeny
+specifickému použití. [7]_ Příklady použití složek jsou uvedeny
 **v příloze č. 1**.
 
 Jednotlivost
@@ -163,12 +168,12 @@ Jednotlivost je jednotka popisu, která popisuje archiválie evidované
 prostřednictvím evidenčních (resp. dílčích evidenčních) jednotek. Jedná
 se o listiny (do roku 1850 i po roce 1850), úřední knihy, rukopisy,
 podací protokoly/deníky, indexy, elenchy a repertáře, kartotéky,
-pečetidla, razítka, samostatné pečeti a odlitky pečetí a otisky typářů,
+pečetidla, razítka, samostatné pečetě a odlitky pečetí a otisky typářů,
 mapy, atlasy, technické výkresy, grafické listy, kresby, fotografie na
 papírové podložce, fotografické desky, listové filmy, svitkové filmy,
 kinofilmy, mikrofilmy, mikrofiše, fotoalba, kinematografická díla
 a záznamy, zvuková díla a záznamy, tisky (do roku 1800 a po roce 1800),
-pohlednice, plakáty, cenné papíry, štočky, předměty numismatické povahy,
+pohlednice, plakáty, cenné papíry, štočky, předměty numizmatické povahy,
 předměty faleristické povahy, jiné. Jednotlivosti se v případě potřeby
 dále dělí na části jednotlivosti (1. až n úrovně). Jednotlivostí, resp.
 částí jednotlivosti, jsou rovněž archiválie nebo jejich části na
@@ -178,7 +183,7 @@ série (pokud se v ní nachází spis obsahující právě jediný protokol či
 záznam, stanovy spolku v jediné brožuře, celek korespondence o jediné
 poštovní celině apod.). Jednotlivosti jsou tedy takovými jednotkami
 popisu, jejichž další fyzické dělení na části by zpravidla vedlo
-k narušení jejich integrity. [7]_ Např. jednotlivý dopis, dopisnice,
+k narušení jejich integrity. [8]_ Např. jednotlivý dopis, dopisnice,
 poštovní známka, celistvost, celina, dokument zakládající právní akt
 uvedený v primárním registru, zhostný list, zachovací list, výuční list,
 tovaryšský list, cechovní osvědčení, osobní doklad, diplom, stanovy
@@ -203,55 +208,94 @@ Jednotlivost nebo část jednotlivosti, která je součástí organicky
 vzniklého evidenčního celku a z tohoto důvodu nebyla určena dle pravidel
 evidence Národního archivního dědictví jako samostatná evidenční
 jednotlivina, přestože její povaha by takové určení umožňovala (např.
-tisk, technický výkres či mapa ve spisu, fotografie či předmět
-numismatické povahy vlepené do kroniky apod.), je v případě, že je
+tisk, technický výkres či mapa ve spisu, fotografie či předmět numizmatické
+povahy vlepené do kroniky apod.), je v případě, že je
 popisována jako samostatná jednotka popisu v rámci prohloubení popisu
 daného celku, opatřena stejným popisem a stejnými povinnými prvky popisu
 v kontextu daného typu archivní pomůcky jako v případě jejího vykazování
 jako příslušné evidenční jednotliviny a samostatného popisu na úrovni
 jednotlivost.
 
+Pravidla hierarchie popisu
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
 Úrovně popisu jednotlivost, složka a série se vážou na příslušné vyšší
 úrovně popisu (jednotlivost na složku nebo sérii, složka na sérii, série
 na archivní soubor). Každý archivní soubor obsahuje minimálně jednu
 sérii, a to i v případě, že se skládá z jedné jednotlivosti, resp.
-z jedné evidenční jednotky.
+z jedné evidenční jednotky. Příklady použití jednotlivých úrovní jsou
+uvedeny v kapitole 3.4.
+
+Úrovně popisu nezpracovaných archiválií
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Archivní popis nezpracovaných archiválií může být vyjádřen jednotkami
+popisu dalších typů úrovní, které jsou v rámci tzv. inherentního
+archivního popisu [9]_ přeneseny do příslušného informačního systému.
+Zdrojem těchto úrovní mohou být původní metadata předaná původcem ve
+formátu dle Národního standardu pro elektronické systémy spisové služby,
+která jsou případně doplněna během procesu výběru archiválií.
+
+Příklady možných typů úrovní:
+
+- spisový plán
+- věcná skupina
+- typový spis
+- díl typového spisu
+- součást typového spisu
+- spis
+- dokument
+- komponenta
+
+Způsob mapování původního popisu dle Národního standardu pro elektronické
+systémy spisové služby na inherentní archivní popis v souladu s českým
+profilem standardu EAD3 [10]_ je popsán ve Standardu výměnného formátu
+digitálních archiválií. [11]_
 
 Závazná hloubka popisu a její rozšiřování v rámci archivních pomůcek
 ------------------------------------------------------------------------
+
+Závazná hloubka popisu definovaná u jednotlivých druhů archivních
+pomůcek hraje stejnou úlohu jako dříve používaná inventární jednotka.
+
+Všechny archivní pomůcky k jednomu archivnímu souboru tvoří
+v elektronické podobě jeden kompaktní celek (například jednu databázi).
+Inventář a katalog nebo části těchto pomůcek tak mohou být dle potřeby
+průběžně doplňovány (například z důvodu delimitace, přírůstku apod.)
+a prohlubovány (například z důvodu ochrany archiválií, správních potřeb,
+zvýšené nahlédací agendy, digitalizace apod.). [12]_ Nová jednotka popisu
+se do archivní pomůcky vkládá na místo, kam logicky náleží. Pokud jsou
+všechny příslušné jednotky popisu v inventáři prohloubeny do úrovně
+závazné pro katalog, je inventář nahrazen jako celek katalogem.
+
+Hlubší popis není u kterékoliv z uvedených pomůcek vyloučen.
 
 Manipulační seznam
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
 U manipulačního seznamu je závazná hloubka popisu na úrovni složka.
-Pouze v případě manipulačního seznamu může úroveň složka obsahovat více
-druhů evidenčních jednotek (jedná se o tzv. složku manipulačního
-seznamu, **viz kapitolu 3.3.3**). Popis takové složky nelze dále
-prohlubovat. V případě, že zpracovatel manipulačního seznamu potřebuje
-prohloubit popis pod úroveň složky, nebo pokud je **rozsah archiválií ve
-složce** manipulačního seznamu **větší než jeden karton, jeden DAJ,
-jeden fascikl, nebo jiná takovému množství odpovídající jednotka**
-s přihlédnutím ke způsobu předkládání, kdy popis prohloubit musí,
-postupuje již dle pravidel pro inventář a katalog. Vytvoří pak složky
-samostatně pro každý druh evidenční jednotky, resp. dílčí evidenční
-jednotky. Úroveň jednotlivosti je požadována pouze v případě, že je
-popisována kartotéka, nebo se v sérii nachází pouze jedna jednotlivost
-jednoho druhu evidenční jednotky (v sérii se vyskytuje pouze jeden
-podací deník, jedna kartotéka, jedno fotoalbum apod.).
+V případě, že je rozsah archiválií ve složce **větší než jeden karton,
+jedna DAJ, jeden fascikl nebo jiná takovému množství odpovídající
+jednotka** s přihlédnutím ke způsobu předkládání, je nutné vytvořit
+složky samostatně pro každý druh evidenční jednotky, resp. dílčí
+evidenční jednotky. Úroveň jednotlivosti je požadována pouze v případě,
+že je popisována kartotéka nebo se v sérii nachází pouze jedna
+jednotlivina jednoho druhu evidenční jednotky (v sérii se vyskytuje pouze
+jeden podací deník, jedna kartotéka, jedno fotoalbum apod.).
 
-Inventář (dílčí inventář)
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Inventář
+~~~~~~~~
 
-U inventáře (dílčího inventáře) je závazná hloubka popisu na úrovni
-složka a následujících jednotlivostí, které nesmí být sloučeny do
+U inventáře je závazná hloubka popisu na úrovni složka
+a následujících jednotlivin, které nesmí být sloučeny do
 složek: listiny (do roku 1850 i po roce 1850), úřední knihy, podací
-protokoly/deníky, indexy, elenchy a repertáře, kartotéky, [8]_
+protokoly/deníky, indexy, elenchy a repertáře, kartotéky, [13]_
 pečetidla, mapová díla, atlasy, fotoalba, tisky do roku 1800. Mapové
 dílo se v případě, že fyzicky přesahuje uvedený rozsah **požadovaný
 pravidlem 3.4.1**, rozepisuje na části jednotlivosti (např. na
 jednotlivé mapovnice, kartotéční zásuvky).
 
-Ostatní jednotlivosti lze sloučit do složky (maximální rozsah je 1
+Ostatní jednotliviny lze sloučit do složky (maximální rozsah je 1
 karton, 1 DAJ nebo jiná takovému množství odpovídající jednotka
 s přihlédnutím ke způsobu předkládání).
 
@@ -259,31 +303,7 @@ Katalog
 ~~~~~~~~~~~~~
 
 U katalogu je závazná hloubka popisu na úrovni složka a jednotlivost.
-Jednotlivosti nelze sloučit do složek.
-
-Hlubší popis není u kterékoliv z uvedených pomůcek vyloučen.
-
-Závazná hloubka popisu definovaná u jednotlivých druhů archivních
-pomůcek hraje stejnou úlohu jako dříve používaná inventární jednotka.
-
-Všechny archivní pomůcky k jednomu archivnímu souboru tvoří
-v elektronické podobě jeden kompaktní celek (například jednu databázi).
-Inventář (dílčí inventář) a katalog, nebo části těchto pomůcek tak mohou
-být dle potřeby průběžně doplňovány (například z důvodu delimitace,
-přírůstku apod.) a prohlubovány (například z důvodu ochrany archiválií,
-správních potřeb, zvýšené nahlédací agendy, digitalizace apod.). [9]_
-Nová jednotka popisu se do archivní pomůcky vkládá na místo, kam logicky
-náleží. Pokud jsou všechny příslušné jednotky popisu v inventáři
-prohloubeny do úrovně závazné pro katalog, je inventář nahrazen jako
-celek katalogem.
-
-Nahrazování původní vytištěné archivní pomůcky se při opravování,
-doplňování a částečném prohlubování řídí potřebami a možnostmi archivu.
-V případě tisku vznikne pomůcka s novým evidenčním číslem, která nahradí
-původní. V případě, že došlo k opravě jednotek popisu v pomůcce nebo
-k jejímu prohloubení hlubším popisem stávajících jednotek popisu bez
-tisku nové verze pomůcky, bude dodatek vložen do stávajícího výtisku
-pomůcky a zaznamenán v evidenci archivních pomůcek v systému NAD.
+Jednotliviny nelze sloučit do složek.
 
 Příklady použití sérií a nižších sérií, složek, podsložek, jednotlivostí a částí jednotlivostí v části fondu korporace a ve sbírce
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -303,7 +323,7 @@ Další příklady pro jednotlivé evidenční jednotky jsou uvedeny
 **Příklad 1 – fond korporace:**
 
 +-------------------+--------------+-----------------+--------------+-------------+-------------+----------------+--------------+-------------+----------------+
-| **Úroveň popisu** | **JP** [10]_ | **JP**          | **JP**       | **JP**      | **JP**      | **JP**         | **JP**       | **JP**      | **JP**         |
+| **Úroveň popisu** | **JP** [14]_ | **JP**          | **JP**       | **JP**      | **JP**      | **JP**         | **JP**       | **JP**      | **JP**         |
 +-------------------+--------------+-----------------+--------------+-------------+-------------+----------------+--------------+-------------+----------------+
 | Archivní soubor   | Organizace X |                 |              |             |             |                |              |             |                |
 +-------------------+--------------+-----------------+--------------+-------------+-------------+----------------+--------------+-------------+----------------+
@@ -335,15 +355,15 @@ Další příklady pro jednotlivé evidenční jednotky jsou uvedeny
 | Složka            |              |                 |              |             | Spisy č.    |                |              |             |                |
 |                   |              |                 |              |             | 1–100       |                |              |             |                |
 +-------------------+--------------+-----------------+--------------+-------------+-------------+----------------+--------------+-------------+----------------+
-| Podsložka         |              |                 |              |             |             | Spisy č. 1-10  |              |             |                |
+| Podsložka         |              |                 |              |             |             | Spisy č. 1–10  |              |             |                |
 +-------------------+--------------+-----------------+--------------+-------------+-------------+----------------+--------------+-------------+----------------+
-| Podsložka 2       |              |                 |              |             |             |                | Spis č. 1... |             |                |
+| Podsložka 2.      |              |                 |              |             |             |                | Spis č. 1... |             |                |
 | úrovně            |              |                 |              |             |             |                |              |             |                |
 +-------------------+--------------+-----------------+--------------+-------------+-------------+----------------+--------------+-------------+----------------+
 | Jednotlivost      |              |                 |              |             |             |                |              | Podání      |                |
 +-------------------+--------------+-----------------+--------------+-------------+-------------+----------------+--------------+-------------+----------------+
 | Část              |              |                 |              |             |             |                |              |             | Příloha podání |
-| jednotlivosti     |              |                 |              |             |             |                |              |             | - fotografie   |
+| jednotlivosti     |              |                 |              |             |             |                |              |             | – fotografie   |
 +-------------------+--------------+-----------------+--------------+-------------+-------------+----------------+--------------+-------------+----------------+
 | Jednotlivost      |              |                 |              |             |             |                |              | Rozhodnutí  |                |
 +-------------------+--------------+-----------------+--------------+-------------+-------------+----------------+--------------+-------------+----------------+
@@ -417,7 +437,7 @@ Další příklady pro jednotlivé evidenční jednotky jsou uvedeny
 +--------------------+-----------------+----------------------+--------------------+--------------------+--------------------+-------------------+-------------------+
 | Složka             |                 |                      |                    | Korporace č. 1     |                    |                   |                   |
 +--------------------+-----------------+----------------------+--------------------+--------------------+--------------------+-------------------+-------------------+
-| Podsložka          |                 |                      |                    |                    | Fotografie č. 1-10 |                   |                   |
+| Podsložka          |                 |                      |                    |                    | Fotografie č. 1–10 |                   |                   |
 +--------------------+-----------------+----------------------+--------------------+--------------------+--------------------+-------------------+-------------------+
 | Jednotlivost       |                 |                      |                    |                    |                    | Fotografie č. 1,  |                   |
 |                    |                 |                      |                    |                    |                    | která nese znaky  |                   |
@@ -428,47 +448,14 @@ Další příklady pro jednotlivé evidenční jednotky jsou uvedeny
 +--------------------+-----------------+----------------------+--------------------+--------------------+--------------------+-------------------+-------------------+
 
 
-Příklad použití sérií a nižších sérií, složek, podsložek, jednotlivostí a částí jednotlivostí v manipulačním seznamu k fondu, u něhož není dosud známa úplná hierarchie:
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Vlastnosti jednotek popisu
+--------------------------
 
-+-------------------+---------------------+---------------------+----------------------+---------------------------+---------------------+
-| **Úroveň popisu** | **Jednotka popisu** | **Jednotka popisu** | **Jednotka popisu**  | **Jednotka popisu**       |                     |
-+-------------------+---------------------+---------------------+----------------------+---------------------------+---------------------+
-| Archivní soubor   | Organizace X        |                     |                      |                           |                     |
-+-------------------+---------------------+---------------------+----------------------+---------------------------+---------------------+
-| Série 1. úrovně   |                     | Referát č. 1        |                      |                           |                     |
-+-------------------+---------------------+---------------------+----------------------+---------------------------+---------------------+
-| Série 2. úrovně   |                     |                     | Agenda č. 1          |                           |                     |
-+-------------------+---------------------+---------------------+----------------------+---------------------------+---------------------+
-| Složka            |                     |                     |                      | Agenda č. 1 za rok X      |                     |
-|                   |                     |                     |                      | (obsahuje 2 úřední knihy  |                     |
-|                   |                     |                     |                      | a spisy v kartonu)        |                     |
-+-------------------+---------------------+---------------------+----------------------+---------------------------+---------------------+
-| Složka            |                     |                     |                      | Agenda č. 1 za rok Y      |                     |
-|                   |                     |                     |                      | (obsahuje 1 fotoalbum     |                     |
-|                   |                     |                     |                      | a spisy v kartonu)        |                     |
-+-------------------+---------------------+---------------------+----------------------+---------------------------+---------------------+
-| Série 2. úrovně   |                     |                     | Agenda č. 2          |                           |                     |
-+-------------------+---------------------+---------------------+----------------------+---------------------------+---------------------+
-| Složka            |                     |                     |                      | Agenda č. 2 za rok X v 1. |                     |
-|                   |                     |                     |                      | kartonu                   |                     |
-+-------------------+---------------------+---------------------+----------------------+---------------------------+---------------------+
-| Složka            |                     |                     |                      | Agenda č. 2 za rok X v 2. |                     |
-|                   |                     |                     |                      | kartonu                   |                     |
-+-------------------+---------------------+---------------------+----------------------+---------------------------+---------------------+
-| Složka            |                     |                     |                      | Agenda č. 2 za rok X ve   |                     |
-|                   |                     |                     |                      | fasciklu (obsahuje        |                     |
-|                   |                     |                     |                      | technickou dokumentaci a  |                     |
-|                   |                     |                     |                      | spisy)                    |                     |
-+-------------------+---------------------+---------------------+----------------------+---------------------------+---------------------+
-| Jednotlivost      |                     |                     |                      | Kartotéka [11]_           |                     |
-+-------------------+---------------------+---------------------+----------------------+---------------------------+---------------------+
-| Část              |                     |                     |                      |                           | Kartotéční zásuvka  |
-| jednotlivosti     |                     |                     |                      |                           | č. 1                |
-+-------------------+---------------------+---------------------+----------------------+---------------------------+---------------------+
-| Část              |                     |                     |                      |                           | Kartotéční zásuvka  |
-| jednotlivosti     |                     |                     |                      |                           | č. 2                |
-+-------------------+---------------------+---------------------+----------------------+---------------------------+---------------------+
+Jednotky popisu a archivní autoritní záznamy jsou v rámci komplexního
+archivního popisu v podobě vzájemně komunikujících informačních systémů
+identifikovány pomocí trvalých jednoznačných identifikátorů. Tyto
+identifikátory by měly být využívány jednotně napříč všemi systémy
+a v průběhu celého životního cyklu jednotky popisu.
 
 
 .. [1]
@@ -479,14 +466,26 @@ Příklad použití sérií a nižších sérií, složek, podsložek, jednotli
    Podrobněji viz kapitoly 6 až 13.
 
 .. [3]
-   Například rozsáhlý spis uložený ve více kartonech.
+   Jedná se o případy, kdy hodnoty prvků popisu na nižších úrovních buď
+   doplňují (děděné) hodnoty uvedené na vyšších úrovních, nebo je plně
+   nahrazují. Dále o případy uvádění hodnot prvků popisu čistě
+   z evidenčních důvodů ve vztahu pouze k dané úrovni, nebo s možností
+   jejich zobecnění a využití i pro (agregované) hodnoty prvků popisu na
+   vyšších úrovních. Viz Standard EAD3 pro vytváření, ukládání a zasílání
+   archivních pomůcek a ucelených částí popisu archivních souborů
+   v digitální podobě, 3. 11. 2022. In: Ministerstvo vnitra ČR,
+   Archivnictví, archivní standardy, online in:
+   https://mv.gov.cz/archivni-standardy-2?chapter=1 [citováno 2. 11. 2026].
 
 .. [4]
+   Například rozsáhlý spis uložený ve více kartonech.
+
+.. [5]
    Například v případě prohloubení popisu, kdy karton obsahující více
    spisů popisujeme po jednotlivých spisech v rámci prohloubeného
    inventáře či katalogu.
 
-.. [5]
+.. [6]
    Pro ilustraci konkrétní příklad: 6 spisů je uložených ve dvou
    kartonech, přičemž prvních 5 spisů je uloženo v kartonu č. 1, zatímco
    druhou polovinu daného kartonu a karton č. 2 vyplňuje šestý spis.
@@ -501,7 +500,7 @@ Příklad použití sérií a nižších sérií, složek, podsložek, jednotli
    od č. 1 po č. 6 složku, přičemž 6. spis z důvodů svého uložení bude
    opět rozepsán na dvě podsložky.
 
-.. [6]
+.. [7]
    Např. program ELZA rozlišil složky na složku s množstevní evidenční
    jednotkou (např. spis v kartonu), logickou složku (dle situace buď
    složka zahrnující více množstevních podsložek či dokonce současně
@@ -511,21 +510,42 @@ Příklad použití sérií a nižších sérií, složek, podsložek, jednotli
    evidenční jednotky (obsahující více jednotlivostí stejné dílčí
    evidenční jednotky) a složku digitální.
 
-.. [7]
+.. [8]
    Například kinematografické (zvukové) dílo je zaznamenáno v logickém
    celku bez ohledu na formu a počet nosičů.
 
-.. [8]
+.. [9]
+   Jedná se o archivní popis vytvořený zpravidla automatizovaně na základě
+   popisných metadat předaných původcem (popis od původce), případně je
+   tento popis obohacen archivářem při přejímce archiválií; vztahuje se
+   vždy výhradně k obsahu samotného balíčku. Viz Standard výměnného
+   formátu digitálních archiválií verze 1.0 mezi digitálními archivy
+   v České republice, 25. 11. 2024. In: Ministerstvo vnitra ČR,
+   Archivnictví, archivní standardy, online in:
+   https://mv.gov.cz/archivni-standardy-2?chapter=3 [citováno 2. 11. 2026].
+
+.. [10]
+   Metodický návod č. 6/2022 odboru archivní správy a spisové služby
+   Ministerstva vnitra, kterým se vydává Standard EAD3 pro vytváření,
+   ukládání a zasílání archivních pomůcek a ucelených částí popisu
+   archivních souborů v digitální podobě, 3. 11. 2022. In: Ministerstvo
+   vnitra ČR, Archivnictví, archivní standardy, online in:
+   https://mv.gov.cz/archivni-standardy-2?chapter=1 [citováno 2. 11. 2026].
+
+.. [11]
+   Standard výměnného formátu digitálních archiválií verze 1.0 mezi
+   digitálními archivy v České republice, 25. 11. 2024. In: Ministerstvo
+   vnitra ČR, Archivnictví, archivní standardy, online in:
+   https://mv.gov.cz/archivni-standardy-2?chapter=3 [citováno 2. 11. 2026].
+
+.. [12]
+   Neplatí pro reinventarizaci.
+
+.. [13]
    V případě, že kartotéka fyzicky přesahuje rozsah dle pravidla
    uvedeného v kapitole 3.4.1, rozepisuje se na části jednotlivosti
    (např. na jednotlivé kartotéční zásuvky) tak, aby bylo dosaženo
    požadovaného rozsahu.
 
-.. [9]
-   Neplatí pro reinventarizaci.
-
-.. [10]
+.. [14]
    JP = jednotka popisu.
-
-.. [11]
-   Jedná se o uplatnění výjimky dle pravidla 3.4.1.
