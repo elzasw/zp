@@ -19,4 +19,4 @@ Předávané archivní pomůcky musí odpovídat tomuto profilu a musí být
 v neschválené podobě, které by neodpovídaly profilu použití formátu.
 
 Viz soubor stažitelný na stránce
-`https://www.mvcr.cz/clanek/metodiky.aspx <https://www.mvcr.cz/clanek/metodiky.aspx>`__.
+`https://mv.gov.cz/archivni-standardy-2?chapter=1 <https://mv.gov.cz/archivni-standardy-2?chapter=1>`__.
