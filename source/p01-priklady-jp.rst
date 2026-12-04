@@ -118,13 +118,13 @@ K      -            -                pečeť
 povinnosti, členěné do kapitol a obsahující fotografie, která nahrazuje
 (!) originální archiválii:**
 
-====== ============ ================ ================================ ================================
+====== ============ ================ ================================ ===========================================
 **AP** **EJ**       **Jednotlivost** **Část jednotlivosti 1. úrovně** **Část jednotlivosti 2. úrovně**
 I, K   Úřední kniha Kopie kroniky    -                                -
 K      -            -                1. kapitola kroniky              -
-K      -            -                -                                fotografie – součást 1. kapitoly
+K      -            -                -                                reprodukce fotografie – součást 1. kapitoly
 K      -            -                2. kapitola kroniky…             -
-====== ============ ================ ================================ ================================
+====== ============ ================ ================================ ===========================================
 
 **Příklad 2.5 – Podací protokol:**
 
@@ -395,39 +395,39 @@ K      -      -                          opis listiny 2
 
 **Příklad 6.4 – Spisy jedné spisové skupiny uložené ve více kartonech:**
 
-====== ====== ================== ============== ===================== ================ =========================
-**AP** **EJ** **Nejnižší série** **Složka**     **Podsložka**         **Jednotlivost** **Část jednotlivosti**
-I,K    -      Spisová skupina    -              -                     -                -
-I, K   Karton -                  Spisy 1 až 10  -                     -                -
-K      -      -                  -              Spis 1 v 1. kartonu   -                -
-K      -      -                  -              -                     Žádost           -
-K      -      -                  -              -                     Rozhodnutí       -
-K      -      -                  -              -                     Příloha č. 1     -
-K      -      -                  -              -                     -                fotografie v příloze č. 1
-K      -      -                  -              Spis 2 v 1. kartonu…  -                -
-I, K   Karton -                  Spisy 11 až 20 -                     -                -
-K      -      -                  -              Spis 11 v 2. kartonu  -                -
-K      -      -                  -              Spis 12 v 2. kartonu… -                -
-====== ====== ================== ============== ===================== ================ =========================
+====== ====== ================== ============== ====================== ================ =========================
+**AP** **EJ** **Nejnižší série** **Složka**     **Podsložka**          **Jednotlivost** **Část jednotlivosti**
+I,K    -      Spisová skupina    -              -                      -                -
+I, K   Karton -                  Spisy 1 až 10  -                      -                -
+K      -      -                  -              Spis 1 v 1. kartonu    -                -
+K      -      -                  -              -                      Žádost           -
+K      -      -                  -              -                      Rozhodnutí       -
+K      -      -                  -              -                      Příloha č. 1     -
+K      -      -                  -              -                      -                fotografie v příloze č. 1
+K      -      -                  -              Spis 2 v 1. kartonu…   -                -
+I, K   Karton -                  Spisy 11 až 20 -                      -                -
+K      -      -                  -              Spis 11 ve 2. kartonu  -                -
+K      -      -                  -              Spis 12 ve 2. kartonu… -                -
+====== ====== ================== ============== ====================== ================ =========================
 
 **Příklad 6.5 – Rozsáhlý spis k rekvizici zvonů uložený ve dvou
 kartonech:**
 
-====== ====== ========== ======================================= =======================
-**AP** **EJ** **Složka** **Podsložka**                           **Jednotlivosti**
-I, K   -      Spis       -                                       -
-I, K   Karton -          Normálie a příkazy v 1. kartonu         -
-K      -      -          -                                       Vyhláška
-K      -      -          -                                       Směrnice
-I, K   -      -          Seznamy zvonů v obcích B-L v 1. kartonu -
-K      -      -          -                                       Evidenční list Barchov
-K      -      -          -                                       Evidenční list Bělá…
-I, K   Karton -          Seznamy zvonů v obcích K-Ž v 2. kartonu -
-K      -      -          -                                       Evidenční list Káranice
-K      -      -          -                                       Evidenční list Karlov…
-I, K   -      -          Protokoly o rekvizicích v 2. kartonu    -
-K      -      -          -                                       Protokol z 11.5.1942…
-====== ====== ========== ======================================= =======================
+====== ====== ========== ======================================== =======================
+**AP** **EJ** **Složka** **Podsložka**                            **Jednotlivosti**
+I, K   -      Spis       -                                        -
+I, K   Karton -          Normálie a příkazy v 1. kartonu          -
+K      -      -          -                                        Vyhláška
+K      -      -          -                                        Směrnice
+I, K   -      -          Seznamy zvonů v obcích B-J v 1. kartonu  -
+K      -      -          -                                        Evidenční list Barchov
+K      -      -          -                                        Evidenční list Bělá…
+I, K   Karton -          Seznamy zvonů v obcích K-Ž ve 2. kartonu -
+K      -      -          -                                        Evidenční list Káranice
+K      -      -          -                                        Evidenční list Karlov…
+I, K   -      -          Protokoly o rekvizicích ve 2. kartonu    -
+K      -      -          -                                        Protokol z 11.5.1942…
+====== ====== ========== ======================================== =======================
 
 **Příklad 6.6 – Obsahově a formálně jednotný spis uložený v jednom
 kartonu:**
@@ -599,11 +599,11 @@ I, K   Fascikl -                     Realizační dokumentace stavby v 5. fasci
 K      -       -                     -                                                     Technická zpráva
 K      -       -                     -                                                     Technický výkres 1
 K      -       -                     -                                                     Technický výkres 2
-I, K   Karton  -                     Dokumentace skutečného provedení stavby v 2. kartonu  -
+I, K   Karton  -                     Dokumentace skutečného provedení stavby ve 2. kartonu -
 K      -       -                     -                                                     Technická zpráva
 K      -       -                     -                                                     Technický výkres 1
 K      -       -                     -                                                     Technický výkres 2
-I, K   Karton  -                     Dokumentace skutečného provedení stavby v 3. kartonu  -
+I, K   Karton  -                     Dokumentace skutečného provedení stavby ve 3. kartonu -
 (I), K -       -                     -                                                     Kolaudační rozhodnutí ve 3. kartonu
 (I), K -       -                     -                                                     Povolení k užívání stavby ve 3. kartonu
 (I), K -       -                     Dokumentace odstranění stavby                         -
@@ -783,7 +783,7 @@ K      -      -                -                                mapa (sekce) 2 z
 | I, K  | -     | Indikační skici a mapy stabilního katastru     | -                                                  | -                                                | -                               | -                               |
 |       |       | Čech                                           |                                                    |                                                  |                                 |                                 |
 +-------+-------+------------------------------------------------+----------------------------------------------------+--------------------------------------------------+---------------------------------+---------------------------------+
-| K     | -     | -                                              | Indikační skici a mapy stabilního katastru okresu  | -                                                | -                               | -                               |
+| I, K  | -     | -                                              | Indikační skici a mapy stabilního katastru okresu  | -                                                | -                               | -                               |
 |       |       |                                                | N                                                  |                                                  |                                 |                                 |
 +-------+-------+------------------------------------------------+----------------------------------------------------+--------------------------------------------------+---------------------------------+---------------------------------+
 | I, K  | Mapa  | -                                              | -                                                  | Indikační skica a mapa stabilního katastru obce  | -                               | -                               |
@@ -1191,12 +1191,12 @@ K      -      -                   -                   malba
 
 **Příklad 16. 1: Akcie, která není součástí spisu:**
 
-====== =========== =================== ============================ ======================
-**AP** **EJ**      **Složka**          **Jednotlivost**             **Část jednotlivosti**
-I, K   Cenný papír Akcie společnosti A -                            -
-(I), K -           -                   Akcie v hodnotě N z roku X.. -
-K      -           -                   -                            veduta
-====== =========== =================== ============================ ======================
+====== =========== =================== ========================== ======================
+**AP** **EJ**      **Složka**          **Jednotlivost**           **Část jednotlivosti**
+I, K   Cenný papír Akcie společnosti A -                          -
+(I), K -           -                   Akcie v hodnotě N z roku X -
+K      -           -                   -                          veduta
+====== =========== =================== ========================== ======================
 
 17. Digitální archivní jednotky:
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -1358,13 +1358,13 @@ UJ = ukládací jednotka (číslo).
 **Příklad B.1 – Skupina úředních knih s jednotným obsahem uložená
 v jednom kartonu:**
 
-====== ============ ======================================================== ======
-**AP** **EJ**       **Nejnižší série**                                       **UJ**
-MS     Úřední knihy Soupisy duší z rozmezí let 1775-1801 (26 knih v kartonu) 1
-====== ============ ======================================================== ======
+====== ================= ======================================================== ======
+**AP** **EJ**            **Nejnižší série**                                       **UJ**
+MS     Úřední knihy (26) Soupisy duší z rozmezí let 1775-1801 (26 knih v kartonu) 1
+====== ================= ======================================================== ======
 
 **Příklad B.2 – Skupina úředních knih s jednotným obsahem uložená ve
-třech kartonech:**
+třech ukládacích jednotkách:**
 
 ====== ================= ======================== ================================================== ======
 **AP** **EJ**            **Nejnižší série**       **Složka**                                         **UJ**
@@ -1383,7 +1383,7 @@ MS     -             -                Zásuvka 1                        1 (prvn�
 ====== ============= ================ ================================ =================
 
 **Příklad B.4 – Kartotéka výpisků z několika městských úředních knih
-rozdělená tematicky a nacházející se ve více nakartónovaných
+rozdělená tematicky a nacházející se ve více nakartonovaných
 zásuvkách:**
 
 ====== ============= ================ ================================ ================================ ==========
@@ -1399,18 +1399,19 @@ MS     -             -                -                                Zásuvka 
 **Příklad B.5 – Spisový znak 4.102 – spisová rozluka (obsahuje mimo jiné
 pět otisků razítek a jeden kus razítka – uloženo v jednom kartonu):**
 
-====== ====================== ========================================================================== ==========
-**AP** **EJ**                 **Složka**                                                                 **UJ**
-MS     Karton (1) Razítko (1) Protokol o spisové rozluce národního výboru v Dolní Lhotě, razítko (1 kus) 1 (karton)
-====== ====================== ========================================================================== ==========
+====== =========== ========================================================= ==========
+**AP** **EJ**      **Složka/Jednotlivost**                                   **UJ**
+MS     Karton (1)  Protokol o spisové rozluce národního výboru v Dolní Lhotě 1 (karton)
+MS     Razítko (1) Razítko (1 kus)                                           1 (karton)
+====== =========== ========================================================= ==========
 
-**Příklad B.6 – Rozsáhlý spis k rekvizici zvonů uložený ve dvou
-kartonech:**
+**Příklad B.6 – Rozsáhlý spis k rekvizici zvonů uložený ve třech
+ukládacích jednotkách:**
 
 ====== =========== ========== ============================================= ===========
 **AP** **EJ**      **Složka** **Podsložka**                                 **UJ**
 MS     -           Spis       -                                             -
-MS     Karton (1)  -          Protokoly, seznamy zvonů v obcích B-L         1 (karton)
+MS     Karton (1)  -          Protokoly, seznamy zvonů v obcích B-J         1 (karton)
 MS     Karton (1)  -          Seznamy zvonů v obcích K-Ž, obrazová příloha  2 (karton)
 MS     Fascikl (1) -          Obrazová příloha (mimo jiné 16 ks fotografií) 3 (fascikl)
 ====== =========== ========== ============================================= ===========
@@ -1418,27 +1419,14 @@ MS     Fascikl (1) -          Obrazová příloha (mimo jiné 16 ks fotografií)
 **Příklad B.7 – Účetní kniha vedená za rok s příslušnými účetními
 doklady:**
 
-====== ============================ ========================================== =================================
-**AP** **EJ**                       **Složka**                                 **UJ**
-MS     Karton (1), úřední kniha (1) Kostelní účty s účetními doklady (1 kniha) 1 (karton, v něm kniha a doklady)
-====== ============================ ========================================== =================================
+====== ================ ============= ========================== ==========
+**AP** **EJ**           **Složka**    **Podsložka/Jednotlivost** **UJ**
+MS     -                Kostelní účty -                          -
+MS     Karton (1)       -             Účetní doklady             1 (karton)
+MS     Úřední kniha (1) -             Účetní kniha (1 kniha)     1 (karton)
+====== ================ ============= ========================== ==========
 
-**Příklad B.8 – Spisy obsahující i další samostatné evidenční jednotky
-různého rozsahu a uložení:**
-
-====== =============== ========================================================================================== ========================================================== =======
-**AP** **EJ**          **Složka**                                                                                 **Podsložka**                                              **UJ**
-MS     -               Spisy skupiny 451/7 za roky 1961-1963                                                      -                                                          -
-MS     Karton          -                                                                                          Spisy skupiny 451/7 za rok 1961 (leden - říjen 1961)       1
-MS     Karton          -                                                                                          Spisy skupiny 451/7 za rok 1961 (listopad - prosinec 1961) 2
-MS     Karton          Spisy skupiny 451/7 za rok 1962                                                            -                                                          3
-MS     -               Spisy skupiny 451/7 za rok 1963                                                            -                                                          3
-MS     Fascikl         Spisy skupiny 452/4 za rok 1961                                                            -                                                          4
-MS     Karton, 1 kniha Spisy skupiny 462/1 za rok 1967, obsahují 1 knihu povolení a žádosti s podklady o povolení -                                                          5
-MS     -, 2 knihy      Spisy skupiny 462/1 za rok 1968, obsahují 2 knihy povolení a žádosti s podklady o povolení -                                                          5 [13]_
-====== =============== ========================================================================================== ========================================================== =======
-
-**Příklad B.9 – Spis s digitální archivní jednotkou:**
+**Příklad B.8 – Spis s digitální archivní jednotkou:**
 
 ====== =========================== =============== =============
 **AP** **EJ**                      **Série**       **Složka**
@@ -1476,12 +1464,12 @@ MS     Digitální archivní jednotka -               Spisy 1 až 10
 
 .. [8]
    O zařazení do skupiny technické výkresy rozhodl převažující účel
-   archiválie – technické informace vztahující se k stavbě kanalizace,
+   archiválie – technické informace vztahující se ke stavbě kanalizace,
    nikoli zmapování města.
 
 .. [9]
    O zařazení do skupiny Zvukový záznam rozhodla primární funkce
-   zvukového záznamu. Booklet a tištěná část obalu je doprovodnou
+   zvukového záznamu. Booklet a tištěná část obalu jsou doprovodnou
    integrální součástí zvukového záznamu.
 
 .. [10]
@@ -1495,6 +1483,3 @@ MS     Digitální archivní jednotka -               Spisy 1 až 10
 .. [12]
    Jednotlivé zásuvky mají svůj samostatný záznam, rozlišují se
    ukládacím číslem.
-
-.. [13]
-   Knihy jsou v tomto příkladu uloženy v kartonu společně se spisy.
