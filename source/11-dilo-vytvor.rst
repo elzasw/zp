@@ -4,15 +4,14 @@ TŘÍDA DÍLO/VÝTVOR
 =====================
 
 Díla a výtvory jsou předměty, dokumenty a díla (včetně fiktivních
-a zaniklých) pojmenované vlastním jménem, pro které platí, že vznikla
-záměrnou lidskou činností, přičiněním konkrétní osoby nebo skupiny osob
+a zaniklých) pojmenované vlastním jménem, pro které platí, že vznikly záměrnou
+lidskou činností, přičiněním konkrétní osoby nebo skupiny osob
 bez ohledu na to, zda je známa jejich totožnost, a to i v případě, že
 jsou tato díla/výtvory trvalou součástí krajiny. Proto se např.
-železniční tratě a stanice řadí mezi díla/výtvory a ne do třídy entit
-„geografický objekt“. Výjimkou jsou lidská sídla, ulice a parky, kdy se
-může použít „duální“ zápis, a to buď využitím vlastností stavby
-(díla/výtvoru) v záznamu geografického objektu, nebo vytvořením
-propojení z díla/výtvoru na geografický objekt.
+železniční tratě a stanice řadí mezi díla/výtvory, a ne do třídy entit
+„geografický objekt“. Výjimkou jsou například ulice a parky, u kterých se může
+použít „duální“ zápis, a to tak, že se daná entita popíše buď jako
+stavba třídy „dílo/výtvor“, nebo jako geografický objekt.
 
    **Příklad:**
 
@@ -28,14 +27,14 @@ propojení z díla/výtvoru na geografický objekt.
 
 Dílo/výtvor se nekoná, neprobíhá. Dílo/výtvor existuje, odevzdává se
 osobě, je v majetku osoby apod. Proto se trofeje a ocenění řadí do třídy
-entit „dílo/výtvor“ a ne do třídy entit „událost“ (tam ovšem patří
-událost udílení vlastního ocenění).
+entit „dílo/výtvor“, a ne do třídy entit „událost“ (při popisu díla/výtvoru je
+ovšem možné vytvořit událost udělení vlastního ocenění).
 
 Dílo/výtvor zároveň existuje bez ohledu na to, zda je nebo není ve
 správě nebo majetku osoby nebo korporace, i bez ohledu na to, zda se
 v současnosti vyskytuje nějaká jeho fyzická reprezentace. Stavby (domy,
-zámky, hrady, rozhledny, kostely atp.) se proto řadí mezi díla/výtvory
-a ne mezi geografické objekty nebo korporace.
+zámky, hrady, rozhledny, kostely atp.) se proto řadí mezi díla/výtvory, a ne
+mezi geografické objekty nebo korporace.
 
 Podtřídy děl/výtvorů
 -------------------------
@@ -59,7 +58,7 @@ fresky, mozaiky, nástěnné malby, náhrobky, pomníky apod.
 
    **Bible kralická**
 
-   **Zaklínač** *(Andrzej Sapkowski : kniha : vícedílná kniha)*
+   **Zaklínač** *(Andrzej Sapkowski : vícedílná kniha)*
 
    **Televarieté** *(televizní pořad)*
 
@@ -119,7 +118,7 @@ Entity z této podtřídy nelze zaměňovat s událostmi.
 
    **Řád Zlatého rouna**
 
-   **Davis cup** *(trofej)* – zde jako předmět, nikoli jako tenisová
+   **Davis Cup** *(trofej)* – zde jako předmět, nikoli jako tenisová
    soutěž, která náleží do třídy „událost“
 
 Výrobky a jejich typová označení, obchodní značky, odrůdy, plemena vytvořená člověkem
@@ -195,7 +194,7 @@ obecné pojmy“.
 
    **Zaklínač** *(počítačová hra)*
 
-   **Zaklínač** *(Ignacy Trzewiczek : desková hra)*
+   **Zaklínač** *(desková hra)*
 
 Programy, projekty, granty, rozvojové plány, kampaně, nemají-li charakter korporace
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -237,7 +236,8 @@ kulturní, vzdělávací, sportovní, turistické, rekreační, místa těžby
 surovin, historické cesty a stezky.
 
 Za dílo se v uvedeném smyslu považují i plánovitě vytvořená speciální
-seskupení staveb s vlastním jménem jako například skanzeny a sídliště.
+seskupení staveb s vlastním jménem, jako například skanzeny, sídliště
+a náměstí.
 
 Je třeba důsledně rozlišovat, kdy stavba vystupuje jako dílo a kdy jako
 korporace nebo geografický objekt – například v případě provozovatele
@@ -312,7 +312,7 @@ kanalizace, vodovody, vodárenské věže, meliorační systémy, kašny apod.
 Odlišování díla/výtvoru od entit jiných tříd
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-U díla/výtvoru hrozí jejich záměna s jinými třídami entit, například
+U díla/výtvoru hrozí jeho záměna s jinými třídami entit, například
 s korporacemi či s geografickými objekty. Rozhodnutí o zařazení do
 příslušné třídy vyplývá z účelu nebo charakteru entity uvedeného ve
 zpracovávaném zdroji informace. V označení entity se rozlišení projevuje
@@ -354,7 +354,7 @@ pomocí obecného doplňku a stručné charakteristiky.
    vs.
 
    **Tajanovský Mlýn** *(Tajanov, Kolinec, Klatovy, Česko : nižší
-   sídelní jednotka), samota u vsi Tajanov* – třída „geografický
+   sídelní jednotka), osada u vsi Tajanov* – třída „geografický
    objekt“, podtřída „administrativně či jinak lidmi vymezená území“
 
    **Petřiny** *(Praha, Česko : sídliště), panelové sídliště ve
@@ -367,23 +367,6 @@ pomocí obecného doplňku a stručné charakteristiky.
    **Petřiny** *(Praha, Česko : nižší sídelní jednotka), sídliště
    a městská čtvrť* – třída „geografický objekt“, podtřída
    „administrativně či jinak lidmi vymezená území“
-
-   **Bory** *(Plzeň, Plzeň-město, Česko : věznice), komplex budov
-   věznice v jižní části města Plzně* – třída „dílo/výtvor“, podtřída
-   „stavby, trasy, zásahy do přírodních útvarů s vlastním jménem nebo
-   jinou identifikací“
-
-   vs.
-
-   **Bory** *(Jižní Předměstí, Plzeň, Plzeň-město, Česko : nižší sídelní
-   jednotka), čtvrť města Plzeň* – třída „geografický objekt“, podtřída
-   „administrativně či jinak lidmi vymezená území“
-
-   vs.
-
-   **Věznice Bory** *(správa věznice : Plzeň, Plzeň-město, Česko :
-   1997-), orgán zajišťující výkon trestu* – třída „korporace“, podtřída
-   „vojenské a bezpečnostní jednotky“.
 
 Zásady popisu díla a výtvoru
 ---------------------------------
@@ -420,8 +403,8 @@ vztah se specifikací „celek“, ve kterém se tento záznam napojí na
 zastřešující/soubornou entitu (viz **kapitolu 11.3.9**). Bližší
 vysvětlení vztahu musí být podáno ve stručné charakteristice.
 
-O tom, zda se k jednotce popisu při tvorbě přístupových bodů připojuje
-jen archivní autoritní záznam záznam součásti nebo verze, nebo i entity
+O tom, zda se k jednotce popisu při tvorbě přístupových bodů připojuje jen
+archivní autoritní záznam součásti nebo verze, nebo i entity
 zastřešující, rozhoduje kontext, v němž entita ve zdroji informace
 vystupuje.
 
@@ -608,37 +591,132 @@ b) konkrétní předměty, které jsou oceňovaným fyzickým osobám předává
 
    **Příklady:**
 
-   **PREF: Nobelova cena** *(Erik Lindberg : medaile : 1901)*
+   **PREF: Nobelova cena** *(medaile : 1901)*
 
    stručná charakteristika: *medaile předávané laureátům Nobelovy ceny
    za fyziku, chemii, lékařství a literaturu, bez vyobrazení na zadní
    straně*
 
-   **PREF: Nobelova cena** *(Erik Lindberg : medaile : 1902-)*
+   **PREF: Nobelova cena** *(medaile : 1902-)*
 
    stručná charakteristika: *medaile předávané laureátům Nobelovy ceny
    za fyziku, chemii, lékařství a literaturu, s oboustranným
    vyobrazením*
 
-   **PREF: Nobelova cena za mír** *(Gustav Vigeland : medaile)*
+   **PREF: Nobelova cena za mír** *(medaile)*
 
    stručná charakteristika: *medaile předávané laureátům Nobelovy ceny
    za mír*
 
-   **PREF:** **Olympijská medaile** *(David Watkins : zlatá : 2012)*
+   **PREF:** **Olympijská medaile** *(zlatá : 2012)*
 
    stručná charakteristika: *olympijská medaile jako ocenění na letních
    olympijských hrách v Londýně*
 
 
-Zda se u záznamu dané entity jedná o variantu a), či b) je třeba uvést
-v PP „stručná charakteristika“, popřípadě i v obecném doplňku.
+Zda se u záznamu dané entity jedná o variantu a), či b), je třeba uvést v PP
+„stručná charakteristika“, popřípadě i v obecném doplňku.
 
 **Podtřída „výrobky a jejich typová označení, obchodní značky, odrůdy,
 plemena vytvořená člověkem“**
 
 Záznam individuálního provedení výrobku odlišitelného od ostatních
 například výrobním číslem nebo registrační značkou se nezakládá.
+
+**Podtřída „stavby, trasy, zásahy do přírodních útvarů s vlastním jménem
+nebo jinou identifikací“**
+
+a) Identifikace a lokalizace staveb
+
+U děl této podtřídy platí, že pokud dané dílo nemá identifikaci (číslo
+popisné, číslo evidenční apod.) či vlastní jméno ani není lokalizovatelné
+na současnou stavební či pozemkovou parcelu – u staveb, jeho archivní
+autoritní záznam se nezakládá.
+
+   **Příklady domů sice bez názvu, čísla popisného či jiné identifikace,
+   avšak lokalizovatelných na současnou stavební parcelu:**
+
+   **PREF: dům na stavební parcele č. 320/1** *(Lhota, Lhota, Kostelec, Česko
+   : dům)* – místo stavební parcely lze použít i pozemkovou parcelu
+
+   Fyzicky zaniklá radnice, která neměla číslo popisné, ale je
+   lokalizovatelná na současnou parcelu:
+
+   **PREF: dům na stavební parcele č. 123/4** *(Lhota, Lhota, Kostelec, Česko
+   : dům), zaniklá radnice* – místo stavební parcely lze použít i pozemkovou
+   parcelu
+
+   **VAR 1:** lhotecká radnice
+
+   **VAR 2:** radnice ve Lhotě
+
+   **VAR 3:** zaniklá lhotecká radnice
+
+   **VAR 4:** zaniklá radnice ve Lhotě
+
+b) Fyzicky zaniklá a poté znovu postavená nová budova
+
+Pokud budova (stavba) zanikla a namísto ní pak v daném sídle byla na
+stejném či jiném místě (parcele) postavena budova nová, pak se pro nově
+postavenou budovu vytváří vždy nový záznam. Ve výsledku tak existují dva
+záznamy – jeden pro budovu původní, později zaniklou (zbouranou apod.), a
+druhý pro budovu nově postavenou. Stejná zásada se zachovává i u ostatních
+děl této podtřídy.
+
+Za zánik se považuje i zachování torza původní stavby, které se stalo
+součástí stavby nové.
+
+   **Příklady:**
+
+   Fyzicky zaniklý dům s číslem popisným a nová existující stavba se stejným
+   číslem ve stejném sídle na stejném místě.
+
+   Zaniklý dům
+
+   **PREF: dům čp. 37** *(Filištínská, Lhota, Kostelec, Česko : dům :
+   1380-1995)* – chronologický doplněk zabraňuje záměně entit
+
+   Existující dům:
+
+   **PREF: dům čp. 37** *(Filištínská, Lhota, Kostelec, Česko : dům : 1999-)*
+   – chronologický doplněk zabraňuje záměně entit
+
+   Fyzicky zaniklý dům s číslem popisným a nová existující stavba se stejným
+   číslem ve stejném sídle, ale na jiném místě:
+
+   Varianta 1 – identifikace s pomocí ulice:
+
+   Zaniklý dům:
+
+   **PREF: dům čp. 39** *(Filištínská, Lhota, Kostelec, Česko : dům)* –
+   chronologický doplněk se v tomto případě neuvádí, neboť uvedení ulice v
+   geografickém doplňku zabraňuje záměně entit
+
+   Existující dům:
+
+   **PREF: dům čp. 39** *(Masarykova, Lhota, Kostelec, Česko : dům)* –
+   chronologický doplněk se v tomto případě neuvádí, neboť uvedení ulice v
+   geografickém doplňku zabraňuje záměně entit
+
+   Varianta 2 – identifikace bez ulice:
+
+   Zaniklý dům:
+
+   **PREF: dům čp. 39** *(Lhota, Kostelec, Česko : dům : 1911-1978)* –
+   chronologický doplněk zabraňuje záměně entit
+
+   Existující dům:
+
+   **PREF: dům čp. 39** *(Lhota, Kostelec, Česko : dům : 1994-)* –
+   chronologický doplněk zabraňuje záměně entit
+
+c) Zaniklé domy s přibližnou lokalizací
+
+V případě takového fyzicky zaniklého domu s číslem popisným, který sice
+lze rámcově určit pouze na obec bez vnitřních částí nebo na část obce či
+na nižší sídelní jednotku, avšak zjištění jeho přesné lokalizace by
+vyžadovalo náročnou rešerši, lze jeho archivní autoritní záznam vytvořit,
+přestože zde nebude vyplněn PP „Definiční bod“.
 
 Anonymní a blíže neznámá díla/výtvory
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -707,7 +785,7 @@ cizojazyčným, byť úředním.
 Označení u podtřídy „stavby, trasy, zásahy do přírodních útvarů s vlastním jménem nebo jinou identifikací“
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Aby bylo zajištěno, pokud možno přehledné řazení archivních autoritních
+Aby bylo zajištěno pokud možno přehledné řazení archivních autoritních
 záznamů entit této podtřídy v rejstřících archivních pomůcek, používá se
 v preferovaném označení typ formy jména „uměle vytvořené“, který se
 tvoří podle těchto pravidel:
@@ -766,23 +844,20 @@ díla je pak zapsán v obecném doplňku** (např. „hrad“, „budova divadla
 
    **Čas** *(Karlovy Vary, Karlovy Vary, Česko : budova kina)*
 
-   **Oko** *(Třebíč, Třebíč, Česko : budova kina)*
+   **Oko** *(Jejkov, Třebíč, Třebíč, Česko : budova kina)*
 
    **Paříž** *(Staré Město, Praha, Česko : budova hotelu)*
 
    **Plasy** *(Plasy, Plzeň-sever, Česko : klášter)*
 
-   **Břevnov** *(Markétská, Břevnov, Praha, Česko : klášter)* –
-   v geografickém doplňku se uvádí ulice a část obce, protože v Břevnově
-   bylo více klášterů
+   
 
    **Cheb** *(Františkánské náměstí, Cheb, Cheb, Česko : klášter)* –
-   v geografickém doplňku se uvádí náměstí, neboť v části obce Cheb je
-   více klášterů
+   v geografickém doplňku se uvádí náměstí, neboť v obci Cheb je více klášterů
 
-   **Hradčany** *(náměstí U svatého Jiří, Hradčany, Praha, Česko :
-   klášter)* – v geografickém doplňku se uvádí náměstí, protože na
-   Hradčanech je více klášterů, jméno náměstí je převzato z RÚIAN
+   **Hradčany** *(náměstí U svatého Jiří, Praha, Česko : klášter)* –
+   v geografickém doplňku se uvádí náměstí, protože na Hradčanech je více
+   klášterů, jméno náměstí je převzato z RÚIAN.
 
    **VAR:** *klášter svatého Jiří*
 
@@ -794,7 +869,8 @@ díla je pak zapsán v obecném doplňku** (např. „hrad“, „budova divadla
 
    **Chrudim** *(Chrudim, Chrudim, Česko : židovský hřbitov)*
 
-   **Vestec** *(Vestec, Chrudim, Chrudim, Česko : kaple)*
+   **Vestec** *(Vestec, Chrudim, Chrudim, Česko : kaple)* – příklad kaple
+   s neznámým zasvěcením – **srov. bod 1.b) níže**.
 
 **1.b) Výjimku** představují entity, u nichž se dá předpokládat vysoká
 četnost shodných jmen. Jsou to:
@@ -808,8 +884,8 @@ díla je pak zapsán v obecném doplňku** (např. „hrad“, „budova divadla
 
 
 V těchto případech se typ díla uvádí jak v PREF na prvním místě, tak i v
-obecném doplňku, ve kterém může být dále zpřesněn (např. “autobusová
-linka”).
+obecném doplňku, ve kterém může být dále zpřesněn (např. „autobusová
+linka“).
 
 **Příklady PREF, kdy je typ díla v nejvíce známém jméně uveden:**
 
@@ -825,8 +901,7 @@ linka”).
    **hřbitov sv. Otýlie** *(České Budějovice, České Budějovice, Česko :
    hřbitov)*
 
-   **dům U Kamenného zvonu** *(Staroměstské náměstí, Praha, Česko :
-   dům)*
+   
 
    **dům čp. 14** *(Bezdružice, Bezdružice, Tachov, Česko : dům)*
 
@@ -855,10 +930,9 @@ ponechává se typ díla v hlavní části jména a v obecném doplňku se uvád
 pojem „stavba“.
 
 Přívlastek (shodný či neshodný) se týká osoby, skupiny osob či korporace
-(např. „Mydlářovský”, „Hajnišův”, „myslivců”), místa („Berlínská”,
-„Pražský”), hodnosti či funkce („královská”), nebo jiné kvality
-(„černá”, „prašná”) ad., nikoliv však typu daného díla – viz příklad
-autobusové linky v bodu 1.b) výše.
+(např. „Mydlářovský“, „Hajnišův“, „myslivců“), místa („Berlínská“, „Pražský“),
+hodnosti či funkce („královská“), nebo jiné kvality („černá“, „prašná“) ad.,
+nikoliv však typu daného díla – viz příklad autobusové linky v bodě 1.b) výše.
 
    **Příklady:**
 
@@ -926,14 +1000,14 @@ apod.) se používá čárka.
    a Ciri**
 
    **PREF: Zaklínač, VII. Paní jezera, pátý román o Geraltovi a Ciri**
-   *(Andrzej Sapkowski : kniha : 2017)*
+   *(Andrzej Sapkowski : kniha : 2017-)*
 
 Nepojmenované části je možné zmínit v narativním popisu (např. „\ *román
 se skládá ze šesti dílů*\ “, „\ *kronika má dva díly*\ “).
 
 Samostatný název části díla bez názvu celku se do tohoto PP uvádí
 u samostatně srozumitelných, nezaměnitelných a obecně vžitých názvů
-(např. u architektonických děl, staveb a součástí staveb jako sochy,
+(např. u architektonických děl, staveb a součástí staveb, jako jsou sochy,
 reliéfy apod.).
 
    **Příklady:**
@@ -952,9 +1026,9 @@ se používá tečka.
 
    **Příklad:**
 
-   jméno díla: *S hrdostí nošený*
+   jméno díla: **S hrdostí nošený**
 
-   podnázev: *Sokolský kroj, úbor a scénický kostým*
+   podnázev: **Sokolský kroj, úbor a scénický kostým**
 
    **PREF: S hrdostí nošený. Sokolský kroj, úbor a scénický kostým**
    *(Šárka Rámišová : kniha)*
@@ -996,7 +1070,7 @@ díla“ za určitých okolností, v ostatních případech se neuvádí.
 **Pravidla:**
 
 Navrhuje se ze vztahu „autor/tvůrce“. Neuvádí se, pokud vyplývá z hlavní
-části jména (např. Kosmova kronika).
+části jména (např. Kosmova kronika), nebo pokud autor není znám.
 
 Není-li uveden autor (autoři), pak se v případě publikací či tiskem
 nevydaných děl považují za tvůrce také: editoři nebo zpracovatelé
@@ -1007,8 +1081,8 @@ publikace či soupisu nesporný.
 Do tohoto prvku popisu se nezapisují redaktoři, grafičtí zpracovatelé,
 ilustrátoři, tiskaři, nakladatelé a další podobné profese či role, které
 se na vzniku dané publikace podílely pouze částečně. Ty je možné uvést
-v prvku „Popis“ a prostřednictvím vztahu k souvisejícím entitám (**viz
-níže „Události a vztahy“**).
+v prvku „Popis“ a prostřednictvím vztahu „entita související se
+vznikem“ v rámci události Vznik (**viz kapitolu 11.3.2**).
 
 U hudebních děl se za tvůrce považuje autor hudby (skladatel), nikoliv
 autor libreta.
@@ -1056,9 +1130,9 @@ u ostatních podtříd se uvádí za určitých okolností.
 
 Navrhuje se ze vztahu „umístění“. Musí reflektovat současný stav.
 
-U staveb vyjadřuje lokalitu, kde se stavba nachází. U ostatních podtříd
-se uvádí jen, pokud je to účelné, důležité pro rozlišení více entit
-apod. (např. u kopií uměleckých děl).
+U staveb vyjadřuje lokalitu, kde se stavba nachází. U ostatních podtříd se
+uvádí, jen pokud je to účelné, důležité pro rozlišení více entit
+apod. (např. u verzí uměleckých děl).
 
 Doporučuje se uvádět geografický doplněk u následujících typů staveb:
 hotely, restaurace, kina, divadla, školy, stadiony apod.
@@ -1085,12 +1159,12 @@ s vlastním jménem nebo jinou identifikací“. Dále se uvádí, pokud je
 potřeba blíže charakterizovat typ díla/výtvoru, který nevyplývá z hlavní
 části jména. Jako obecný doplněk se používá pokud možno co nejobecnější
 pojem vyjadřující podstatu entity (její primární nebo hlavní účel).
-Například u publikací se použije „kniha“, případně „vícedílná kniha“
-(nikoliv literární či vědecký žánr, jako detektivka, román, drama,
-poezie, epos, monografie, biografie, studie), u periodicky vydávaných
-titulů se použije „periodikum“ (nikoliv časopis, sborník, občasník
-apod.), u budov se použije například „budova kina“ atp. Konkrétnější
-informace se zapisuje do PP „stručná charakteristika“.
+Například u publikací se použije „\ *kniha*\ “, případně „\ *vícedílná
+kniha*\ “ (nikoliv literární či vědecký žánr, jako detektivka, román,
+drama, poezie, epos, monografie, biografie, studie), u periodicky
+vydávaných titulů se uvádí „\ *periodikum*\ “ (nikoliv časopis, sborník,
+občasník apod.), u budov se použije například „\ *budova kina*\ “ atp.
+Konkrétnější informace se zapisuje do PP „Stručná charakteristika“.
 
    **Příklady PREF:**
 
@@ -1109,10 +1183,10 @@ V obecném doplňku lze používat spojku „\ *a*\ “.
    Vary, Česko : hrad a zámek)*
 
 4. Chronologický doplněk
-                        
 
-**Povinnost:** povinný PP za určitých okolností, v ostatních případech
-se neuvádí.
+
+**Povinnost:** povinný PP za určitých okolností, nepovinný v případě
+filmových a zvukových děl, v ostatních případech se neuvádí.
 
 **Pravidla:**
 
@@ -1120,7 +1194,7 @@ Používají se roky z datačních polí v událostech „Vznik“ a „Záni
 dílo stále existuje, resp. je stále vytvářeno, použije se údaj z události
 Vznik s otevřeným intervalem, např. „\ **Lidové noviny** *(1987-)*\ “ .
 
-Využívá se pouze, pokud existuje více chronologicky odlišitelných
+Povinně se využívá, pouze pokud existuje více chronologicky odlišitelných
 vývojových etap, nebo by mohlo dojít k záměně entit.
 
 Typ formy jména
@@ -1196,7 +1270,7 @@ b) první písemná zmínka.
 
 
 Pro výběr způsobu vzniku (dále též zjednodušeně „událost“) jsou
-rozhodující tato kritéria: pokud je známo datum vzniku díla/výtvoru nebo
+rozhodující tato kritéria: pokud je známo datum vzniku díla/výtvoru nebo jej
 lze odhadnout, použije se událost „Vznik“. Pokud jde o dataci formou
 první písemné zmínky, použije se událost „První písemná zmínka“.
 
@@ -1221,10 +1295,14 @@ známo, může se uvést kvalifikovaný odhad.
 **Pravidla:**
 
 a) autor/tvůrce (vztah) – vazba na archivní autoritní záznam (dále též
-   jen „záznam“) autora/tvůrce a jiné osoby a korporace, které se podílely
-   na vzniku díla; vztah je opakovatelný, případné upřesnění vztahu se
-   uvede do poznámky k tomuto vztahu (například režisér, autor libreta,
-   překladatel atp.),
+   jen „záznam“) autora/tvůrce; není-li uveden autor (autoři), pak se zde
+   v případě publikací či tiskem nevydaných děl napojují také editoři nebo
+   zpracovatelé sbírek, průvodců výstavami, edic historických pramenů, soupisů
+   apod., u kterých je jejich autorský přínos pro vznik dané publikace či
+   soupisu nesporný; vztah je opakovatelný, případné upřesnění vztahu se
+   uvede do poznámky k tomuto vztahu, například režisér (u filmu), editor
+   či zpracovatel (u edice historických pramenů, soupisu či průvodce
+   výstavou ad.), autor hudby (u oper a operet) atp.,
 
 b) dokument (vztah) – vazba na záznam dokumentu, který se týká vzniku,
 
@@ -1232,7 +1310,14 @@ c) místo (vztah) – vazba na záznam místa, případně místa vzniku, vydán
    apod.,
 
 d) entita související se vznikem (vztah) – vazba na záznam entit ze
-   všech tříd souvisejících se vznikem.
+   všech tříd souvisejících se vznikem; například zde lze napojit záznam
+   korporace či osoby, která byla zadavatelem či zakladatelem stavby.
+   U oper či operet se zde napojuje autor libreta. V případě publikací se
+   zde napojují záznamy osob, které se na vzniku dané publikace podílely
+   pouze částečně, například redaktoři, grafičtí zpracovatelé, ilustrátoři,
+   tiskaři, nakladatelé a další podobné profese. O jakou roli či úlohu při
+   vzniku daného díla se přesně jednalo, je možné napsat do PP „Poznámka“
+   k tomuto vztahu nebo to uvést v PP „Popis“ či „Dějiny“.
 
 
 3. Typ vzniku
@@ -1242,13 +1327,19 @@ d) entita související se vznikem (vztah) – vazba na záznam entit ze
 
 **Pravidla:** Výběr z číselníkové nabídky:
 
-a) vytvoření – používá se mj. u nevydaných autorských a uměleckých děl,
+a) vytvoření (používá se mj. u nevydaných autorských a uměleckých děl),
 
-b) vydání – počátek vydávání,
+b) vydání – počátek vydávání (používá se pro podtřídy „autorská
+   a umělecká díla“, „všeobecně známé dokumenty, smlouvy, zákony,
+   předpisy, normy“ a „vyznamenání, ceny, soutěžní trofeje“),
 
-c) první realizace,
+c) první realizace (nepoužívá se pro podtřídu „všeobecně známé dokumenty,
+   smlouvy, zákony, předpisy, normy“),
 
-d) počátek platnosti – např. počátek platnosti zákona,
+d) počátek platnosti – např. počátek platnosti zákona (používá se pro
+   podtřídy „všeobecně známé dokumenty, smlouvy, zákony, předpisy, normy“
+   a „programy, projekty, granty, rozvojové plány, kampaně, nemají-li
+   charakter korporace“),
 
 e) nespecifikovaný vznik.
 
@@ -1298,7 +1389,7 @@ b) poslední písemná zmínka.
 
 
 Pro výběr způsobu zániku (dále též zjednodušeně „událost“) jsou
-rozhodující tato kritéria: pokud je známo datum zániku díla/výtvoru nebo
+rozhodující tato kritéria: pokud je známo datum zániku díla/výtvoru nebo jej
 lze odhadnout, použije se událost „Zánik“. Pokud jde o dataci formou
 poslední písemné zmínky, použije se událost „Poslední písemná zmínka“.
 
@@ -1339,9 +1430,12 @@ c) entita související se zánikem (vztah) – vazba na záznam entit
 
 a) zničení/zánik,
 
-b) ukončení vydávání,
+b) ukončení vydávání (používá se pro podtřídy „autorská a umělecká
+   díla“, „všeobecně známé dokumenty, smlouvy, zákony, předpisy, normy“
+   a „vyznamenání, ceny, soutěžní trofeje“),
 
-c) poslední realizace,
+c) poslední realizace (nepoužívá se pro podtřídu „všeobecně známé
+   dokumenty, smlouvy, zákony, předpisy, normy“),
 
 d) nespecifikovaný zánik.
 
@@ -1393,7 +1487,7 @@ Popis (díla/výtvoru)
 
 **Povinnost:** nepovinný PP.
 
-**Pravidla:** popis současného stavu díla/výtvoru v širším rozsahu než
+**Pravidla:** popis současného stavu díla/výtvoru v širším rozsahu, než
 umožňuje stručná charakteristika.
 
 Dějiny (díla/výtvoru)
@@ -1449,7 +1543,7 @@ neuvádí.
 **Pravidla:**
 
 Definuje umístění dané entity. Uplatňuje se ve formě zápisu jako PP
-„Definiční bod“ nebo „Hranice“, možno použít obojí. Stavby, trasy,
+„Definiční bod“, nebo „Hranice“, možno použít obojí. Stavby, trasy,
 zásahy do přírodních útvarů s vlastním jménem nebo jinou identifikací
 a příslušná autorská a umělecká díla (například pomníky s trvalým
 umístěním v exteriéru) jsou lokalizovány stejným způsobem jako
