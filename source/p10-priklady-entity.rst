@@ -13,7 +13,7 @@ jménem (doplněk), stručná charakteristika*
 varianta 2: **hlavní část jména.** *vedlejší část jména (doplněk),
 stručná charakteristika*
 
-varianta 3: *hlavní část jména (doplněk), stručná charakteristika*
+varianta 3: **hlavní část jména** *(doplněk), stručná charakteristika*
 
 Variantní označení (VAR):
 
@@ -49,9 +49,9 @@ PREF: Obecný doplněk                                                          
 VAR: Hlavní část jména                                                                              Tolar
 Stručná charakteristika                                                                             protifašistický bojovník, voják, výsadkář, člen skupiny Silver A
 Vznik: typ                                                                                          narození
-Vznik: datace                                                                                       12. 7. 1919
+Vznik: datace                                                                                       12\. 7. 1919
 Zánik: typ                                                                                          úmrtí
-Zánik: datace                                                                                       2. 7. 1942
+Zánik: datace                                                                                       2\. 7. 1942
 =================================================================================================== ================================================================
 
 Příklad 2 – archivní autoritní záznam entity jakožto původce
@@ -76,13 +76,13 @@ Příklad 2 – archivní autoritní záznam entity jakožto původce
 +-------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Vznik: způsob vzniku                                                                | narození                                                                                                                                             |
 +-------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------+
-| Vznik: datace                                                                       | 12. 7. 1919                                                                                                                                          |
+| Vznik: datace                                                                       | 12\. 7. 1919                                                                                                                                         |
 +-------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Vznik: vztah – specifikace „místo“                                                  | Brunico (Itálie)                                                                                                                                     |
 +-------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Zánik: způsob zániku                                                                | úmrtí                                                                                                                                                |
 +-------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------+
-| Zánik: datace                                                                       | 2. 7. 1942                                                                                                                                           |
+| Zánik: datace                                                                       | 2\. 7. 1942                                                                                                                                          |
 +-------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Zánik: vztah – specifikace „místo“                                                  | Trnová (Pardubice, Pardubice, Česko)                                                                                                                 |
 +-------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -103,7 +103,7 @@ Příklad 2 – archivní autoritní záznam entity jakožto původce
 +-------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Související entity – specifikace „obor působnosti“                                  | odboj                                                                                                                                                |
 +-------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------+
-| Související entity – specifikace „významné aktivity“                                | Operace Silver A                                                                                                                                     |
+| Související entity – specifikace „významné aktivity“                                | Operace Silver A (1941 : Česko : výsadková operace)                                                                                                  |
 +-------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------+
 
 Podtřída fyzická osoba
@@ -155,7 +155,7 @@ Panovníci, příklad obecného doplňku:
 
    VAR: *Jan Lucemburský*; *Johann von Böhmen*; *von Luxemburg*, Johann;
    *Johannes der Blinde*; *de Luxembourg et de Bohême*, Jean; *Jean
-   l’Aveugle*; *John of Bohemia*; *John the Blind*
+   l'Aveugle*; *John of Bohemia*; *John the Blind*
 
    O7: **z Poděbrad**\ *, Jiří (král : 1420-1471), český král*
 
@@ -201,7 +201,8 @@ Osoba šlechtice, vládnoucího nesuverénnímu území vs. osoba šlechtice v 
 Papežové – nepreferované občanské jméno, přezdívka, příklad obecného doplňku:
                                                                              
 
-   O13: **Benedikt XVI.** *(papež : 1927-), emeritní papež*
+   O13: **Benedikt XVI.** *(papež : 1927-2022), 265. papež katolické
+   církve*
 
    VAR: *Ratzinger*, Joseph; *Ratzinger*, Josef; *Benedetto XVI.*;
    *Benedict XVI.*; *Boží rotvajler*
@@ -347,7 +348,7 @@ Cizinka s preferovanou českou variantou jména, šlechtickým titulem a přezd�
    premiérka a právnička, baronka*
 
    VAR: *Thatcher*, Margaret; *Thatcher*, Margaret Hilda; *Roberts*,
-   Margaret; *Thatcherová*, Margaret; *Iron Lady*; *Železná lady*
+   Margaret; *Iron Lady*; *Železná lady*
 
 Cizinka s preferovanou cizojazyčnou variantou jména:
                                                     
@@ -388,21 +389,20 @@ Osoby, o nichž není známo více údajů, ale evidují se:
    O38: **Šmíd**\ *, Karel (působnost 1890), předseda Sportovního klubu
    Hlinsko v okrese Chrudim*
 
-   O39: **Babáček**\ *, Kajetán Ing. (působnost 1910), profesor češtiny na
-   německém gymnáziu v Karlových Varech*
+   O39: **Babáček**\ *, Kajetán, Ing. (působnost 1910), profesor češtiny na
+   německém gymnáziu v Karlových Varech*
 
    O40: **Růžička**\ *, František (působnost 1938), žadatel o vydání
    osvědčení o státním občanství, bytem v Hlinsku v okrese Chrudim*
 
-   O41: **Prokop,** *Ing. (působnost 1963), autor textu mapy „Sčítání
-   dopravy: celoroční průměr za 24 hodin - 03 Západočeský kraj
-   1962-1963“*
+   O41: **Prokop**\ *, Ing. (působnost 1963), autor textu mapy „Sčítání
+   dopravy: celoroční průměr za 24 hodin - 03 Západočeský kraj 1962-1963“*
 
 Ruské jméno:
             
 
-   O42: **Gorbačov**\ *, Michail Sergejevič (prezident : 1931-), ruský
-   politik, nejvyšší představitel Sovětského svazu v letech 1985-1991*
+   O42: **Gorbačov**\ *, Michail Sergejevič (prezident : 1931-2022), ruský
+   politik, nejvyšší představitel Sovětského svazu*
 
    VAR: *Gorbačev*, Michail Sergejevič; *Горбачёв*, Михаил Сергеевич\ *;
    Горбачев*, Михаил Сергеевич; *Gorbachev*, Mikhail
@@ -449,11 +449,8 @@ Podtřída zvíře
    O50: **Laky z Dače** *(pes : 2017-), chovná fena plemene shetlandský
    ovčák*
 
-Třída Rod/větev rodu
+Třída Rod/rodina
 ~~~~~~~~~~~~~~~~~~~~
-
-Poznámka: V dalším textu je pro zjednodušení používáno jen slovo „rod“,
-nikoli slovní spojení „rod/rodina“.
 
 Příklad 1 – archivní autoritní záznam entity pro ostatní role
 (s výjimkou role původce – viz příklad 2)
@@ -534,11 +531,24 @@ Příklad 2 – archivní autoritní záznam entity jakožto původce
 Podtřída rod, rodina
 ^^^^^^^^^^^^^^^^^^^^
 
-Český panovnický rod:
+Český šlechtický a panovnický rod:
                      
 
-   Příklad R1: **Přemyslovci** *(rod/rodina : 9. st.-1306)*, *český
-   panovnický rod*
+   Příklad R1: **Přemyslovci** *(rod/rodina : 9. st.-1521)*, *český
+   šlechtický a panovnický rod*
+
+   *Poznámka: Záznam vyjadřuje celý přemyslovský rod včetně jeho opavské
+   větve, která vymřela roku 1521. Vedle této entity existují zvláštní
+   záznamy jednotlivých větví tohoto rodu:*
+
+   „\ **Přemyslovci.** *Hlavní větev (větev rodu : 9. st.-1306), český
+   panovnický rod*\ “
+
+   „\ **Přemyslovci.** *Opavská větev (větev rodu : asi 1255-1521), větev
+   šlechtického rodu s rodovým sídlem ve Slezsku*\ “
+
+   „\ **Děpoltici.** *Vedlejší větev Přemyslovců (větev rodu : asi
+   1120-1247), větev českého panovnického rodu*\ “ ad.
 
 Původem cizí rody s existující českou variantou jména:
                                                       
@@ -572,8 +582,8 @@ Původem cizí rody bez existující české varianty jména:
 Rod s více variantami jména:
                             
 
-   R7: **Mírkové ze Solopisk** *(rod/rodina : asi 1406-18. století)*,
-   *šlechtický rod původem z východních Čech*
+   R7: **Mírkové ze Solopisk** *(rod/rodina : asi 1406-18. st.)*,
+   *šlechtický rod původem z východních Čech*
 
    VAR: *Mírkové ze Solopisk a na Plaňanech*; *Mírkové ze Solopysk*
 
@@ -592,10 +602,10 @@ Rodina, o níž není známo více údajů, ale eviduje se:
 Podtřída větev rodu
 ^^^^^^^^^^^^^^^^^^^
 
-   R10: **Schwarzenbergové**\ *. Orlická větev (větev rodu : 1802-)*,
-   *větev šlechtického rodu s rodovým sídlem v Čechách*
+   R10: **Schwarzenbergové.** *Orlická větev (větev rodu : 1802-)*, *větev
+   šlechtického rodu s rodovým sídlem v Čechách*
 
-   VAR: *orlická větev Schwarzenbergů*; *sekundogenitura Schwarzenberků*
+   VAR: *orlická větev Schwarzenbergů*; *sekundogenitura Schwarzenbergů*
 
    R11: **Nosticové.** *Rokytnická větev (větev rodu : 1608-1890)*,
    *větev šlechtického rodu působícího ve Slezsku a Čechách*
@@ -641,9 +651,9 @@ VAR: Hlavní část jména                                                      
 VAR: Hlavní část jména                                                                                                    Bezirksbehörde in Karlsbad
 Stručná charakteristika                                                                                                   regionální orgán politické státní správy
 Vznik: způsob vzniku                                                                                                      vznik
-Vznik: datace                                                                                                             1. 12. 1928
+Vznik: datace                                                                                                             1\. 12. 1928
 Zánik: způsob zániku                                                                                                      zánik
-Zánik: datace                                                                                                             4. 10. 1938
+Zánik: datace                                                                                                             4\. 10. 1938
 Vztah – specifikace „sídlo“                                                                                               Karlovy Vary (Karlovy Vary, Česko)
 ========================================================================================================================= ========================================
 
@@ -685,7 +695,7 @@ Příklad 2 – archivní autoritní záznam entity jakožto původce
 +-------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Vznik: typ                                                                          | vznik změnou předchůdce                                                                                                                              |
 +-------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------+
-| Vznik: datace                                                                       | 1. 12. 1928                                                                                                                                          |
+| Vznik: datace                                                                       | 1\. 12. 1928                                                                                                                                         |
 +-------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Vznik: vztah – specifikace „předchůdce“                                             | Okresní správa politická Karlovy Vary (Karlovy Vary, Česko : 1919-1928)                                                                              |
 +-------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -693,9 +703,9 @@ Příklad 2 – archivní autoritní záznam entity jakožto původce
 +-------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Zánik: způsob zániku                                                                | zánik                                                                                                                                                |
 +-------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------+
-| Zánik: typ                                                                          | zánik zrušením/změnou                                                                                                                                |
+| Zánik: typ                                                                          | zánik ukončením činnosti                                                                                                                             |
 +-------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------+
-| Zánik: datace                                                                       | 4. 10. 1938                                                                                                                                          |
+| Zánik: datace                                                                       | 4\. 10. 1938                                                                                                                                         |
 +-------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Zánik: vztah – specifikace „nástupce“                                               | Sudetendeutsche Bezirkshauptmannschaft (Karlovy Vary, Karlovy Vary, Česko : 1938)                                                                    |
 +-------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -817,7 +827,7 @@ Podtřída administrativně vymezená území s vlastní správou
    VAR: *Allodial-Gut Tereschau*
 
    *Poznámka: Samostatný statek Terešov vznikl roku 1714. Předtím byl
-   spojen se statkem Hřešihlavy. Zkonfiskován byl roku 1948.*
+   spojen se statkem Hřešihlavy.*
 
    K5: **Herrschaft Theusing** *(Toužim, Karlovy Vary, Česko : 12.
    st.-1854), instituce patrimoniální a hospodářské správy*
@@ -940,7 +950,7 @@ Fáze vývoje úřadu včetně opakování stejného názvu v hlavní nebo vedle
    VAR: *ONV Chrudim*; *Okresní národní výbor Chrudim*
 
    K12.1: **Landrat Luditz** *(Žlutice, Karlovy Vary, Česko : 1938-1945),
-   regionální orgán politické státní správy*
+   regionální orgán německé okupační politické státní správy*
 
    VAR: *Landrát Žlutice*; *LR Žlutice*; *Úřad zemského rady Žlutice*
 
@@ -961,9 +971,9 @@ Fáze vývoje úřadu včetně opakování stejného názvu v hlavní nebo vedle
 
    VAR: *ONV Toužim*
 
-   *Poznámka: V roce 1949 byl politický okres Žlutice zrušen a jeho
-   převážná část se stala součásti nového okresu Toužim – viz zákon č.
-   3/1949 Sb., § 5, odst. 2, a příloha k tomuto zákonu, část I, bod 4,
+   *Poznámka: V roce 1949 byl politický okres Žlutice zrušen a jeho
+   převážná část se stala součástí nového okresu Toužim – viz zákon č.
+   3/1949 Sb., § 5, odst. 2, a přílohu k tomuto zákonu, část I, bod 4,
    řadové číslo 10.*
 
 Úřad s celostátní působností měnící sídlo:
@@ -992,9 +1002,9 @@ Fáze vývoje úřadu včetně opakování stejného názvu v hlavní nebo vedle
 Úřad s celostátní působností sídlící mimo hlavní město:
                                                        
 
-   K14: **Česko.** *Národní úřad pro kybernetickou a informační
-   bezpečnost* *(Brno, Brno-město, Česko : 2017- ), ústřední správní
-   orgán pro kybernetickou bezpečnost*
+   K14: **Česko.** *Národní úřad pro kybernetickou a informační bezpečnost
+   (Brno, Brno-město, Česko : 2017-), ústřední správní orgán pro
+   kybernetickou bezpečnost*
 
    VAR: *NÚKIB*
 
@@ -1015,7 +1025,7 @@ Fáze vývoje úřadu včetně opakování stejného názvu v hlavní nebo vedle
 
    VAR: *Německé státní ministerstvo pro Čechy a Moravu*
 
-Město/obec a jeho úřad:
+Město/obec a jeho/její úřad:
                        
 
    K17: **Magistrát Bechyně** *(Bechyně, Tábor, Česko : 1792-1850), úřad
@@ -1059,9 +1069,9 @@ Město/obec a jeho úřad:
 
    VAR: *ČNV Ostrov*; *Český národní výbor Ostrov*; *RNV Ostrov*
 
-   *Poznámka: Jedná se o revoluční orgán ustavený na začátku května 1945
-   z iniciativy skupiny Čechů, kteří byli za války totálně nasazení na
-   práci v Ostrově (něm. Schlackenwerth).*
+   *Poznámka: Jedná se o revoluční orgán ustavený na začátku května 1945
+   z iniciativy skupiny Čechů, kteří byli za války totálně nasazeni na
+   práci v Ostrově (něm. Schlackenwerth).*
 
    K21.3: **Místní správní komise Ostrov** *(Ostrov, Karlovy Vary, Česko :
    1945-1946), prozatímní úřad místní lidové správy a přenesené státní
@@ -1108,8 +1118,7 @@ Město/obec a jeho úřad:
    1990-2000), úřad městské správy a přenesené státní správy*
 
    VAR: *Městský úřad Karlovy Vary*; *Město Karlovy Vary* [typ formy
-   jména: zjednodušená podoba]\ *; Město Karlovy Vary* [typ formy jména:
-   zjednodušená podoba]
+   jména: zjednodušená podoba]
 
    *Poznámka: V České republice se až do roku 1992 úřady statutárních
    měst, které v nich plnily funkci obecního úřadu, nazývaly úřad města
@@ -1123,12 +1132,12 @@ Město/obec a jeho úřad:
 
    VAR: *MM Karlovy Vary*; *Město Karlovy Vary*
 
-   *Poznámka: V České republice mají od roku 2000 všechna statutární
-   města (členěná i nečleněná), svůj magistrát (zákon č. 128/2000 Sb., §
-   15, odst. 2).*
+   *Poznámka: V České republice mají od roku 2000 všechna statutární města
+   (členěná i nečleněná) svůj magistrát (zákon č. 128/2000 Sb., § 15,
+   odst. 2).*
 
-   K23: **Gemeindeamt Ullersgrün** *(Oldřiš, Merklín, Karlovy Vary, Česko :
-   1850-1945), úřad obecní a přenesené státní správy*
+   K23: **Gemeindeamt Ullersgrün** *(Oldřiš, Merklín, Karlovy Vary, Česko
+   : 1850-1945)*, *úřad obecní a přenesené státní správy*
 
    VAR: *Obecní úřad Oldřiš*; *Obec Oldřiš*; *Gemeinde Ullersloh*
 
@@ -1150,9 +1159,9 @@ Autonomní osada / část obce / čtvrť a její správní orgán:
    VAR: *Místní rychtářský úřad Rybáře*; *Osadní zastupitelstvo Rybáře*;
    *Ortsgemeinde Fischern*
 
-   *Poznámka: Rybáře jsou nyní částí obce Karlovy Vary nikoliv obce
-   Sedlec. PREF je odvozeno pouze z tištěného pramene, proto není uvedeno
-   v příloze č. 14. Do svého zániku používala korporace označení
+   *Poznámka: Rybáře jsou nyní částí obce Karlovy Vary, nikoliv obce
+   Sedlec. PREF je odvozeno pouze z tištěného pramene, proto není uvedeno
+   v příloze č. 14. Do svého zániku používala korporace označení
    „Ortsgericht“.*
 
    K26: **Židovská obec Třebíč** *(Třebíč, Třebíč, Česko : 1850-1931),
@@ -1160,9 +1169,8 @@ Autonomní osada / část obce / čtvrť a její správní orgán:
 
    VAR: *Judenstadt Trebitsch*; *Judengemeinde Trebitsch*
 
-   K27: **Osadní zastupitelstvo Nerad** *(Živanice, Pardubice, Česko :
-   působnost od 1875-1941), úřad samosprávy části obce podléhající
-   obecnímu úřadu*
+   K27: **Osadní zastupitelstvo Nerad** *(Nerad, Živanice, Pardubice,
+   Česko : působnost od 1875-1941), sbor pro správu osadního majetku*
 
    VAR: *Osadní úřad Nerad*; *Osadní výbor Nerad*; *OsZ Nerad*; *Osada
    Nerad*
@@ -1172,24 +1180,23 @@ Autonomní osada / část obce / čtvrť a její správní orgán:
    nařízení č. 265/1941 Sb., §§ 1–3.*
 
    K28: **Občanský výbor Čichalov** *(Čichalov, Karlovy Vary, Česko :
-   působnost od 1976-asi 1990), orgán lidové správy části obce
-   podléhající Městskému národnímu výboru Žlutice*
+   působnost od 1976-asi 1990), orgán místní lidové správy části obce*
 
    VAR: *Občanský výbor v Čichalově*; *OV Čichalov*; *ObV Čichalov*
 
    *Poznámka: Obec Čichalov byla místní částí města Žlutice pouze
    v letech 1975–1990.*
 
-   K29: **Místní výbor Nové Zákupy** *(Zákupy, Česká Lípa, Česko :
-   2009-), úřad samosprávy městské čtvrti podléhající městskému úřadu*
+   K29: **Místní výbor Nové Zákupy** *(Zákupy, Česká Lípa, Česko : 2009-),
+   orgán samosprávy městské čtvrti*
 
    VAR: *Místní výbor v Nových Zákupech*
 
-   *Poznámka: Jedná se pouze o městskou čtvrť (panelové sídliště);
-   v RÚIAN nejsou Nové Zákupy jako „část obce“ uvedeny.*
+   *Poznámka: Jedná se pouze o městskou čtvrť (převážně panelové
+   sídliště), nikoliv o část obce.*
 
    K30: **Osadní výbor Tašovice** *(Karlovy Vary, Karlovy Vary, Česko :
-   2017-), úřad samosprávy části obce podléhající magistrátu města*
+   2017-), orgán samosprávy části obce*
 
    VAR: *Osadní výbor v Tašovicích*; *Osada Tašovice*
 
@@ -1256,8 +1263,8 @@ Autonomní osada / část obce / čtvrť a její správní orgán:
    Karlovy Vary*; *Bezirk Karlsbad*
 
    K33.2: **Bezirksverwaltungskommission Karlsbad** *(Karlovy Vary,
-   Karlovy Vary, 1920-1928), úřad regionální samosprávy pro tehdejší
-   politický a soudní okres Karlovy Vary*
+   Karlovy Vary, Česko : 1920-1928), úřad regionální samosprávy pro
+   tehdejší politický a soudní okres Karlovy Vary*
 
    VAR: *Okres Karlovy Vary*; *Bezirk Karlsbad; Okresní správní komise
    Karlovy Vary*
@@ -1355,10 +1362,10 @@ Okresní soud – změny geografické působnosti v průběhu existence nejsou d
    VAR: *OS Žlutice*
 
    *Poznámka: Korporace zanikla se zánikem Okresního národního výboru
-   Žlutice v roce 1949 (*\ **viz příklad K12.3** *a nařízení ministra
-   spravedlnosti č. 11/1949 Sb., § 2, odst. 1, a příloha k tomuto
-   nařízení část II, bod 4, písm B). Obvod Okresního soudu Žlutice byl
-   rozdělen mezi Okresní soud Toužim a Okresní soud Podbořany.*
+   Žlutice v roce 1949 (*\ **viz příklad K12.3** *a nařízení ministra
+   spravedlnosti č. 11/1949 Sb., § 2, odst. 1, a příloha k tomuto nařízení
+   část II, bod 4, písm. B). Obvod Okresního soudu Žlutice byl rozdělen
+   mezi Okresní soud Toužim a Okresní soud Podbořany.*
 
 Ostatní orgány a organizační složky veřejné správy:
                                                    
@@ -1371,7 +1378,7 @@ Ostatní orgány a organizační složky veřejné správy:
    K36.2: **Moravskoslezské gubernium** *(Brno, Brno-město, Česko :
    1783-1849), orgán státní správy na zemské úrovni*
 
-   VAR: *Märisch-Schlesisches Gubernium*
+   VAR: *Mährisch-Schlesisches Gubernium*
 
    K37: **České místodržitelství** *(Praha, Česko : 1850-1918), orgán
    státní správy na zemské úrovni*
@@ -1429,10 +1436,10 @@ Podtřída sdružení organizací
    *Poznámka: Obecného doplňku je užito, aby byla tato korporace odlišena
    od samotné smlouvy, která patří do třídy „dílo/výtvor“.*
 
-   K44: **UITP** *(Brusel, Belgie : 1985-), organizace provozovatelů
+   K44: **UITP** *(Brusel, Belgie : 1885-), organizace provozovatelů
    veřejné dopravy, objednatelů dopravy, tvůrců dopravní politiky
-   a výzkumných organizací a dalších významných subjektů působících
-   v tomto oboru*
+   a výzkumných organizací a dalších významných subjektů působících
+   v tomto oboru*
 
    VAR: *Mezinárodní svaz veřejné dopravy*; *L’Union internationale des
    transports publics*; *International Association of Public Transport*
@@ -1446,21 +1453,16 @@ Podtřída sdružení organizací
 
    VAR: *Svaz německých okresů a měst v Čechách*
 
-   K 46.2: **Verband der deutschen Selbsverwaltungskörper in der
-   Tschechoslowakischen Republik** *(Teplice, Teplice, Česko :
-   1919-1938), sdružení německých samosprávných orgánů veřejné správy*
+   K46.2: **Verband der deutschen Selbstverwaltungskörper in der
+   Tschechoslowakischen Republik** *(Teplice, Teplice, Česko : 1919-1938),
+   sdružení německých samosprávných orgánů veřejné správy*
 
-   VAR: *Svaz německých samosprávných celků v Československé republice*;
-   *Verband der deutschen Selbsverwaltungskörper in der
+   VAR: *Svaz německých samosprávných celků v Československé republice*;
+   *Verband der deutschen Selbstverwaltungskörper in der
    tschecho-slowakischen Republik*
 
 Podtřída vojenské a bezpečnostní jednotky
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-   K47: **Československé legie** *(1914-1920), jednotky dobrovolnického
-   zahraničního vojenského odboje Čechů a Slováků*
-
-   VAR: *revoluční dobrovolná vojska*; *zahraniční československá vojska*
 
    K48: **Česká družina** *(1914-1916), jednotka dobrovolníků složená
    z Čechů žijících v Rusku a později též z českých válečných zajatců*
@@ -1488,22 +1490,20 @@ Podtřída vojenské a bezpečnostní jednotky
 
    VAR: *Vězeňská služba ČR*; *VS ČR*
 
-   K53: **Věznice Bory** *(správa věznice : Plzeň, Plzeň-město, Česko :
-   1997-), orgán zajišťující výkon trestu*
+   K53: **Věznice Bory** *(Jižní Předměstí, Plzeň, Plzeň-město, Česko :
+   1878-), orgán zajišťující výkon trestu*
 
-   VAR: *Bory*; Vězeňská *služba České republiky*. Věznice Plzeň;
-   *Věznice Plzeň*; *VS ČR*. Věznice Plzeň; *Borská věznice*
-
-   *Poznámka: Obecného doplňku je užito, aby byla tato korporace odlišena
-   od budovy věznice, která patří do třídy „dílo/výtvor“.*
+   VAR: *Bory*; *Vězeňská služba České republiky*. Věznice Plzeň; *Věznice
+   Plzeň*; *VS ČR*. Věznice Plzeň; *Borská věznice*
 
 Podtřída organizace založené za účelem podnikání
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-   K54: **Místní dráha Otrokovice - Zlín - Vizovice, a. s.** *(Zlín,
-   Zlín, Česko : 1898-1945), vlastník regionální železniční trati*
+   K54: **Místní dráha Otrokovice - Zlín - Vizovice, a. s.** *(Zlín, Zlín,
+   Česko : 1898-1948), vlastník regionální železniční trati*
 
-   VAR: *OZVD*; *Localbahn Otrokowitz - Zlin - Wisowitz*; *LOZW*
+   VAR: *OZVD*; *Localbahn Otrokowitz - Zlin - Wisowitz*; *LOZW*; *Místní
+   dráha Otrokovice - Zlín - Vizovice, národní správa ve Zlíně*
 
    *Poznámka: Korporace měla v průběhu vývoje více sídel, v geografickém
    doplňku je uvedeno poslední (*\ **viz kapitolu 9.3.1**\ *).*
@@ -1560,9 +1560,9 @@ Entity s přesným označením se zjištěnou působností:
    působnost od 1929-působnost do 1931), výrobní podnik zaměřený na
    produkci skleníků*
 
-   VAR: *Höntsh & Company, Tetschen an der Elbe*; *Höntsch a spol. Děčín
-   nad Labem*; *Höntsch a společníci Děčín nad Labem*; *Höntsch
-   Tetschen*; *Höntsch Děčín*
+   VAR: *Höntsch & Company, Tetschen an der Elbe*; *Höntsch a spol. Děčín
+   nad Labem*; *Höntsch a společníci Děčín nad Labem*; *Höntsch Tetschen*;
+   *Höntsch Děčín*
 
 Fáze vývoje podniku a jeho organizační začlenění:
                                                  
@@ -1592,23 +1592,22 @@ Fáze vývoje podniku:
    1901-1945]
 
    VAR: *Mlékařské družstvo táborské, s.r.o.* [datace použití jména:
-   1901-1945]; *Mlékařské družstvo táborské, s. r. o.* [datace použití
-   jména: 1901-1945]; *Mlékařské družstvo táborské, společnost s ručením
+   1901-1945]; *Mlékařské družstvo táborské, společnost s ručením
    omezeným* [datace použití jména: 1901-1945]; *Mlékařské družstvo
-   táborské, zapsané společenstvo s ručením obmezeným* [datace použití
-   jména: 1901-1945]; *Mlékařské družstvo táborské z. s. s r. o.
-   v Táboře* [datace použití jména: 1901-1945]; *Mlékařské družstvo
-   táborské zapsaná společnost s ručením omezeným v Táboře* [datace
-   použití jména: 1901-1945]; *MADETA, mlékařské družstvo táborské, s.
-   r. o.* [datace použití jména: 1945-1951]; *MADETA, mlékařské
-   družstvo táborské, společnost s ručením omezeným* [datace použití
-   jména: 1945-1951]; *MADETA, mlékařské družstvo táborské, z. s. s r.o.
-   v Táboře* [datace použití jména: 1945-1951]; *MADETA, mlékařské
-   družstvo táborské, zapsaná společnost s ručením omezeným v Táboře*
+   táborské, zapsané společenstvo s ručením obmezeným* [datace použití
+   jména: 1901-1945]; *Mlékařské družstvo táborské z. s. s r. o. v Táboře*
+   [datace použití jména: 1901-1945]; *Mlékařské družstvo táborské zapsaná
+   společnost s ručením omezeným v Táboře* [datace použití jména:
+   1901-1945]; *MADETA, mlékařské družstvo táborské, s. r. o.* [datace
+   použití jména: 1945-1951]; *MADETA, mlékařské družstvo táborské,
+   společnost s ručením omezeným* [datace použití jména: 1945-1951];
+   *MADETA, mlékařské družstvo táborské, z. s. s r.o. v Táboře* [datace
+   použití jména: 1945-1951]; *MADETA, mlékařské družstvo táborské,
+   zapsaná společnost s ručením omezeným v Táboře* [datace použití jména:
+   1945-1951]; *MADETA, mlékařské družstvo táborské, z.s. s r.o. v Táboře*
    [datace použití jména: 1945-1951]; *MADETA, mlékařské družstvo
-   táborské, z.s. s r.o. v Táboře* [datace použití jména: 1945-1951];
-   *MADETA, mlékařské družstvo táborské, s.r.o.* [datace použití jména:
-   1945-1951]; *Made in Tábor*; *MADETA*
+   táborské, s.r.o.* [datace použití jména: 1945-1951]; *Made in Tábor*;
+   *MADETA*
 
    *Poznámka k typu založení: Společnost se sama založila na ustavující
    valné hromadě 28. 4. 1901.* *Preferované označení bylo zvoleno podle
@@ -1662,16 +1661,12 @@ Fáze vývoje podniku:
    *Poznámka: Preferované označení bylo zvoleno podle kritéria e) jméno
    po dobu existence entity nejdéle používané (viz kapitolu 6.3.5).*
 
-   K65.2: **Evona, s. p. Chrudim** *(Chrudim, Chrudim, Česko :
-   1989-1993), výrobní podnik zaměřený na produkci textilu*
+   K65.2: **Evona, s. p. Chrudim** *(Chrudim, Chrudim, Česko : 1989-1994),
+   výrobní podnik zaměřený na produkci textilu*
 
    VAR: *Evona Chrudim*; *Evona, s.p., Chrudim*; *Evona, s.p. Chrudim*;
    *Evona, státní podnik, Chrudim*; *Evona, státní podnik Chrudim*;
    *Evona, s.p.*; *Evona, s. p.*; *Evona, státní podnik*
-
-   K65.3: **Evona, s. p. Chrudim** *(Chrudim, Chrudim, Česko :
-   1993-1994), zbytkový státní podnik pro vypořádání závazků z doby před
-   privatizací*
 
    K65.4: **Evona s.r.o.** *(Chrudim, Chrudim, Česko : 1992-2002),
    výrobní podnik zaměřený na produkci textilu* [datace použití jména:
@@ -1702,36 +1697,31 @@ Fáze vývoje podniku:
    VAR: *Evona Chrudim* [typ formy jména: zjednodušená]; *Evona, a.s.*;
    *Evona a.s.*; *Evona a. s.*; *Evona, akciová společnost*
 
-   K66.1: **SPT Praha, s. p.** *(Praha, Česko : 1989-1993), poskytovatel
-   telekomunikačních služeb* [datace použití jména: 1989-1992]
+   K66.1: **SPT Telecom, s. p.** *(Praha, Česko : 1989-2005), poskytovatel
+   telekomunikačních služeb, později zbytkový podnik pro vypořádání
+   závazků z doby před privatizací* [datace použití jména: 1993-2005]
 
-   VAR: *SPT Praha, státní podnik* [datace použití jména: 1989-1992];
-   *Správa pošt a telekomunikací* *Praha,* *s. p.* [datace použití
-   jména: 1989-1992]; *Správa pošt a telekomunikací Praha, státní
-   podnik* [datace použití jména: 1989-1992]; *SPT Telecom, státní
-   podnik* [datace použití jména: 1993]; *SPT Telecom*; *Telecom*; *SPT
-   Telecom, s. p.* [datace použití jména: 1993]; *Správa pošt
-   a telekomunikací Telecom, státní podnik* [datace použití jména:
-   1993]; *Správa pošt a telekomunikací Telecom, s. p.* [datace použití
-   jména: 1993]; *Telecom*
+   VAR: *SPT Praha, s. p.* [datace použití jména: 1989-1992]; *SPT Praha,
+   státní podnik* [datace použití jména: 1989-1992]; *Správa pošt
+   a telekomunikací Praha, s. p.* [datace použití jména: 1989-1992];
+   *Správa pošt a telekomunikací Praha, státní podnik* [datace použití
+   jména: 1989-1992]; *SPT Telecom, státní podnik* [datace použití jména:
+   1993-2005]; *SPT Telecom* [datace použití jména: 1993-2005]; *Telecom*
+   [datace použití jména: 1993-2005]; *Správa pošt a telekomunikací
+   Telecom, státní podnik* [datace použití jména: 1993]; *Správa pošt
+   a telekomunikací Telecom, s. p.* [datace použití jména: 1993]; *SPT
+   Telecom, s. p. v likvidaci* [datace použití jména: 2005]
 
-   *Poznámka: Preferované označení bylo zvoleno podle kritéria e) jméno
-   po dobu existence entity nejdéle používané (*\ **viz kapitolu 6.3.5**\ *).*
+   *Poznámka: Preferované označení bylo zvoleno podle kritéria e) jméno po
+   dobu existence entity nejdéle používané (*\ **viz kapitolu 6.3.5**\ *).
+   Změna ze státního podniku na zbytkový státní podnik a poté na státní
+   podnik v likvidaci nepatří mezi ty změny korporativnosti, v jejichž
+   případě se vytváří nový archivní autoritní záznam (*\ **viz kapitolu
+   9.2.1**\ *).*
 
-   K66.2: **SPT Telecom, s. p.** *(Praha, Česko : 1994-2005),* *zbytkový
-   státní podnik pro vypořádání závazků z doby před privatizací*
-
-   VAR: *Telecom*
-
-   K66.3: **SPT Telecom, s. p. v likvidaci** *(Praha, Česko : 2005),*
-   *zbytkový státní podnik pro vypořádání závazků z doby před
-   privatizací*
-
-   VAR: *Telecom*
-
-   K66.4: **O2 Czech Republic a.s.** *(Praha, Česko : 1993-),*
-   *poskytovatel telekomunikačních služeb* [datace použití jména: 2014-;
-   typ formy jména: úřední]
+   K66.2: **O2 Czech Republic a.s.** *(Praha, Česko : 1993-), poskytovatel
+   telekomunikačních služeb* [datace použití jména: 2014-; typ formy
+   jména: úřední]
 
    VAR: *SPT TELECOM, akciová společnost, zkratka: SPT TELECOM a.s.*
    [datace použití jména: 1993-1994; typ formy jména: úřední]; *SPT
@@ -1761,32 +1751,33 @@ Fáze vývoje podniku:
    zapsaných v obchodním rejstříku. V takových případech je uveden typ
    formy jména „úřední“.*
 
-   K67.1: **Max Helling, OHG** *(Újezdeček, Teplice, Česko : asi
-   1892-1940),* *výrobní podnik zaměřený na textilní výrobu*
+   K67.1: **Max Helling** *(firma : Újezdeček, Teplice, Česko : asi
+   1892-1946), výrobní podnik zaměřený na textilní výrobu*
 
-   VAR: *Max Helling*, *offene Handelsgesellschaft*; *Max Helling, v. o.
-   s.*; *Max Helling, veřejná obchodní společnost*; *Max Helling (firma :
-   Újezdeček, Teplice, Česko : asi 1892-1940)*
+   VAR: *Max Helling, OHG* [datace použití jména: asi 1892-1940]; *Max
+   Helling*, *offene Handelsgesellschaft* [datace použití jména: asi
+   1892-1940]; *Max Helling, v. o. s.* [datace použití jména: asi
+   1892-1940]; *Max Helling, veřejná obchodní společnost* [datace použití
+   jména: asi 1892-1940]; *Max Helling, Wirkwarenfabrik, K. G.* [datace
+   použití jména: 1940-1945]; *Max Helling, Wirkwarenfabrik,
+   Kommanditgesellschaft* [datace použití jména: 1940-1945]; *Max Helling,
+   Wirkwarenfabrik, KG* [datace použití jména: 1940-1945]; *Max Helling,
+   továrna na stávkové zboží, k. s.* [datace použití jména: 1940-1945];
+   *Max Helling, továrna na stávkové zboží, komanditní společnost* [datace
+   použití jména: 1940-1945]; *Max Helling, k. s., národní správa (firma :
+   Nové Modlany, Krupka, Teplice, Česko : asi 1892-1946)* [datace použití
+   jména: 1945-1946]; *Max Helling, komanditní společnost, národní správa*
+   [datace použití jména: 1945-1946]; *Max Helling, kom. spol., národní
+   správa* [datace použití jména: 1945-1946]
 
-   K67.2: **Max Helling, Wirkwarenfabrik, K. G.** *(Újezdeček, Teplice,
-   Česko : 1940-1945),* *výrobní podnik zaměřený na textilní výrobu*
+   *Poznámka: Změna z veřejné obchodní na komanditní společnost a poté na
+   národní správu v roce 1945 nepatří mezi ty změny korporativnosti,
+   v jejichž případě se vytváří nový archivní autoritní záznam (*\ **viz
+   kapitolu 9.2.1**\ *).*
 
-   VAR: *Max Helling, Wirkwarenfabrik, Kommanditgesellschaft*; *Max
-   Helling, Wirkwarenfabrik, KG*; *Max Helling, továrna na stávkové
-   zboží, k. s.*; *Max Helling, továrna na stávkové zboží, komanditní
-   společnost*; *Max Helling (firma : Újezdeček, Teplice, Česko :
-   1940-1945)*
-
-   K67.3: **Max Helling, k. s., národní správa** *(Nové Modlany, Krupka,
-   Teplice, Česko : 1945-1946),* *výrobní podnik zaměřený na textilní
-   výrobu*
-
-   VAR: *Max Helling, komanditní společnost, národní správa*; *Max
-   Helling, kom. spol., národní správa*
-
-   K67.4: **TOSTA, továrny stávkového zboží, n. p..** *Závod 7, dříve Max
+   K67.2: **TOSTA, továrny stávkového zboží, n. p..** *Závod 7, dříve Max
    Helling (Nové Modlany, Krupka, Teplice, Česko : 1946-působnost do
-   1947),* *výrobní podnik zaměřený na textilní výrobu*
+   1947), výrobní podnik zaměřený na textilní výrobu*
 
    VAR: *TOSTA, továrny stávkového zboží, národní podnik. Závod 7, dříve
    Max Helling*
@@ -1813,22 +1804,29 @@ Příklady korporací provozujících tentýž výrobní objekt:
 Fyzické osoby jako podnikatelské subjekty:
                                           
 
-   K69.1: **D. R. Schöniger, litographische Kunstanstalt, Buch und
-   Steindruckerei** *(Ostrov, Ostrov, Karlovy Vary, Česko : 1911-1945),
-   tiskařský podnik*
+   K69: **D. R. Schöniger, litographische Kunstanstalt, Buch und
+   Steindruckerei** *(Ostrov, Ostrov, Karlovy Vary, Česko : 1911-asi
+   1950), tiskařský podnik* [datace použití jména: 1911-1945]
 
    VAR: *Dominik Robert Schöniger, litografický ústav, knihtiskárna
-   a kamenotisk*; *Schöniger Ostrov*; *knihtiskárna Schöniger Ostrov*;
-   *tiskárna Schöniger Ostrov*
+   a kamenotisk* [datace použití jména: 1911-1945]; *Schöniger Ostrov*;
+   *knihtiskárna Schöniger Ostrov*; *tiskárna Schöniger Ostrov*; *Dominik
+   Schöniger, knihtiskárna, národní správa* [datace použití jména:
+   1945-asi 1950]; *D. Schöniger, národní správa* [datace použití jména:
+   1945-asi 1950]; *Schöniger, národní správa Ostrov* [datace použití
+   jména: 1945-asi 1950]; *Schöniger národní správa Ostrov* [datace
+   použití jména: 1945-asi 1950]; *knihtiskárna Schöniger Ostrov národní
+   správa* [datace použití jména: 1945-asi 1950]; *knihtiskárna Schöniger
+   Ostrov, národní správa* [datace použití jména: 1945-asi 1950];
+   *tiskárna Schöniger Ostrov, národní správa* [datace použití jména:
+   1945-asi 1950]; *tiskárna Schöniger Ostrov národní správa* [datace
+   použití jména: 1945-asi 1950]
 
-   K69.2: **Dominik Schöniger, knihtiskárna, národní správa** *(Ostrov,
-   Ostrov, Karlovy Vary, Česko : 1945-asi 1950), tiskařský podnik*
-
-   VAR: *D. Schöniger, národní správa*; *Schöniger, národní správa
-   Ostrov*; *Schöniger národní správa Ostrov*; *knihtiskárna Schöniger
-   Ostrov národní správa*; *knihtiskárna Schöniger Ostrov, národní
-   správa*; *tiskárna Schöniger Ostrov, národní správa*; *tiskárna
-   Schöniger Ostrov národní správa*
+   *Poznámka: Preferované označení bylo zvoleno podle kritéria e) jméno po
+   dobu existence entity nejdéle používané (*\ **viz kapitolu 6.3.5**\ *).
+   Změna na národní správu v roce 1945 nepatří mezi ty změny
+   korporativnosti, v jejichž případě se vytváří nový archivní autoritní
+   záznam (*\ **viz kapitolu 9.2.1**\ *).*
 
    K70: **Ing. Václav Vlk** *(firma : Zelený pruh, Praha, Česko : 1994-),
    podnikatel provozující nákup a prodej zboží*
@@ -1893,8 +1891,9 @@ Podtřída náboženské organizace a instituce
    *Poznámka: Farnost byla zrušena k 31. 12. 2004 sloučením
    s Římskokatolickou farností Ostrov.*
 
-   K78: **Farní úřad Praha - Staré Město** *(řeckokatolický : Praha,
-   Česko : 1969-), místní organizační jednotka řeckokatolické církve*
+   K78: **Farní úřad Praha - Staré Město** *(řeckokatolický : Staré Město,
+   Praha, Česko : 1969-), místní organizační jednotka řeckokatolické
+   církve*
 
    VAR: *Farní úřad řeckokatolické církve u svatého Klimenta Praha -
    Staré Město*; *Farní úřad u svatého Klimenta; Řeckokatolická farnost
@@ -1913,8 +1912,8 @@ Podtřída náboženské organizace a instituce
    chevra kadiša Cheb*; *Chevra kadiša Cheb*
 
    K81: **Církev československá husitská.** *Náboženská obec Karlovy Vary
-   (Karlovy Vary, Karlovy Vary, Česko), místní organizační jednotka
-   církve*
+   (Karlovy Vary, Karlovy Vary, Karlovy Vary, Česko), místní organizační
+   jednotka církve*
 
    VAR: *Náboženská obec Církve československé husitské v Karlových
    Varech*; *CČSH.* Náboženská obec Karlovy Vary
@@ -2011,60 +2010,59 @@ Podtřída kulturní, výchovné, výzkumné a zdravotnické organizace a instit
    VAR: *Zařízení služeb pro Ministerstvo vnitra.* Lázeňský komplex
    Tosca; *Tosca*
 
-   K89: **Léčebna dlouhodobě nemocných Nejdek** *(Nejdek, Karlovy Vary,
-   Česko : 1980-), zdravotnické zařízení hospitalizační* [datace použití
-   jména: 1980-2013]
+   K89.1: **Léčebna dlouhodobě nemocných Nejdek** *(Nejdek, Nejdek,
+   Karlovy Vary, Česko : 1980-2013), zdravotnické zařízení hospitalizační*
 
-   VAR: *Léčebna dlouhodobě nemocných v Nejdku* [datace použití jména:
-   1980-2013]; *Léčebna dlouhodobě nemocných, příspěvková organizace
-   Nejdek*; *Léčebna dlouhodobě nemocných, p. o. Nejdek*; *LDN Nejdek*
-   [datace použití jména: 1980-2013]; *LDN v Nejdku* [datace použití jména:
-   1980-2013]; *Eldéenka Nejdek; Zařízení následné rehabilitační a hospicové
-   péče Nejdek* [datace použití jména: 2013-]; *Zařízení následné
-   rehabilitační a hospicové péče v Nejdku* [datace použití jména: 2013-];
-   *Zařízení následné rehabilitační a hospicové péče, příspěvková organizace
-   Nejdek* [datace použití jména: 2013-]; *REHOS - Zařízení následné
-   rehabilitační a hospicové péče Nejdek* [datace použití jména: 2013-];
-   *REHOS Nejdek* [datace použití jména: 2013-]
+   VAR: *Léčebna dlouhodobě nemocných v Nejdku*; *Léčebna dlouhodobě
+   nemocných, příspěvková organizace Nejdek*; *Léčebna dlouhodobě
+   nemocných, p. o. Nejdek*; *LDN Nejdek*; *LDN v Nejdku*; *Eldéenka
+   Nejdek*
 
-   K90: **Ústav sociální péče pro dospělé občany Horní Bříza,
-   příspěvková organizace** *(Horní Bříza, Plzeň-sever, Česko : 1974-),
-   zařízení denní sociální péče* [datace použití jména: 1974-2007; typ
-   formy jména: úřední]
+   K89.2: **Zařízení následné rehabilitační a hospicové péče Nejdek**
+   *(Nejdek, Nejdek, Karlovy Vary, Česko : 2013-), zdravotnické zařízení
+   následné hospitalizační péče*
 
-   VAR: *Ústav sociální péče pro dospělé občany v Horní Bříze* [datace
-   použití jména: 1974-2007; typ formy jména: zjednodušená podoba];
-   *Ústav sociální péče pro dospělé občany Horní Bříza* [datace použití
-   jména: 1974-2007; typ formy jména: zjednodušená podoba]; *Ústav
-   sociální péče pro dospělé občany Horní Bříza, p. o.* [datace použití
-   jména: 1974-2007]; *ÚSP Horní Bříza* [datace použití jména:
-   1974-2007; typ formy jména: zkratka/akronym]; *ÚSP v Horní Bříze*
-   [datace použití jména: 1974-2007; typ formy jména: zkratka/akronym];
-   *Domov pro osoby se zdravotním postižením Horní Bříza, příspěvková
-   organizace* [datace použití jména: 2007-; typ formy jména: úřední];
-   *Domov pro osoby se zdravotním postižením Horní Bříza, p. o.* [datace
-   použití jména: 2007-]; *Domov pro seniory Horní Bříza* [datace
-   použití jména: 2007-; typ formy jména: zjednodušená podoba]; *Domov
-   Horní Bříza* [datace použití jména: 2007-; typ formy jména:
-   zjednodušená podoba]
+   VAR: *Zařízení následné rehabilitační a hospicové péče v Nejdku*;
+   *Zařízení následné rehabilitační a hospicové péče, příspěvková
+   organizace Nejdek*; *REHOS - Zařízení následné rehabilitační
+   a hospicové péče Nejdek*; *REHOS Nejdek*
 
-   *Poznámka: Variantní označení vycházejí ze změn zapsaných v obchodním
-   rejstříku. V takových případech je uveden typ formy jména „úřední“.*
+   K90.1: **Ústav sociální péče pro dospělé občany Horní Bříza,
+   příspěvková organizace** *(Horní Bříza, Plzeň-sever, Česko :
+   1974-2007), zařízení pro sociální péči o handicapované* [typ formy
+   jména: úřední]
+
+   VAR: *Ústav sociální péče pro dospělé občany v Horní Bříze* [typ formy
+   jména: zjednodušená podoba]; *Ústav sociální péče pro dospělé občany
+   Horní Bříza* [typ formy jména: zjednodušená podoba]; *Ústav sociální
+   péče pro dospělé občany Horní Bříza, p. o.*; *ÚSP Horní Bříza* [typ
+   formy jména: zkratka/akronym]; *ÚSP v Horní Bříze* [typ formy jména:
+   zkratka/akronym]
+
+   K90.2: **Domov pro osoby se zdravotním postižením Horní Bříza,
+   příspěvková organizace** *(Horní Bříza, Plzeň-sever, Česko : 2007-),
+   zařízení denní sociální péče* [typ formy jména: úřední]
+
+   VAR: *Domov pro osoby se zdravotním postižením Horní Bříza, p. o.*;
+   *Domov pro seniory Horní Bříza* [typ formy jména: zjednodušená podoba];
+   *Domov Horní Bříza* [typ formy jména: zjednodušená podoba]
 
 Podtřída nadace a nadační fondy
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-   K91: **Dr. P. Maurus Pfannerer´sche Schulstiftung** *(Krásné Údolí,
-   Krásné Údolí, Karlovy Vary, Česko : 1892-asi 1938),* *nadace určená na
-   podporu chudých žáků*
+   K91: **Školní nadace pátera Dr. Maura Pfannerera** *(Krásné Údolí,
+   Krásné Údolí, Karlovy Vary, Česko : 1892-asi 1938), instituce
+   provozující nadační činnost*
 
-   VAR: *Doktor Pater Maurus Pfannerer´sche Schulstiftung*; *Dr. P.
-   Maurus Pfannerersche Schulstiftung*; *Školní nadace Dr. Pátera Maura
-   Pfannerera*; *Školní nadace Maura Pfannerera*; *Pfannererova školní
-   nadace*
+   VAR: *Dr. P. Maurus Pfannerer´sche Schulstiftung; Doktor Pater Maurus
+   Pfannerer´sche Schulstiftung*; *Dr. P. Maurus Pfannerersche
+   Schulstiftung*; *Školní nadace Dr. Pátera Maura Pfannerera*; *Školní
+   nadace Maura Pfannerera*; *Pfannererova školní nadace*
 
-   *Poznámka: Nadace byla spravována a příspěvky z ní byly rozdělovány
-   obecním zastupitelstvem města Krásné Údolí.*
+   *Poznámka: Jazyk preferovaného označení byl zvolen* **podle kapitoly
+   9.3.1, zde Hlavní část jména, poslední odstavec, úvodní věta** *a*
+   **podle přílohy č. 14.** *Nadace byla spravována a příspěvky z ní byly
+   rozdělovány obecním zastupitelstvem města Krásné Údolí.*
 
    K92: **Jubilejní nadace učitelstva okresu novobydžovského** *(Nový
    Bydžov, Hradec Králové, Česko : 1897-působnost do 1953),* *instituce
@@ -2117,14 +2115,14 @@ Podtřída profesní a zájmové organizace
    *Cech pekařů, mlynářů, tesařů a koželuhů v Klenčí pod Čerchovem*
    [datace použití jména: 1822-1860]
 
-   *Poznámka: Preferované označení bylo zvoleno podle kritéria e) jméno
-   po dobu existence entity nejdéle používané (*\ **viz kap. 6.3.5**\ *)*.
-   *V únoru 1822 požádal před celým cechovním shromážděním Martin Kohout,
-   koželužský tovaryš, aby směl vstoupit do cechu. Došlo proto ke změně
-   jména korporace.*
+   *Poznámka: Preferované označení bylo zvoleno podle kritéria e) jméno po
+   dobu existence entity nejdéle používané (*\ **viz kapitolu 6.3.5**\ *),
+   jazyk označení byl stanoven* **podle kapitoly 9.3.1, zde Hlavní část
+   jména, poslední odstavec** *a* **podle přílohy č. 14**\ *.*
 
-   K98: **Obchodní a živnostenská komora Plzeň** *(Plzeň, Plzeň-město,
-   Česko : 1850-1948), profesní sdružení podnikatelů*
+   K98: **Obchodní a živnostenská komora Plzeň** *(Plzeň, Plzeň-město,
+   Česko : 1850-1948), profesní sdružení hájící zájmy obchodu, průmyslu
+   a živností, poradní orgán ministerstva*
 
    VAR: *Obchodní a živnostenská komora v Plzni*; *Handels- und
    Gewerbe-Kammer in Pilsen*; *Handels- und Gewerbekammer in Pilsen*;
@@ -2137,9 +2135,9 @@ Podtřída profesní a zájmové organizace
 
    VAR: *OSK.* Místní skupina Chlumec nad Cidlinou
 
-   K100: **Republikánský svaz Československých statkářů a nájemců
-   v Praze.** *Odbočka Plzeň (Plzeň, Plzeň-město, Česko :
-   1928-1943), profesní sdružení zemědělců*
+   K100: **Republikánský svaz Československých statkářů a nájemců
+   v Praze.** *Odbočka Plzeň (Plzeň, Plzeň-město, Česko : 1928-1943),
+   místní organizace profesního sdružení zemědělců*
 
    VAR: *Svaz českých statkářů a nájemců v Praze.* Odbočka Plzeň [datace
    použití jména: 1939-1943]
@@ -2161,30 +2159,41 @@ Podtřída spolky, společenské organizace
    Böhmen; Kaiserliche königliche Ökonomisch-Patriotische Gesellschaft im
    Königreiche Böhmen*
 
-   K103.1: **Sokol** *(Praha, Česko : 1889-1952), ústřední řídící orgán
-   zájmového tělovýchovného sdružení*
+   K103.1: **Sokol.** *Československá obec sokolská (Praha, Česko :
+   1889-1952), ústřední spolek zájmového tělovýchovného sdružení*
 
    VAR: *Česká obec sokolská*; *Československá obec sokolská*; *Č.O.S.*;
    *Č. O. S.*; *ČOS*
 
-   K103.2: **Sokol** *(Praha, Česko, 1990-), ústřední řídící orgán
-   zájmového tělovýchovného sdružení*
+   K103.2: **Sokol.** *Česká obec sokolská (Praha, Česko : 1990-),
+   ústřední spolek zájmového tělovýchovného sdružení*
 
    VAR: *Česká obec sokolská*; *Č.O.S*.; *Č. O. S*.; *ČOS*
+
+   K103.3: **Sokol.** *Předsednictvo České obce sokolské (Praha, Česko :
+   1990-), nejvyšší řídicí orgán zájmového tělovýchovného sdružení*
+
+   VAR: *Sokol.* Předsednictvo ČOS; *Česká obec sokolská.* Předsednictvo;
+   *Č.O.S.* Předsednictvo; *Č. O. S.* Předsednictvo; *ČOS.* Předsednictvo
+
+   K103.4: **Sokol** *(1862-), české a celosvětové sokolské hnutí*
+
+   K103.5: **Sokol** *(Rakousko : 1867-), rakouská obec sokolská na
+   celostátní úrovni*
 
    K104.1: **Sokol.** *Tělocvičná jednota Karlovy Vary (Karlovy Vary,
    Karlovy Vary, Česko : 1919-1952), místní organizace zájmového
    tělovýchovného sdružení*
 
    VAR: *T. J. Karlovy Vary*; *T.J. Karlovy Vary*; *TJ Karlovy Vary*;
-   *Československá obec Sokolská.* Tělocvičná jednota Karlovy Vary
+   *Československá obec sokolská.* Tělocvičná jednota Karlovy Vary
 
    K104.2: **Sokol.** *Tělocvičná jednota Karlovy Vary (Karlovy Vary,
    Karlovy Vary, Česko : 1990-), místní organizace zájmového
    tělovýchovného sdružení*
 
    VAR: *T. J. Karlovy Vary*; *T.J. Karlovy Vary*; *TJ Karlovy Vary*;
-   *Česká obec Sokolská.* Tělocvičná jednota Karlovy Vary
+   *Česká obec sokolská.* Tělocvičná jednota Karlovy Vary
 
    K105: **Výbor pro postavení památníku padlým Nový Hradec Králové** *(Nový Hradec Králové, Hradec Králové, Hradec Králové, Česko : 1923),
    místní zájmové sdružení pro podporu konkrétního záměru*
@@ -2193,9 +2202,9 @@ Podtřída spolky, společenské organizace
    sdružení*
 
    VAR: *Česká archivní společnost, o. s.*; *Česká archivní společnost,
-   občanské sdružení*; *Česká archivní společnost, z. s.* [doba
-   používání jména od: 13. 5. 2016]; *Česká archivní společnost, zapsaný
-   spolek* [doba používání jména od: 13. 5. 2016]; *ČAS*
+   občanské sdružení*; *Česká archivní společnost, z. s.* [datace použití
+   jména od: 13. 5. 2016]; *Česká archivní společnost, zapsaný spolek*
+   [datace použití jména od: 13. 5. 2016]; *ČAS*
 
    *Poznámka: Změna z občanského sdružení na zapsaný spolek nepatří mezi
    ty změny korporativnosti, v jejichž případě se vytváří nový archivní
@@ -2203,13 +2212,13 @@ Podtřída spolky, společenské organizace
 
    K107: **Svaz knihovníků a informačních pracovníků České republiky** *(Praha, Česko : 1990-),* *odborné sdružení*
 
-   VAR: *Svaz knihovníků a informačních pracovníků České republiky z.s.*
-   [doba používání jména od: 18. 2. 2020]; *Svaz knihovníků
-   a informačních pracovníků České republiky zapsaný spolek* [doba
-   používání jména od: 18. 2. 2020]; *SKIP*
+   VAR: *Svaz knihovníků a informačních pracovníků České republiky z.s.*
+   [datace použití jména od: 18. 2. 2020]; *Svaz knihovníků a informačních
+   pracovníků České republiky zapsaný spolek* [datace použití jména od:
+   18. 2. 2020]; *SKIP*
 
-   K108: **Sdružení hasičů Čech, Moravy a Slezska** *(Praha, Česko :
-   1991-), ústřední řídící organizace zájmového hasičského sdružení*
+   K108: **Sdružení hasičů Čech, Moravy a Slezska** *(Praha, Česko :
+   1991-), ústřední řídicí organizace zájmového hasičského sdružení*
 
    VAR: *SH ČMS*
 
@@ -2245,19 +2254,19 @@ Vnitřní organizační jednotka (pobočný spolek) uváděná s nadřízenou ko
    VAR: *Místní jednota Československé obce legionářské ve Skutči*;
    *ČSOL.* Místní jednota Skuteč; *ČSOL Skuteč*
 
-Další příklady z třídy korporace
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Další příklady ze třídy korporace
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Vnitřní organizační jednotky uváděné v preferovaném označení s nadřízenými korporacemi a bez nich:
                                                                                                   
 
 Poznámka: Vnitřní organizační jednotky se uvádějí bez hierarchicky
-nadřazených celků pouze, pokud je jejich samostatné označení
-srozumitelné, nezaměnitelné a obecně vžité.
+nadřízených celků, pouze pokud je jejich samostatné označení srozumitelné,
+nezaměnitelné a obecně vžité **– viz kapitolu 9.3.1**.
 
-   K113.1: **Rakousko 1867-1918.** *K. k. Handelsministerium.
-   Lokalbahnamt (Vídeň, Rakousko : 1894-1896), organizační součást
-   ministerstva obchodu pro záležitostí místních drah*
+   K113.1: **Rakousko 1867-1918.** *K. k. Handelsministerium. Lokalbahnamt
+   (Vídeň, Rakousko : 1894-1896), organizační součást ministerstva obchodu
+   pro záležitosti místních drah*
 
    VAR: *Úřad místních drah*; *C. k. Ministerstvo obchodu.* Úřad místních
    drah; *Ministerstvo obchodu.* Úřad místních drah; *Císařsko-královské
@@ -2266,7 +2275,7 @@ srozumitelné, nezaměnitelné a obecně vžité.
 
    K113.2: **Rakousko 1867-1918.** *K. k. Eisenbahnministerium.
    Lokalbahnamt (Vídeň, Rakousko : 1896-?), organizační součást
-   ministerstva železnic pro záležitostí místních drah*
+   ministerstva železnic pro záležitosti místních drah*
 
    VAR: *Úřad místních drah*; *C. k. Ministerstvo železnic.* Úřad
    místních drah; *Ministerstvo železnic Vídeň.* Úřad místních drah;
@@ -2444,14 +2453,13 @@ Fáze vývoje korporace:
    VAR: *I. Obecná škola Rybáře*; *I. Obecná škola v Rybářích*; *I.*
    *Volksschule in Fischern*; *gemischte I.* *Volksschule in Fischern*
 
-   *Poznámka: V roce 1910 byl školní obvod celého tehdejšího města Rybáře
+   *Poznámka: V roce 1910 byl školní obvod celého tehdejšího města Rybáře
    rozdělen do dvou celků – I. školní obvod (Rybáře-Staré Město
-   a Rybáře-Horní Nové Město) a II. školní obvod (Rybáře-Nové Město).
-   Dosavadní Dívčí obecná škola Rybáře, která sídlila v Rybářích-Staré
-   Město a byla určena pro žákyně z celého původního školního obvodu,
-   byla změněna na smíšenou (chlapeckou a dívčí) školu a sloužila pouze
-   pro žáky a žákyně pouze z I. školního obvodu (odtud i označení
-   korporace).*
+   a Rybáře-Horní Nové Město) a II. školní obvod (Rybáře-Nové Město).
+   Dosavadní Dívčí obecná škola Rybáře, která sídlila v Rybářích-Staré
+   Město a byla určena pro žákyně z celého původního školního obvodu, byla
+   změněna na smíšenou (chlapeckou a dívčí) školu a sloužila pouze pro
+   žáky a žákyně z I. školního obvodu (odtud i označení korporace).*
 
    K120.4.1.1: **I. Mädchen-Volksschule Fischern** *(Rybáře, Karlovy
    Vary, Karlovy Vary, Česko : 1921-1945), škola základního všeobecného
@@ -2488,26 +2496,25 @@ Fáze vývoje korporace:
    v Rybářích*; *Knaben-Volksschule in Fischern*; *Knabenvolksschule in
    Fischern*
 
-   *Poznámka: Od 1. 9. 1897 byla tehdejší smíšená Obecná škola v Rybářích
+   *Poznámka: Od 1. 9. 1897 byla tehdejší smíšená Obecná škola v Rybářích
    rozdělena na dvě samostatné korporace – chlapeckou obecnou školu
-   a dívčí obecnou školu. Dívčí obecná škola zůstala v původní budově
-   v Rybářích-Staré Město, kdežto chlapecká obecná škola byla záhy nato
-   přestěhována do novostavby školy v Rybářích-Nové Město. Následující
-   fáze vývoje této korporace jsou obdobné jako* **v příkladech K120.4.1,
-   K120.4.1.1, K120.4.1.2.**\ *, tedy II. Volksschule Fischern v letech
-   1910-1920, II. Mädchen-Volksschule Fischern v letech 1921-1945 a II.
-   Knaben-Volksschule Fischern v letech 1921-1945.*
+   a dívčí obecnou školu. Dívčí obecná škola zůstala v původní budově
+   v Rybářích-Staré Město, kdežto chlapecká obecná škola byla záhy nato
+   přestěhována do novostavby školy v Rybářích-Nové Město. Následující
+   fáze vývoje této korporace jsou obdobné jako* **v příkladech K120.4.1,
+   K120.4.1.1, K120.4.1.2**\ *, tedy II. Volksschule Fischern v letech
+   1910-1920, II. Mädchen-Volksschule Fischern v letech 1921-1945 a II.
+   Knaben-Volksschule Fischern v letech 1921-1945.*
 
    K121.1: **Bürgerschule Fischern** *(Rybáře, Karlovy Vary, Karlovy
    Vary, Česko : 1903-1940), škola základního všeobecného vzdělávání*
 
-   VAR: *Měšťanská škola Rybáře*; *Měšťanská škola v Rybářích*;
+   VAR: *Měšťanská škola Rybáře*; *Měšťanská škola v Rybářích*;
    *Bürgerschule in Fischern*; *gemischte Bürgerschule in Fischern*;
-   *Bürgerschule in Karlsbad-Fischern* [datace použití jména:
-   1939-1945]; *gemischte Bürgerschule in Karlsbad-Fischern* [datace
-   použití jména: 1939-1945]; *Měšťanská škola v Karlových
-   Varech-Rybářích*; *smíšená* *Měšťanská škola v Karlových
-   Varech-Rybářích*
+   *Bürgerschule in Karlsbad-Fischern* [datace použití jména: 1939-1940];
+   *gemischte Bürgerschule in Karlsbad-Fischern* [datace použití jména:
+   1939-1940]; *Měšťanská škola v Karlových Varech-Rybářích*; *smíšená
+   Měšťanská škola v Karlových Varech-Rybářích*
 
    *Poznámka: V roce 1939 bylo tehdejší město Rybáře připojeno
    k sousednímu městu Karlovy Vary, proto je v označení korporace doložen
@@ -2537,9 +2544,9 @@ Fáze vývoje korporace:
    dívčí škola v Rybářích*
 
    *Poznámka: Hlavní školy byly zavedeny od počátku školního roku (11. 9.
-   1941) na základě Zákona o změně říšského zákona o povinné školní
+   1941) na základě Zákona o změně říšského zákona o povinné školní
    docházce (něm. „Gesetz zur Änderung des Reichsschulpflichtgesetzes“)
-   z 16. 5. 1941, vydáno v Reichsgesetzblatt I, 1941, s. 282.*
+   z 16. 5. 1941, vydaného v Reichsgesetzblatt I, 1941, s. 282.*
 
    K121.2.1: **Knaben**-**Bürgerschule Karlsbad-Fischern** *(Rybáře,
    Karlovy Vary, Karlovy Vary, Česko : 1940-1941), škola základního
@@ -2553,16 +2560,16 @@ Fáze vývoje korporace:
 
    K121.2.2: **Hauptschule für Jungen Karlsbad-Fischern** *(Rybáře,
    Karlovy Vary, Karlovy Vary, Česko : 1941-1945), škola základního
-   všeobecného vzdělávání pro dívky*
+   všeobecného vzdělávání pro chlapce*
 
    VAR: *Hlavní škola pro chlapce Karlovy Vary-Rybáře*; *Hlavní škola pro
-   chlapce v Karlových Varech-Rybářích*; *Hauptschule für Knaben in
-   Karlsbad-Fischern*; *Hauptschule für Knaben in Fischern*; *Hlavní
-   škola pro chlapce v v Rybářích*; *Chlapecká hlavní škola v Rybářích*;
-   *Hlavní chlapecká škola v Rybářích*; *6 kl. Hauptchule für Knaben in
+   chlapce v Karlových Varech-Rybářích*; *Hauptschule für Knaben in
+   Karlsbad-Fischern*; *Hauptschule für Knaben in Fischern*; *Hlavní škola
+   pro chlapce v Rybářích*; *Chlapecká hlavní škola v Rybářích*; *Hlavní
+   chlapecká škola v Rybářích*; *6 kl. Hauptschule für Knaben in
    Fischern*; *6-klassige Hauptschule für Knaben in Fischern*; *6-třídní
-   hlavní škola pro chlapce v Rybářích*; *III. Hauptschule für Jungen in
-   Karlsbad-Fischern*; *III. Hlavní škola pro chlapce v Karlových
+   hlavní škola pro chlapce v Rybářích*; *III. Hauptschule für Jungen in
+   Karlsbad-Fischern*; *III. Hlavní škola pro chlapce v Karlových
    Varech-Rybářích*; *Hauptschule für Jungen in Karlsbad-Fischern*;
    *Hauptschule für J. in Karlsbad-Fischern*
 
@@ -2608,8 +2615,8 @@ Fáze vývoje korporace:
 Shoda jména korporace se jménem jiné entity:
                                             
 
-   K124: **Budovatel** *(Chrudim, Chrudim, Česko : redakce : 1950-1990),
-   orgán pro řízení obsahové a věcné náplně periodika*
+   K124: **Budovatel** *(redakce : Chrudim, Chrudim, Česko : 1950-1990),
+   orgán pro řízení obsahové a věcné náplně periodika*
 
    VAR: *Budovatel: orgán chrudimského OV KSČ a ONV* [datace použití
    jména: 1965-1990]; *Budovatel: orgán chrudimského okresního výboru
@@ -2634,8 +2641,8 @@ Korporace, která nevznikla:
 Zahraniční korporace:
                      
 
-   K126: **Sicherheitsdienst** *(Berlín, Německo : 1931-1945), vnitřní
-   zpravodajská služba*
+   K126: **Sicherheitsdienst** *(Berlín, Německo : 1931-1945),
+   zpravodajská služba SS*
 
    VAR: *SD*; *Bezpečnostní služba*
 
@@ -2741,7 +2748,7 @@ Příklad 2 – archivní autoritní záznam entity jakožto původce
 | Zánik: vztah – specifikace „místo“                                    | Praha, Česko                                                                                                                                                         |
 +-----------------------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Dějiny                                                                | Sjezd se konal ve dnech 25. – 29. května 1949 v tehdejším Sjezdovém (nynějším Průmyslovém) paláci v Praze. Zúčastnilo se ho 2346 delegátů. Předsedou strany byl      |
-|                                                                       | zvolen Klement Gottwald, generálním tajemníkem Rudolf Slánský. Jednalo se o první sjezd Komunistické strany Československa po převzetí moci v únoru 1948…            |
+|                                                                       | zvolen Klement Gottwald, generálním tajemníkem Rudolf Slánský. Jednalo se o první sjezd Komunistické strany Československa po převzetí moci v únoru 1948...          |
 +-----------------------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Související entity – specifikace „místo konání“                       | Praha, Česko                                                                                                                                                         |
 +-----------------------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -2788,7 +2795,7 @@ Jednorázové akce:
    československých legionářů s rakousko-uherskými a německými vojsky na
    východní frontě první světové války*
 
-   VAR: *Zborovská bitva*; *Zborov, bitva*; Зборовское сражение
+   VAR: *zborovská bitva*; *Zborov, bitva*; Зборовское сражение
 
    U7: **letní olympijské hry** *(14 : 1948 : Londýn, Velká Británie),
    14. ročník novodobých letních olympijských her*
@@ -2876,7 +2883,7 @@ Významné dny, svátky:
    U19: **Velikonoce** *(asi 50- : svátek), křesťanský svátek na oslavu
    zmrtvýchvstání Ježíše Krista*
 
-   VAR: *pascha*
+   VAR: *Pascha*
 
    U20: **První máj** *(1889- : svátek), mezinárodní dělnický svátek*
 
@@ -2976,7 +2983,7 @@ Příklad 2 – komplexní archivní autoritní záznam entity
 +------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------+
 | Vznik: vztah – specifikace „autor/tvůrce“                                                | Seeling, Bernard Otto (1850-1895), sochař a restaurátor                                                                                         |
 +------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------+
-| Vznik: vztah – specifikace „autor/tvůrce“ – poznámka                                     | B. O. Seeling je tvůrce sousoší podle návrhu Ludvíka Šimka                                                                                      |
+| Vznik: vztah – specifikace „autor/tvůrce“ – poznámka                                     | B\. O. Seeling je tvůrce sousoší podle návrhu Ludvíka Šimka                                                                                     |
 +------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------+
 | Vznik: vztah – specifikace „dokument“                                                    | Pamětní spis k odhalení sousoší svatých Cyrila a Metoděje (Vilém Nikodém : rukopis)                                                             |
 +------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -3063,7 +3070,7 @@ Podtřída autorská a umělecká díla
    VAR: *Witcher*; *Wiedźmin*
 
    D12: **Louskáček** *(Petr Iljič Čajkovskij : balet), baletní pohádka
-   s vánoční tématikou*
+   s vánoční tematikou*
 
    D13: **Prodaná nevěsta** *(Bedřich Smetana : opera), komická opera
    o třech dějstvích*
@@ -3096,12 +3103,12 @@ Díly, části, pořadí, vydání, překlady:
 Fáze vývoje periodika:
                       
 
-   D19.1.: **Listy Hudební matice**\ *, hudební časopis vycházející
-   v letech 1921-1927*
+   D19.1: **Listy Hudební matice**\ *, hudební časopis vycházející v letech
+   1921-1927*
 
    *Poznámka: Pod tímto jménem vycházel 1. – 6. ročník časopisu.*
 
-   D19.2.: **Tempo** *(1927-1948), hudební časopis*
+   D19.2: **Tempo** *(periodikum : 1927-1948), hudební časopis*
 
    VAR: *Tempo. Listy Hudební matice* [datace použití jména:
    1927-1935]; *Tempo. List pro hudební kulturu* [datace použití jména:
@@ -3116,8 +3123,8 @@ Fáze vývoje periodika:
 
    *Existovaly i další časopisy stejného jména.*
 
-   D20: **Západní Morava** *(1997-), periodikum věnované regionální
-   historii okresů Žďár nad Sázavou a Třebíč*
+   D20: **Západní Morava** *(periodikum : 1997-), periodikum věnované
+   regionální historii okresů Žďár nad Sázavou a Třebíč*
 
    VAR: *Západní Morava. Vlastivědný sborník* [datace použití jména:
    1997-2016]; *Západní Morava. Vlastivědná revue* [datace použití
@@ -3187,24 +3194,46 @@ Podtřída vyznamenání, ceny, soutěžní trofeje
 
    VAR: *cena Nobelova za fyziku*; *Nobelpriset i fysik*
 
-   D28.3: **Nobelova cena** *(Erik Lindberg : medaile : 1901-), medaile
-   předávaná laureátům Nobelovy ceny za fyziku, chemii, lékařství
-   a literaturu bez vyobrazení na zadní straně*
+   D28.3: **Nobelova cena** *(medaile : 1901-), medaile předávaná
+   laureátům Nobelovy ceny za fyziku, chemii, lékařství a literaturu bez
+   vyobrazení na zadní straně*
 
-   D28.4: **Nobelova cena** *(Erik Lindberg : medaile : 1902-), medaile
-   předávaná laureátům Nobelovy ceny za fyziku, chemii, lékařství
-   a literaturu s oboustranným vyobrazením*
+   D28.4: **Nobelova cena** *(medaile : 1902-), medaile předávaná
+   laureátům Nobelovy ceny za fyziku, chemii, lékařství a literaturu
+   s oboustranným vyobrazením*
 
-   D28.5: **Nobelova cena za mír** *(Gustav Vigeland : medaile), medaile
-   předávaná laureátům Nobelovy ceny za mír*
+   D28.5: **Nobelova cena za mír** *(medaile), medaile předávaná laureátům
+   Nobelovy ceny za mír*
 
-   D29.1: **Řád Bílého lva**\ *, nejvyšší státní vyznamenání České
-   republiky*
+   D29.1.1: **Československý řád Bílého lva** *(ocenění), československé
+   státní vyznamenání*
 
-   VAR: *Československý řád Bílého lva*
+   [datace použití jména 1922-1990]
 
-   D29.2: **Řád Bílého lva** *(Michal Vitanovský : předmět : 1994-),
-   insignie Řádu Bílého lva udělovaná oceněným od roku 1994*
+   VAR: *Řád Bílého lva* [datace použití jména 1990-1992]
+
+   D29.1.2: **Řád Bílého lva** *(ocenění : 1994-), nejvyšší státní
+   vyznamenání České republiky*
+
+   *Poznámka k příkladům D28.1 až 2 a D29.1.1 až 2: Jedná se o abstraktní
+   vyjádření pro dané ocenění dle kapitoly 11.2.3, Podtřída „vyznamenání,
+   ceny, soutěžní trofeje“, písm. a).*
+
+   D29.2: **Řád Bílého lva** *(předmět : 1994-), insignie Řádu Bílého lva
+   udělovaná oceněným od roku 1994*
+
+   D29.3: **Řád Bílého lva** *(řetěz : 1994-)*
+
+   *Poznámka: část entity.*
+
+   D29.4: **Řád Bílého lva** *(občanská skupina I. třídy : 1994-)*
+
+   *Poznámka: verze entity.*
+
+   *Poznámka k příkladům D28.3 až 4 a D29.2 až 4: Jedná se o vyjádření pro
+   konkrétní předměty, které ocenění vyjadřují ve fyzické podobě dle
+   kapitoly 11.2.3, Podtřída „vyznamenání, ceny, soutěžní trofeje“, písm.
+   b).*
 
    D30: **Cena Alfréda Radoka**\ *, výroční cena udělovaná za umělecké
    výkony v rámci českého divadla*
@@ -3258,8 +3287,7 @@ Podtřída názvy společenských, dětských her
 
    D44: **slepá bába** *(hra)*
 
-   D45: **Dostihy a sázky,** *desková hra vytvořená v Československu
-   inspirovaná celosvětovou deskovou hrou Monopoly*
+   D45: **Dostihy a sázky** *(desková hra)*
 
    D46: **Zaklínač** *(počítačová hra)*
 
@@ -3305,7 +3333,7 @@ Zaniklý dům:
             
 
    D54: **dům čp. 37/I** *(Filištínská, Chrudim, Chrudim, Česko : dům :
-   asi 14. století-1995), zaniklý středověký dům*
+   asi 14. st.-1995), zaniklý středověký dům*
 
 Dům se stejným číslem popisným jako měl zaniklý dům:
                                                     
@@ -3317,19 +3345,19 @@ Dům se stejným číslem popisným jako měl zaniklý dům:
 Stadion známý pod různými jmény:
                                 
 
-   D56: **Letní stadion čp. 831/IV** *(V Průhonech, Chrudim, Chrudim,
-   Česko : stavba), všesportovní stadion*
+   D56: **Stadion Emila Zátopka** *(V Průhonech, Chrudim, Chrudim, Česko :
+   stavba), všesportovní stadion*
 
-   VAR: *Stadion Emila Zátopka Chrudim*; *Letní stadion Chrudim*;
-   *Stadion MFK Chrudim*; *Stadion AFK Chrudim*; *Letní stadion AFK
-   Chrudim*; *Atletický stadion Chrudim*; *Transporťácký stadion
-   Chrudim*; *Stadion Transporty Chrudim*
+   VAR: *Letní stadion čp. 831/IV*; *Letní stadion Chrudim*; *Stadion MFK
+   Chrudim*; *Stadion AFK Chrudim*; *Letní stadion AFK Chrudim*;
+   *Atletický stadion Chrudim*; *Transporťácký stadion Chrudim*; *Stadion
+   Transporty Chrudim*
 
 Stavby:
        
 
    D57: **Pražský hrad** *(Hradčany, Praha, Česko : stavba), komplex
-   budov; sídlo hlavy českého státu*
+   budov, sídlo hlavy českého státu*
 
    D58: **Bečov nad Teplou** *(Bečov nad Teplou, Karlovy Vary, Česko :
    hrad a zámek), soubor historických staveb*
@@ -3538,7 +3566,7 @@ Obecný doplněk: kontinent/světadíl
 
 Geografický doplněk: *neuvádí se*
 
-Doplňující vysvětlení: Vzhledem k zjednodušení, tzn. ztotožnění
+Doplňující vysvětlení: Vzhledem ke zjednodušení, tzn. ztotožnění
 kontinentu se světadílem, byly geografické objekty tohoto typu zařazeny
 do podtřídy „administrativně či jinak lidmi vymezená území“.
 
@@ -3615,49 +3643,48 @@ Markrabství moravské (1182-1918) nebo Země moravská (1918-1928) a další
 podobná území jakožto dílčí správní části státního útvaru jsou evidované
 jako „země“. Obojí viz níže.
 
-   G1.1: **Velkomoravská říše** *(9. st.-asi 907), historický státní
-   útvar rozkládající se především na území Česka a Slovenska*
+   Příklad G1.1: **Velkomoravská říše** *(9. st.-asi 907), historický
+   státní útvar rozkládající se především na území Česka a Slovenska*
 
    VAR: *Velká Morava*
 
-   G1.2: **České knížectví** *(9. st.-1198), historický státní útvar
-   rozkládající se především na území Česka*
+   Příklad G1.2: **České knížectví** *(9. st.-1198), historický státní
+   útvar rozkládající se především na území Česka*
 
    VAR: *knížectví České*
 
    *Poznámka: O knížectví šlo s výjimkou let 1085–1092 a 1158–1172.*
 
-   G1.3: **České království** *(1198-1918), historický státní útvar
-   rozkládající se především na území Čech*
+   Příklad G1.3: **České království** *(1198-1918), historický státní
+   útvar rozkládající se především na území Čech*
 
    VAR: *království České*
 
    *Poznámka: Nezaměňovat se jménem země Koruny české.*
 
-   G1.4: **země Koruny české** *(1348-1918), historický státní útvar,
-   který byl tvořen svazkem zemí pod svrchovaností českého krále – České
-   království, Moravské markrabství, Opavské knížectví a jednotlivá
-   slezská knížectví a Lužice*
+   Příklad G1.4: **země Koruny české** *(1348-1918), historický státní
+   útvar, který byl tvořen svazkem zemí pod svrchovaností českého krále –
+   České království, Moravské markrabství, Opavské knížectví a jednotlivá
+   slezská knížectví a Lužice*
 
    VAR: *Koruna česká*
 
-   G1.5: **Československo** *(1918-1992), historický státní útvar
-   rozkládající se především na území Česka a Slovenska*
+   Příklad G1.5: **Československo** *(1918-1992), historický státní útvar
+   rozkládající se především na území Česka a Slovenska*
 
    VAR: *Republika československá* [datace použití jména: 1918-1960];
    *stát československý* [datace použití jména: 1918-1938];
    *Československá republika* [datace použití jména: 1918-1960];
    *Česko-Slovenská republika* [datace použití jména: 1938-1939];
    *Československá socialistická republika* [datace použití jména:
-   1960-1990]; *Česká a Slovenská Federativní republika* [datace
-   použití jména: 1990-1992]; *Česká a Slovenská Federatívna Republika*
-   [datace použití jména: 1990-1992]; *RČS* [datace použití jména:
-   1919-1939]; *ČSR* [datace použití jména: 1919-1939]; *ČSSR*
-   [datace použití jména: 1960-1990]; *ČSFR* [datace použití jména:
-   1990-1992]; *první republika* [datace použití jména: 1918-1938];
-   *druhá republika* [datace použití jména: 1938-1939]; *třetí
-   republika* [datace použití jména: 1945-1948], *Česko-Slovensko*
-   [datace použití jména: 1938-1939]
+   1960-1990]; *Česká a Slovenská Federativní Republika* [datace použití
+   jména: 1990-1992]; *Česká a Slovenská Federatívna Republika* [datace
+   použití jména: 1990-1992]; *RČS* [datace použití jména: 1919-1939];
+   *ČSR* [datace použití jména: 1919-1939]; *ČSSR* [datace použití jména:
+   1960-1990]; *ČSFR* [datace použití jména: 1990-1992]; *první republika*
+   [datace použití jména: 1918-1938]; *druhá republika* [datace použití
+   jména: 1938-1939]; *třetí republika* [datace použití jména: 1945-1948],
+   *Česko-Slovensko* [datace použití jména: 1938-1939]
 
    *Poznámka: Období protektorátní správy v letech 1939-1945, tzn. území
    Protektorátu Čechy a Morava, je evidováno jako typ geografického
@@ -3713,10 +3740,9 @@ Vývoj státních útvarů jakožto předchůdců Rakouska:
 
    VAR: *Herzogtum Österreich* [němčina]
 
-   G5.3: **Rakouské arcivévodství** *(1453-1806), historický státní
-   útvar, který vznikl povýšením Rakouského vévodství pod vládou
-   habsburské dynastie a jejich následnické habsbursko-lotrinské
-   dynastie*
+   G5.3: **Rakouské arcivévodství** *(1453-1806), historický státní útvar,
+   který vznikl povýšením Rakouského vévodství pod vládou habsburské
+   dynastie a její následnické habsbursko-lotrinské dynastie*
 
    VAR: *Erzherzogtum Österreich* [němčina]
 
@@ -3883,10 +3909,9 @@ Současné Polsko vnímané kontinuálně od roku 1918:
 
    G10: **Polsko**
 
-   VAR: *Druhá polská republika* [s datací použití jména: 1918-1939];
-   *Polská republika* [1945-1952]; *Polská lidová republika*
-   [1952-1989]; *Třetí polská republika* [1989-2005]; *Čtvrtá polská
-   republika* [2005-]
+   VAR: *Druhá polská republika* [datace použití jména: 1918-1939];
+   *Polská republika* [1945-1952]; *Polská lidová republika* [1952-1989];
+   *Třetí polská republika* [1989-2005]; *Čtvrtá polská republika* [2005-]
 
    *Poznámka: Období nacistické okupační správy (Generální gouvernement)
    je evidováno jako typ geografického objektu „jiná vymezená území“ –
@@ -4565,8 +4590,8 @@ Konkrétně:
 • v Rakousku = Bezirk; statutární města (Statutarstadt) se
   evidují jako „obec se širší působností“
 
-• na Ukrajině, v Rusku, Bělorusku, Lotyšsku, Moldavsku
-  a Ázerbájdžánu = rajon;
+• na Ukrajině, v Rusku, Bělorusku, Lotyšsku, Moldavsku a Ázerbájdžánu =
+  rajón;
 
 • v Maďarsku = járás;
 
@@ -4584,20 +4609,20 @@ a košické okresy, ze kterých netvoříme městské části/obvody, nýbrž je
 evidujeme jako „okresy“ napojené přímo na Bratislavský, resp. Košický
 kraj.
 
-Názvy okresu se zapisují formou jmen jejich center/sídel s výjimkou
-případů, kdy v úředním jméně centrum/sídlo okresu uvedeno není. U entit
+Názvy okresů se zapisují formou jmen jejich center/sídel s výjimkou
+případů, kdy v úředním jméně centrum/sídlo okresu uvedeno není. U entit
 mimo ČR se název okresu zapisuje českým ekvivalentem, pakliže
-i u archivního autoritního záznamu entity reprezentující toto
-centrum/sídlo je rovněž v preferovaném označení použita čeština (např.
-u okresů Mnichov v Bavorsku, Zhořelec v Sasku ad.).
+i u archivního autoritního záznamu entity reprezentující toto
+centrum/sídlo je rovněž v preferovaném označení použita čeština (např.
+u okresů Mnichov v Bavorsku, Budyšín v Sasku ad.).
 
-Jestliže sídlo okresu uvedené není, použije se v hlavní části jména
-úřední jméno okresu s vynecháním samostatných slov „Landkreis“ nebo
-„Kreis“ (Německo), „powiat“ (Polsko) nebo obdobně u jiných států, pokud
-je uvedeno formou samostatného obecného pojmu před nebo za vlastním
-jménem. To tedy neplatí pro případy, kdy jsou tato označení součástí
-složeného jména okresu, např. „\ *Ilm-Kreis*\ “, „\ *Rhein-Sieg-Kreis*\ “ či
-„\ *Ostalbkreis*\ “ v Německu; „\ *Krasnogvardějský rajón*\ “ v Rusku.
+Jestliže sídlo okresu uvedené není, použije se v hlavní části jména úřední
+jméno okresu s vynecháním samostatných slov „Landkreis“ nebo „Kreis“
+(Německo), „powiat“ (Polsko) nebo obdobně u jiných států, pokud je uvedeno
+formou samostatného obecného pojmu před nebo za vlastním jménem. To tedy
+neplatí pro případy, kdy jsou tato označení součástí složeného jména
+okresu, např. „\ *Ilm-Kreis*\ “, „\ *Rhein-Sieg-Kreis*\ “ či „\ *Ostalbkreis*\ “
+v Německu.
 
 Důvodem je používání jména okresu v rámci geografického doplňku, u něhož
 je žádoucí zkrácená forma.
@@ -4621,9 +4646,9 @@ Vývoj dvou politických okresů a jejich sloučení:
 
    G75.3: **Frýdek** *(Česko : okres : 1901-1942), politický okres*
 
-   *Poznámka: Mezi léty 1868-1901 nebyl politický okres Frýdek zřízen.*
+   *Poznámka: V letech 1868–1901 nebyl politický okres Frýdek zřízen.*
 
-   + paralelně
+   \+ paralelně
 
    G75.4: **Místek** *(Česko : okres : 1850-1855), politický okres*
 
@@ -4632,11 +4657,11 @@ Vývoj dvou politických okresů a jejich sloučení:
 
    G75.6: **Místek** *(Česko : okres : 1868-1942), politický okres*
 
-   V roce 1942 došlo k zrušení politického okresu Frýdek a začlenění
+   V roce 1942 došlo ke zrušení politického okresu Frýdek a začlenění
    příslušného soudního okresu do politického okresu Místek:
 
    G75.7: **Místek** *(Česko : okres : 1942-1949), historický politický
-   okres vzniklý sloučením okresu Frýdek a Místek*
+   okres vzniklý sloučením okresů Frýdek a Místek*
 
    VAR: *Frýdek* [datace použití jména: „\ *1943-1945*\ “, neboť došlo
    k záměně jmen]
@@ -4683,13 +4708,13 @@ Příklady v zahraničí:
 
    VAR: Горњи Милановац [srbština]
 
-   G81: **Krasnogvardějský rajón** *(Rusko : okres), správní území
-   v Bělgorodské oblasti s centrem Birjuč*
+   G81: **Krasnogvardějský** *(Rusko : okres), správní území v Bělgorodské
+   oblasti s centrem Birjuč*
 
    VAR: Красногвардейский район [ruština]
 
-   *Poznámka: Upřednostněno úřední jméno „Krasnogvardějský rajón“, neboť
-   se liší jméno centra okresu (Birjuč) od jména okresu.*
+   *Poznámka: Upřednostněno úřední jméno „Krasnogvardějský“, neboť se liší
+   jméno centra okresu (Birjuč) od jména okresu.*
 
    G82: **Ljachavičy** *(Bělorusko : okres), správní území na severu
    Brestské oblasti*
@@ -4730,7 +4755,7 @@ Příklady v zahraničí:
    G87: **Görlitz** *(Německo : okres), správní území v saské části Horní
    Lužice*
 
-   VAR: *Zhořelec* [němčina]
+   VAR: *Zhořelec* [čeština]
 
 Soudní okres
 ''''''''''''
@@ -4764,8 +4789,8 @@ Obecný doplněk: část státu
 Geografický doplněk: stát
 
 Doplňující vysvětlení: Pro současné i zaniklé administrativně vymezené
-vnitřní části suverénního státního útvaru, které nejdou ztotožnit
-s jiným typem geografického objektu ze skupiny „vnitřní část státu“ (viz
+vnitřní části suverénního státního útvaru, které nelze ztotožnit s jiným typem
+geografického objektu ze skupiny „vnitřní část státu“ (viz
 níže kapitolu Geografické objekty – hierarchie administrativního
 zařazení). Konkrétní typ části státu (např. arrondissement, prefektura)
 se uvede do stručné charakteristiky, výjimkou je německá okupační správa
@@ -4807,9 +4832,15 @@ Obecný doplněk: vojenský újezd
 Geografický doplněk: stát (případně současný okres, pokud celý vojenský
 újezd obsáhne).
 
-Doplňující vysvětlení: Vojenské újezdy v ČR. U nezaniklých entit se
+Doplňující vysvětlení: Vojenské újezdy v ČR a SR. U nezaniklých entit se
 chronologický doplněk neuvádí. V případě, že má entita vyplněnou událost
 zánik, jako chronologický doplněk se uvádí „zaniklo“.
+
+Vojenské prostory, újezdy a cvičiště mimo ČR a SR se zapisují jako typ
+geografického objektu „jiná vymezená území“. Obdobně je možné postupovat
+i v případě zaniklých entit tohoto typu v ČR nebo SR, ale pouze pokud
+nejde o vojenský újezd ve smyslu správního členění, nebo pokud to nelze
+zjistit (např. cvičiště SS Benešov).
 
    Příklady:
 
@@ -4831,8 +4862,8 @@ mají i širší působnost (geografickou, kompetenční). V ČR je tímto typem
 evidována pouze Praha (nikoli obce s rozšířenou působností, tzv. ORP).
 Na Slovensku jsou to Bratislava a Košice. V Polsku jde o „města s právy
 okresu“, v Německu města typu „městský okres (kreisfreie Stadt)“,
-v Rakousku statutární města (Statutarstädte) aj. Ve Slovinsku se takto
-evidují občiny, respektive jejich centra. Občiny jsou napojené přímo na
+v Rakousku statutární města (Statutarstädte) aj. Ve Slovinsku se takto evidují
+občiny. Občiny jsou napojené přímo na
 stát, jejich podřízená sídla pak jako „část obce“.
 
    Příklady:
@@ -4896,19 +4927,19 @@ Doplňující vysvětlení:
 • Obce, městečka a města v ČR a SR. V zahraničí sídelní lokality
   odpovídající stejné úrovni.
 
-• V případě Polska se zde evidují skutečné sídelní lokality
-  (miejscowości), tedy města a vesnice, nikoli gminy (které se v našem
+• V případě Polska se zde evidují skutečné sídelní lokality
+  (miejscowości), tedy města a vesnice, nikoli gminy (které se v našem
   pojetí blíží spíše střediskovým obcím či malým okresům). Příslušnost ke
   gmině se uvádí ve stručné charakteristice\ *.* Jako zdroj pro územně
   správní členění Polska slouží Krajowy rejestr urzędowy podziału
   terytorialnego kraju (TERYT) – **viz přílohu č. 13**. Sídelní lokality
-  (miejscowości) s typem “miasto” nebo “wieś”se v IS CAM zapisují jako typ
-  geografického objektu “obec”. Jejich nižší úroveň (“część miasta” nebo
-  “część”) pak jako typ “část obce”. Další nižší úrovně jako typ “nižší
-  sídelní jednotka”.
+  (miejscowości) s typem „miasto“ nebo „wieś“ se v IS CAM zapisují jako
+  typ geografického objektu „obec“. Jejich nižší úroveň („część miasta“
+  nebo „część“) pak jako typ „část obce“. Další nižší úrovně jako typ
+  „nižší sídelní jednotka“.
 
-• V Chorvatsku se takto evidují opčiny, respektive jejich centra. Další
-  podřízená sídla opčin pak jako jejich „část obce“. Opčiny jsou napojené
+• V Chorvatsku se takto evidují opčiny. Další podřízená sídla opčin pak jako
+  jejich „část obce“. Opčiny jsou napojené
   na župy nebo město Záhřeb.
 
 • U nezaniklých entit se chronologický doplněk neuvádí. V případě, že má
@@ -4923,10 +4954,10 @@ Doplňující vysvětlení:
 
    VAR: *Baschka* [němčina]
 
-   *Poznámka: Tato entita vyjadřuje obec Bašku v současném stavu. To
-   znamená, že zahrnuje nejenom dřívější obec Bašku, ale i někdejší
-   samostané obce Hodoňovice a Kunčičky u Bašky, jež byly v roce 1960
-   s obcí Baška sloučeny –* **viz příklad G127**\ *.*
+   *Poznámka: Tato entita vyjadřuje obec Bašku v současném stavu. To
+   znamená, že zahrnuje nejenom dřívější obec Bašku, ale i někdejší
+   samostatné obce Hodoňovice a Kunčičky u Bašky, jež byly v roce 1960
+   s obcí Baška sloučeny –* **viz příklad G127**\ *.*
 
    G109: **Třebíč** *(Třebíč, Česko), město ve stejnojmenném okrese*
 
@@ -5005,17 +5036,17 @@ Doplňující vysvětlení:
 Speciální případy – dvě obce se stejným jménem v jednom okrese (rozlišeno pomocí k. ú.):
                                                                                         
 
-   G124.1: **Mezholezy** *(k. ú. Mezholezy u Černíkova, Domažlice,
-   Česko), obec v okrese Domažlice*
+   G124.1: **Mezholezy** *(Mezholezy u Černíkova, Domažlice, Česko), obec
+   v okrese Domažlice*
 
-   G124.2: **Mezholezy** *(k. ú. Mezholezy u Horšovského Týna, Domažlice,
-   Česko), obec v okrese Domažlice*
+   G124.2: **Mezholezy** *(Mezholezy u Horšovského Týna, Domažlice,
+   Česko), obec v okrese Domažlice*
 
-   G125.1: **Březina** *(k. ú. Březina u Tišnova, Brno-venkov, Česko),
-   obec v okrese Brno-venkov*
+   G125.1: **Březina** *(Březina u Tišnova, Brno-venkov, Česko), obec
+   v okrese Brno-venkov*
 
-   G125.2: **Březina** *(k. ú. Březina u Křtin, Brno-venkov, Česko), obec
-   v okrese Brno-venkov*
+   G125.2: **Březina** *(Březina u Křtin, Brno-venkov, Česko), obec
+   v okrese Brno-venkov*
 
 Zaniklé obce:
              
@@ -5056,9 +5087,9 @@ Doplňující vysvětlení:
    G127: **Baška** *(Baška, Frýdek-Místek, Česko), část obce Baška
    v okrese Frýdek-Místek*
 
-   *Poznámka: Tato entita vyjadřuje i dřívější obec Bašku z doby před
-   tím, co k ní byly v roce 1960 připojeny sousední obce Hodoňovice
-   a Kunčičky u Bašky –* **viz příklad G108**\ *.*
+   *Poznámka: Tato entita vyjadřuje i dřívější obec Bašku z doby předtím,
+   než k ní byly v roce 1960 připojeny sousední obce Hodoňovice a Kunčičky
+   u Bašky –* **viz příklad G108**\ *.*
 
    G128: **Jejkov** *(Třebíč, Třebíč, Česko), část obce Třebíč v okrese
    Třebíč*
@@ -5125,7 +5156,7 @@ Doplňující vysvětlení:
    G135: **Komárov** *(Opava, Opava, Česko : městská část), jednotka
    místní samosprávy územně členěného statutárního města Opavy*
 
-   G136: **Moravská Ostrava a Přívoz** *(Ostrava, Ostrava-město Česko :
+   G136: **Moravská Ostrava a Přívoz** *(Ostrava, Ostrava-město, Česko :
    městský obvod), jednotka místní samosprávy územně členěného
    statutárního města Ostravy*
 
@@ -5145,7 +5176,7 @@ Doplňující vysvětlení:
    vykonává městská část Praha 9 coby jednotka územní samosprávy určitý
    rozsah státní správy v přenesené působnosti*
 
-   G139.1: **Praha XIV – Nusle** *(Praha, Česko : správní obvod :
+   G139.1: **Praha XIV - Nusle** *(Praha, Česko : správní obvod :
    1947-1949), historický správní obvod Prahy*
 
    G139.2: **Praha 14** *(Praha, Česko : správní obvod : 1949-1960),
@@ -5192,10 +5223,14 @@ Doplňující vysvětlení:
 
 • Uplatňuje se jen tam, kde je zavedena uliční síť.
 
-• V rámci administrativního zařazení se napojují na geografický objekt
-  typu „obec“ či „obec se širší působností“.
+• Nezaniklé (existující) ulice se v rámci administrativního zařazení
+  napojují na geografický objekt typu „obec“ či „obec se širší
+  působností“. Zaniklé ulice je možné napojit i na část obce, pokud tato
+  část obce danou zaniklou ulici plně obsáhne.
 
-• Preferované je vždy úřední jméno (RÚIAN, mapy.cz).
+• Preferované je vždy úřední jméno podle RÚIAN; další mapové zdroje
+  (Mapy.com). Pokud slovo „ulice“ či jeho zkratka není součástí úředního
+  názvu z RÚIAN, v hlavní části jména se nepoužívá.
 
 • Zkratky se používají, pokud jsou v úředním jméně.
 
@@ -5254,10 +5289,13 @@ Doplňující vysvětlení:
 
 • Uplatňuje se jen tam, kde je zavedena uliční síť.
 
-• V rámci administrativního zařazení se napojují na geografický objekt
-  typu „obec“ či „obec se širší působností“.
+• Nezaniklá (existující) náměstí se v rámci administrativního zařazení
+  napojují na geografický objekt typu „obec“ či „obec se širší
+  působností“. Zaniklá náměstí je možné napojit i na část obce, pokud tato
+  část obce dané zaniklé náměstí plně obsáhne.
 
-• Preferované je vždy úřední jméno (RÚIAN, mapy.cz).
+• Preferované je vždy úřední jméno podle RÚIAN; další mapové zdroje
+  (Mapy.com).
 
 • Zkratky se používají, pokud jsou v úředním jméně.
 
@@ -5290,14 +5328,15 @@ Doplňující vysvětlení:
 
 • Uplatňuje se jen tam, kde je zavedena uliční síť.
 
-• V rámci administrativního zařazení se napojují na geografický objekt
-  typu „obec“ či „obec se širší působností“.
+• Nezaniklá (existující) nábřeží se v rámci administrativního zařazení
+  napojují na geografický objekt typu „obec“ či „obec se širší
+  působností“. Zaniklá nábřeží je možné napojit i na část obce, pokud tato
+  část obce dané zaniklé nábřeží plně obsáhne.
 
-• Preferované je vždy úřední jméno (RÚIAN, mapy.cz).
+• Preferované je vždy úřední jméno podle RÚIAN; další mapové zdroje
+  (Mapy.com).
 
 • Zkratky se používají, pokud jsou v úředním jméně.
-
-• Doplněk „nábřeží“ se píše vždy.
 
 • Přejmenování nábřeží se řeší ve variantním označení.
 
@@ -5331,12 +5370,11 @@ Doplňující vysvětlení:
   „zaniklo“.
 
 • Ve stručné charakteristice se blíže specifikuje typ osídlení (místní
-  název, osada, samota, městská čtvrť apod.). Nejedná se o současné úřední
-  názvy a nejsou tedy obsaženy v RÚIAN.
+  název, osada, samota, městská čtvrť apod.).
 
 • Jako **místní název** se rozumí pojmenovaná lokalita v intravilánu
   obce, může se jednat např. o dříve samostatné sídlo integrované do
-  zástavby, které se nestalo částí obce či jinou neoficiálně pojmenovanou
+  zástavby, které se nestalo částí obce, či jinou neoficiálně pojmenovanou
   lokalitu.
 
 • **Městská čtvrť** je označení pro část města, která rovněž není
@@ -5353,9 +5391,8 @@ Doplňující vysvětlení:
   apod.
 
 • Jako **osada** je vnímáno menší sídlo (malá skupina domů), větší než
-  samota, která nemá status obce ani části obce. Osada může být
-  urbanistický celek oddělený od obce nebo být její integrovanou součástí
-  (v takovém případě ji lze vnímat i jako místní název).
+  samota, která nemá status obce ani části obce. Osada je urbanistický
+  celek oddělený od obce.
 
 
    Příklady:
@@ -5364,7 +5401,7 @@ Doplňující vysvětlení:
    sídelní jednotka : zaniklo), osamoceně stojící zaniklý mlýn
    v minulosti evidovaný jako sídelní jednotka*
 
-   *Poznámka:* *Entita „\ *\ **Dolský mlýn** *(Kamenická Stráň, Růžová, Děčín,
+   *Poznámka:* *Entita „*\ **Dolský mlýn** *(Kamenická Stráň, Růžová, Děčín,
    Česko : stavba), zřícenina mlýna“ = stavba ve třídě „dílo/výtvor“.*
 
    G153: **Mezimostí** *(Veselí nad Lužnicí, Tábor, Česko : nižší sídelní
@@ -5416,14 +5453,27 @@ evidují i území statků s vlastní vrchnostenskou správou do roku 1850.
    G161: **Brtnice** *(Česko : panství : asi 1410-1850), historické území
    vrchnostenské správy na jihozápadní Moravě*
 
-   *Poznámka: Entita „\ *\ **Velkostatek Brtnice** *(Brtnice, Jihlava, Česko :
+   *Poznámka: Entita „*\ **Velkostatek Brtnice** *(Brtnice, Jihlava, Česko :
    asi 1410-1945)“ = třída korporace.*
 
 Jiné vymezené území
 '''''''''''''''''''
 
-Obecný doplněk se zpravidla neuvádí; výjimkou jsou případy, kdy je
-potřeba odlišit různé entity.
+Obecný doplněk: v dále určených případech povinný, v ostatních případech
+se neuvádí.
+
+Povinně se píše, pokud:
+
+a) je třeba odlišit různé entity;
+
+b) jedná se o zahraniční entitu typu vojenský újezd, prostor nebo
+   cvičiště;
+
+c) je zapisována entita zaniklý vojenský újezd, prostor nebo cvičiště v ČR
+   nebo SR, pokud nejde o vojenské území ve smyslu správního členění, nebo
+   pokud to nelze zjistit.
+
+V případech b) a c) se uvádí obecný doplněk „vojenský prostor“.
 
 Geografický doplněk: obec, okres, stát (v ČR, SR, Polsku, Německu,
 Maďarsku, Rakousku a na Ukrajině) NEBO JEN obec, stát (mimo zmíněné
@@ -5432,10 +5482,16 @@ variabilně, tzn. nejnižší úroveň tvoří vždy jméno entity, která
 popisovanou entitu plně obsáhne.
 
 Doplňující vysvětlení: Tento typ geografického objektu není součástí
-hierarchické struktury (byť musí mít určeno administrativní zařazení).
-Jeho bližší specifikaci je nutno vyjádřit podrobněji ve stručné
-charakteristice. Užití tohoto typu geografického objektu je velice
-rozmanité. Následující příklady jsou rozděleny do několika tematických
+hierarchické struktury (byť musí mít vyplněno „administrativní zařazení“). Jeho
+bližší specifikaci je nutno vyjádřit podrobněji ve „stručné charakteristice“.
+Užití tohoto typu geografického objektu je velice rozmanité. Mimo jiné sem
+patří i všechny zaniklé i nezaniklé vojenské prostory, újezdy a cvičiště
+v zahraničí (mimo ČR a SR), ať už jsou administrativně vymezené či nikoliv.
+Dále se sem zařazují též takové zaniklé vojenské prostory z území dnešní ČR
+a SR, které nejsou vojenským územím ve smyslu správního členění, nebo tuto
+informaci u nich nelze zjistit – v opačném případě se vojenské prostory na
+území ČR a SR zapisují jako typ „vojenský újezd“. Následující příklady jsou
+rozděleny do několika tematických
 skupin.
 
 Příklady konfederačních, nadstátních útvarů:
@@ -5507,6 +5563,11 @@ typy geografických objektů.
 
    G167: **Petrohradská gubernie** *(Estonsko a Rusko : 1708-1927)*
 
+   **Příklady vojenských prostorů, újezdů a cvičišť mimo ČR a SR:**
+
+   G167a: **Heidelager** *(Polsko : vojenský prostor : 1940-1944),
+   vojenský výcvikový prostor SS v Polsku*
+
 Příklady neadministrativně vymezených území:
                                             
 
@@ -5529,7 +5590,8 @@ tato není určitelná přesněji (na úrovni sídel a níže).
 
    vs.
 
-   entity „\ **Bechyňsko** *(Česko : kraj : 9. st.-1751)*\ “, „\ **Bechyně** *(Česko : okres : 1960-)*\ “ ad.
+   entity „\ **Bechyňsko** *(Česko : kraj : 9. st.-1751)*\ “, „\ **Bechyně**
+   *(Česko : soudní okres : 1850-1949)*\ “ ad.
 
    G169.1: **Praha** **a okolí** *(Česko), Praha a její okolí bez vazby
    na administrativně určené jednotky*
@@ -5593,7 +5655,7 @@ tato není určitelná přesněji (na úrovni sídel a níže).
    v Polsku, zčásti v Česku a z malé části v Německu. Může být dále
    děleno na Dolní a Horní Slezsko.*
 
-Okupovaná území:
+Příklady okupovaných území:
                 
 
    G178: **Protektorát Čechy a Morava** *(Česko : 1939-1945), historický
@@ -5601,7 +5663,7 @@ Okupovaná území:
 
    VAR: *Protektorat Böhmen und Mähren* [němčina]; *Protektorát*
 
-   G179: **Generální gouvernement** *(Polsko : 1939-1945), územně-správní
+   G179: **Generální gouvernement** *(Evropa : 1939-1945), územněsprávní
    jednotka jako autonomní část Třetí říše zahrnující část okupovaného
    území původního meziválečného Polska*
 
@@ -5609,31 +5671,33 @@ Okupovaná území:
    [němčina]; *Generalne Gubernatorstwo* [polština]; *Generalna
    Gubernia* [polština]
 
-   G180.1: **Východní marka** *(1938-1945), území Rakouska po anexi
-   nacistickým Německem*
+   Administrativní zařazení: *Evropa*
+
+   G180.1: **Východní marka** *(Evropa : 1938-1945), území Rakouska po
+   anexi nacistickým Německem*
 
    VAR: *Land Österreich* [datace použití jména 1938-1940; němčina];
    *Reichsgaue der Ostmark* [1940-1942; němčina]; *Alpen- und
    Donau-Reichsgaue* [1942-1945; němčina]; *Ostmark* [němčina];
    *Rakousko*
 
-   G180.2: **Rakousko** *(1945-1955), území Rakouska rozdělené po druhé
-   světové válce na okupační zóny*
+   G180.2: **Rakousko** *(Rakousko : 1945-1955), území Rakouska rozdělené
+   po druhé světové válce na okupační zóny*
 
    VAR: *Österreichische Besatzungszonen* [němčina]; *Besatzungszonen
    Österreichs* [němčina]
 
-   G181.1: **Německo** *(1945-1949), území Německa rozdělené po druhé
-   světové válce na okupační zóny*
+   G181.1: **Německo** *(Německo : 1945-1949), území Německa rozdělené po
+   druhé světové válce na okupační zóny*
 
-   G181.2: **Bizónie** *(1947-1948), sloučená britská a americká okupační
-   zóna Německa*
+   G181.2: **Bizónie** *(Německo : 1947-1948), sloučená britská a americká
+   okupační zóna Německa*
 
-   G181.3: **Trizónie** *(1948-1949), sloučená britská, americká
-   a francouzská okupační zóna Německa*
+   G181.3: **Trizónie** *(Německo : 1948-1949), sloučená britská, americká
+   a francouzská okupační zóna Německa*
 
-   G181.4: **Sovětská okupační zóna** *(1945-1949), okupační zóna Německa
-   spravovaná Sovětským svazem*
+   G181.4: **Sovětská okupační zóna** *(Německo : 1945-1949), okupační
+   zóna Německa spravovaná Sovětským svazem*
 
 Podtřída „administrativně vymezené části přírody“
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -5827,8 +5891,8 @@ rybářský revír, obora, honitba, viniční trať aj.
 
 Geografický doplněk: viz výše obecné pravidlo pro celou podtřídu.
 
-Doplňující vysvětlení: polesí, rybářské revíry, obory, honitby, viniční
-tratě (vyhláška 254/2010 Sb.).
+Doplňující vysvětlení: viniční tratě (vyhláška č. 254/2010 Sb.), polesí,
+rybářské revíry, obory, honitby.
 
    Příklady:
 
@@ -6142,16 +6206,13 @@ Obecný doplněk: pahorkatina
 
 Geografický doplněk: viz výše obecné pravidlo pro celou podtřídu.
 
-Doplňující vysvětlení: typ vysočiny s nadmořskou výškou od 200 až 600 m
-n. m.
+Doplňující vysvětlení: typ vysočiny s nadmořskou výškou od 200 do 600 m n. m.
 
    Příklady:
 
    G239: **Opavská pahorkatina** *(Česko : pahorkatina)*
 
    G240: **Středočeská pahorkatina** *(Česko : pahorkatina)*
-
-   G240: **Táborská pahorkatina** *(Česko : pahorkatina)*
 
 Vrchovina
 '''''''''
@@ -6172,8 +6233,6 @@ n. m.
    VAR: *Vysočina*; *Českomoravská vysočina*
 
    G243: **Malé Karpaty** *(Slovensko a Rakousko : vrchovina)*
-
-   G243: **Nízký Jeseník** *(Česko : vrchovina)*
 
    G244: **Železné hory** *(Česko : vrchovina)*
 
@@ -6318,7 +6377,7 @@ Doplňující vysvětlení: průsmyky a horská sedla.
 
    G266: **Ramzovské sedlo** *(Jeseník, Česko : průsmyk)*
 
-   G267: **Brennerský průsmyk** *(Rakousko : průsmyk)*
+   G267: **Brennerský průsmyk** *(Itálie a Rakousko : průsmyk)*
 
    VAR: *Brennerpass* [němčina]; *Passo del Brennero* [italština]
 
@@ -6372,7 +6431,7 @@ Geografický doplněk: viz výše obecné pravidlo pro celou podtřídu.
 
    Příklady:
 
-   G274: **Býčí skála** *(Hrabůvka, Blansko, Česko : jeskyně)*
+   G274: **Býčí skála** *(Habrůvka, Blansko, Česko : jeskyně)*
 
    VAR: *jeskyně Býčí skála*
 
@@ -6595,8 +6654,8 @@ Geografický doplněk: viz výše obecné pravidlo pro celou podtřídu.
    G299.2: **Lipno II** *(Vyšší Brod, Český Krumlov, Česko : vodní
    nádrž)*
 
-   VAR: *Lipno II*; *vodní nádrž Lipno*; *vodní nádrž Lipno II*;
-   *přehrada Lipno*; *přehrada Lipno II*
+   VAR: *vodní nádrž Lipno*; *vodní nádrž Lipno II*; *přehrada Lipno*;
+   *přehrada Lipno II*
 
    G300: **Orlík** *(Česko : vodní nádrž)*
 
@@ -6626,8 +6685,8 @@ Geografický doplněk: viz výše obecné pravidlo pro celou podtřídu.
    rybník)*
 
    G304: **Kreuzteich** *(Rybáře, Karlovy Vary, Karlovy Vary, Česko :
-   rybník : uváděno od 1842-uváděno do 1947), zaniklý rybník
-   v katastrálním území Rybáře*
+   rybník : uváděno od 1842-uváděno do 1847), zaniklý rybník
+   v katastrálním území Rybáře*
 
    VAR: *rybník Kreuzteich*; *zaniklý rybník Kreuzteich*
 
@@ -6773,15 +6832,15 @@ samostatný typ geografického objektu.
 
    VAR: *kanál Morávka - Žermanice*; *kanál Morávka - Žermanice*
 
-   G323: **Odlehčovaci rameno Dyje** *(Břeclav, Břeclav, Česko : kanál)*
+   G323: **Odlehčovací rameno Dyje** *(Břeclav, Břeclav, Česko : kanál)*
 
    G324: **Přetokový kanál z Mlýnského potoka do Dyje** *(Oleksovičky,
    Slup, Znojmo, Česko : kanál)*
 
    G325: **Sopřečský kanál** *(Břehy, Pardubice, Česko : kanál)*
 
-   G326: **Trojský kanál** *(Troja, Praha, Praha, Česko : kanál),
-   sportoviště určené pro vodní slalom a rafting*
+   G326: **Trojský kanál** *(Troja, Praha, Česko : kanál), sportoviště
+   určené pro vodní slalom a rafting*
 
 Průplav
 '''''''
@@ -6872,9 +6931,13 @@ Podtřída „pojmenované útvary“
 Geografický doplněk (obecné pravidlo pro celou podtřídu): část obce,
 obec, okres, stát (v ČR, SR, Polsku, Německu, Maďarsku, Rakousku a na
 Ukrajině) NEBO JEN část obce, obec, stát (mimo zmíněné státy a u obcí se
-širší působností) NEBO JEN kontinent - používá se variabilně, tzn.
+širší působností) NEBO JEN kontinent – používá se variabilně, tzn.
 nejnižší úroveň tvoří vždy jméno entity, která popisovanou entitu plně
 obsáhne.
+
+Doplňující vysvětlení: Jednotlivé přírodní útvary nepatřící do výše
+uvedených podtříd, například rašeliniště, pralesy, lesy, skupiny stromů,
+jednotlivé stromy, pouště, oázy.
 
 Poušť
 '''''
@@ -6910,8 +6973,8 @@ Geografický doplněk: viz výše obecné pravidlo pro celou podtřídu.
 
    G339: **Fajjúm** *(Egypt : oáza)*
 
-   VAR: *oáza Fajjúm*; واحة الفيوم
-   [arabština]\ *‎; Waḥet El Fayyum* [arabština]
+   VAR: *oáza Fajjúm*; *واحة الفيوم* [arabština]\ *‎; Waḥet El Fayyum*
+   [arabština]
 
 Les
 '''
@@ -7058,10 +7121,10 @@ Geografický doplněk: *neuvádí se*
 Jiná část vesmíru
 '''''''''''''''''
 
-Obecný doplněk je potřeba specifikovat ručně
+Obecný doplněk je potřeba specifikovat ručně.
 
-Geografický doplněk je v případě části pojmenovaných vesmírných objektů
-potřeba ručně upřesnit
+Geografický doplněk je v případě částí pojmenovaných vesmírných objektů
+potřeba ručně upřesnit.
 
 Doplňující vysvětlení: komety, asteroidy, pojmenované útvary na
 planetách apod.
@@ -7078,7 +7141,8 @@ Kráter
 
 Obecný doplněk: kráter
 
-Geografický doplněk: *neuvádí se*
+Geografický doplněk je v případě částí pojmenovaných vesmírných objektů
+potřeba ručně upřesnit.
 
    Příklad:
 
@@ -7144,12 +7208,13 @@ Geografický doplněk: *neuvádí se*
 Geografické objekty – hierarchie administrativního zařazení
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Možnosti napojení geografických objektů v rámci administrativního
-zařazení
+Možnosti napojení geografických objektů v rámci administrativního
+zařazení:
 
 **1. Kontinent/světadíl** lze napojit na: planeta, kontinent/světadíl.
 
-**2. Nezaniklé entity v ČR a SR:**
+**2. Nezaniklé entity podtřídy administrativně či jinak lidmi vymezená
+území v ČR a SR:**
 
 **Stát** lze napojit na: kontinent/světadíl.
 
@@ -7176,10 +7241,11 @@ nebo vojenský újezd.
 
 **Nábřeží** lze napojit na: obec, obec se širší působností.
 
-**Nižší sídelní jednotku** lze napojit na: část obce, obec, obec se
-širší působností, část obce nebo vojenský újezd.
+**Nižší sídelní jednotku** lze napojit na: část obce, obec, obec se širší
+působností nebo vojenský újezd.
 
-**3. Nezaniklé entity mimo ČR a SR**
+**3. Nezaniklé entity podtřídy administrativně či jinak lidmi vymezená
+území mimo ČR a SR**
 
 Skupina vnitřní část státu obsahuje následující typy geografických
 objektů: kraj, okres, autonomní část státu, země, oblast, region,
@@ -7191,8 +7257,9 @@ kanton, okruh, župa, provincie, vojvodství, departement, hrabství, jiná
 **Vnitřní část státu (skupina)** lze napojit na: stát, vnitřní část
 státu (skupina)
 
-**Obec** lze napojit na: stát *(pouze při uvedení souřadnic)*, vnitřní
-část státu (skupina).
+**Obec** lze napojit na: stát *(pouze při uvedení souřadnic*, s výjimkou
+Německa, Rakouska, Maďarska, Polska a Ukrajiny, u nichž se obec vždy
+napojuje na okres\ *)*, vnitřní část státu (skupina).
 
 **Obec se širší působností** lze napojit na: stát, vnitřní část státu
 (skupina).
