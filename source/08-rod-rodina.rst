@@ -22,7 +22,7 @@ na základě příbuzenských vztahů.
 Větev rodu
 ~~~~~~~~~~~~~
 
-Větev šlechtiského rodu, jejíž fyzická existence je jistá nebo vysoce
+Větev šlechtického rodu, jejíž fyzická existence je jistá nebo vysoce
 pravděpodobná na základě důvěryhodných informací.
 
 Fiktivní rod, fiktivní rodina
@@ -41,8 +41,9 @@ Zásady popisu rodu/rodiny
 Rodiny
 ~~~~~~~~~~~~
 
-Pokud vystupuje rodina v roli původce, použijí se zásady z kapitoly 8.1,
-bodu 1. Pro ostatní rodiny platí, že záznam se tvoří pouze v případě, že
+V roli původce vystupuje rodina pouze za předpokladů uvedených **v
+kapitole 2.6, odstavec Základní rozdělení původců…, bod 2.** Pro rodiny
+v ostatních rolích platí, že záznam se tvoří pouze v případě, že
 je rodina jako celek významná, věnovala se určitému oboru (např. rodina
 výtvarníků Mánesů) nebo má jako celek podíl na událostech souvisejících
 s jinými entitami (například s událostí, podnikem, nadací) apod. Záznam
@@ -50,7 +51,7 @@ rodiny se dále vytváří v případě, že není o jednotlivých členech nic
 známo (např. „Sommerovi“ uvedení na technickém výkresu jako objednatelé
 rozšíření domu čp. 61 v obci Úlice). V ostatních případech se dává
 přednost popisu jednotlivých členů rodiny jako samostatných entit třídy
-osoba/bytost a jejich propojení prostřednictvím příbuzenských vztahů.
+„osoba/bytost“ a jejich propojení prostřednictvím příbuzenských vztahů.
 
 Anonymní a blíže neznámé rody/rodiny
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -105,7 +106,7 @@ cizojazyčná varianta.
    **Příklady PREF:**
 
    „\ **Valdštejnové**\ “; „\ **Schwarzenbergové**\ “; „\ **Zahrádečtí
-   ze Zahrádek**\ “; „\ **von Bülow**\ “; „\ **Bourboni**
+   ze Zahrádek**\ “; „\ **von Bülow**\ “; „\ **Bourboni**\ “
 
 Vedlejší část jména
 '''''''''''''''''''
@@ -114,7 +115,8 @@ Vedlejší část jména
 se neuvádí.
 
 **Pravidla:** používá se pouze pro jméno větve rodu u archivních
-autoritních záznamů entit podtřídy „větev rodu“.
+autoritních záznamů entit podtřídy „větev rodu“, přičemž u
+preferovaného označení je povinný a u variantního označení doporučený.
 
    **Příklady PREF:**
 
@@ -195,13 +197,13 @@ Jednotlivé části označení jsou do souhrnného Označení generovány
 automaticky dle následujícího pořadí spolu s oddělovači (hranaté závorky
 označují prvky popisu):
 
-**a) pro podtřídu rod, rodina:**
+**a) pro podtřídu „rod, rodina“:**
 
 **PREF:** [hlavní část jména] (rod/rodina : [doplněk chronologický])
 
 **VAR:** [hlavní část jména] ([doplněk chronologický])
 
-**b) pro podtřídu větev rodu:**
+**b) pro podtřídu „větev rodu“:**
 
 **PREF:** [hlavní část jména]. [vedlejší část jména] (větev rodu :
 [doplněk chronologický])
@@ -209,14 +211,14 @@ označují prvky popisu):
 **VAR:** [hlavní část jména]. [vedlejší část jména] ([doplněk
 chronologický])
 
-**c) pro podtřídu fiktivní rod, fiktivní rodina:**
+**c) pro podtřídu „fiktivní rod, fiktivní rodina“:**
 
 **PREF:** [hlavní část jména] (fiktivní rod/rodina : [doplněk
 chronologický])
 
 **VAR:** [hlavní část jména] ([doplněk chronologický])
 
-**Poznámka:** do označení se automaticky generuje vyjádření podtřídy.
+**Poznámka:** do preferovaného označení se automaticky generuje vyjádření podtřídy.
 
 Vznik
 ~~~~~~~~~~~
@@ -331,11 +333,12 @@ Vyplňuje se:
 
 **Povinnost:** povinný PP u původců, v ostatních případech doporučený.
 
-**Pravidla:** dolní hranice časového rozmezí působnosti rodu/rodiny
+**Pravidla:** Dolní hranice časového rozmezí působnosti rodu/rodiny
 pouze u všeobecně známé rodiny působící v určitém oboru (např. rodina
-malířů Mánesů) se uvádí datace narození prvního člena, věnujícího se
-oboru, který rodinu charakterizuje – v tomto případě se nepoužívá způsob
-vzniku „narození prvního známého člena rodu“
+malířů Mánesů) se v „působnosti od“ uvádí datace narození prvního člena
+věnujícího se oboru, který rodinu charakterizuje – v tomto případě se nepoužívá
+způsob vzniku „narození prvního známého člena rodu/rodiny“ ani „vznik
+rodu/rodiny“.
 
 2. Vztahy spojené s událostí Působnost od
 '''''''''''''''''''''''''''''''''''''''''
@@ -372,7 +375,7 @@ zániku (např. na základě smlouvy) nebo jej lze odhadnout, použije se
 událost „zánik“. Pokud se nepoužije událost „zánik“ a je známo úmrtí
 posledního člena rodu/rodiny nebo jej lze odhadnout, použije se událost
 „Úmrtí posledního známého člena rodu“. V ostatních případech se použije
-událost „Působnost od“.
+událost „Působnost do“.
 
 Událost Zánik
 ^^^^^^^^^^^^^
@@ -452,9 +455,18 @@ Vyplňuje se:
 
 **Pravidla:** Horní hranice časového rozmezí působnosti rodu/rodiny:
 pouze u všeobecně známé rodiny působící v určitém oboru (např. rodina
-malířů Mánesů) se uvádí datace úmrtí posledního člena, věnujícího se
-oboru, který rodinu charakterizuje – v tomto případě se nepoužívá způsob
-zániku „úmrtí posledního známého člena rodu/rodiny“.
+malířů Mánesů) se v „působnosti do“ uvádí datace úmrtí posledního člena
+věnujícího se oboru, který rodinu charakterizuje – v tomto případě se nepoužívá
+způsob zániku „úmrtí posledního známého člena rodu/rodiny“ ani „zánik
+rodu/rodiny“.
+
+   **Příklad:**
+
+   **Mánesovi** *(rod/rodina : působnost od asi 18. st.-působnost do
+   1880), rodina výtvarných umělců*
+
+   Poznámka: Poslední člen rodiny Mánesů, který se věnoval výtvarnému
+   umění, byl Quido Mánes, který zemřel 5. 8. 1880.
 
 2. Vztahy spojené s událostí Působnost do
 '''''''''''''''''''''''''''''''''''''''''
@@ -493,9 +505,9 @@ Dějiny rodu/rodiny
 
 **Povinnost:** povinný PP u původců, v ostatních případech doporučený.
 
-**Pravidla:** Volnou (narativní) formou nebo chronologickým výčtem se
-uvádí informace rozhodné pro pochopení činnosti rodu jako celku, jeho
-významné představitele a sídla nebo spravované statky ilustrující
+**Pravidla:** Volnou (narativní) formou nebo chronologickým výčtem se uvádějí
+informace rozhodné pro pochopení činnosti rodu jako celku, jeho významní
+představitelé a sídla nebo spravované statky ilustrující
 činnost rodu/větve rodu. Kde je to vhodné, uvádí se datace jako
 integrální součást narativního popisu. Případné zkratky je nezbytné při
 jejich prvním použití v textu vysvětlit.
@@ -511,7 +523,8 @@ rodu spolu s popisem jejich příbuzenských vztahů.
 Vztahy (rod/rodina)
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
-**Povinnost:** nepovinné.
+**Povinnost:** doporučené pro vztah „je členem rodiny/rodu“ (viz níže),
+jinak nepovinné.
 
 **Pravidla:**
 
@@ -521,11 +534,14 @@ Související entity (vztahy mimo událost):
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 a) je členem rodiny/rodu (vztah) – vazba na záznam hlavního rodu/rodiny
-   (např. u větve rodu),
+   (např. u větve rodu).
 
-b) sídlo (vztah) – vazba na záznam sídla rodu/rodiny,
+   **Povinnost:** doporučený vztah, pokud záznam hlavního rodu/rodiny
+   existuje.
 
-c) vazba na objekt (vztah) – vazba na záznam entity třídy dílo/výtvor,
+b) sídlo (vztah) – vazba na záznam sídla rodu/rodiny.
+
+c) vazba na objekt (vztah) – vazba na záznam entity třídy „dílo/výtvor“,
    konkrétně podtřídy „stavby, trasy, zásahy do přírodních útvarů s
    vlastním jménem nebo jinou identifikací“.
 
