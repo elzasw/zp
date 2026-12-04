@@ -5,7 +5,7 @@ Příloha č. 9 Porovnání prvků popisu a pravidel ZP (IS CAM) a IS PEvA
 
 Do základní evidence NAD jsou pomocí IS PEvA zapisovány entity, které
 vystupují v roli původců archivních souborů. Znamená to, že klasifikace
-povinnosti vyplnění v ZP, resp. v IS CAM „povinný PP“ a „povinný PP
+povinnosti vyplnění v ZP, resp. v IS CAM, „povinný PP“ a „povinný PP
 u původců…“ splývají v IS PEvA v případě záznamů původců do kategorie
 povinný údaj.
 
@@ -44,5 +44,6 @@ všechny potřebné údaje v okamžiku zápisu do IS PEvA zpracovateli známy.
 Tato situace nastává zvláště u původců nezpracovaných archivních souborů
 (**viz** **též kapitolu 6.2.1**).
 
-Podrobnější informace o transformaci ZP do IS PEvA viz v souboru
-stažitelném na stránce https://www.mvcr.cz/clanek/metodiky.aspx.
+Podrobnější informace o transformaci ZP do IS PEvA viz soubor stažitelný
+na stránce
+https://mv.gov.cz/metodicke-pokyny-upravujici-vykon-spisove-sluzby-a-archivnictvi?chapter=1.
