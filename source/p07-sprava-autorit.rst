@@ -6,7 +6,7 @@ Příloha č. 7 Základní pravidla správy archivních autoritních záznamů
 1. Správa archivních autoritních záznamů
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Správou archivních autoritních záznamů se rozumí níže uvedené procesy:
+Životní cyklus archivních autoritních záznamů zahrnuje níže uvedené procesy:
 
 1. Vytvoření nového záznamu.
 
@@ -26,10 +26,16 @@ záznam nadále aktivní a ostatní jsou označeny jako nahrazené. Nahrazený
 archivní autoritní záznam zůstává včetně svého identifikátoru zachován
 a obsahuje informaci o nahrazujícím archivním autoritním záznamu.
 
+Provádí se přenesením potřebných údajů z mladších záznamů do nejstaršího
+záznamu (s nejnižším ID) a poté sloučením mladších záznamů s nejstarším
+bez ohledu na stav (nová/schválená).
+
 4. Zneplatnění existujícího záznamu. Tato operace se provádí pouze
 u archivního autoritního záznamu, který byl založen omylem bez reálného
-podkladu, nebo byl zařazen do nesprávné třídy a v žádném případě jej
-nelze sloučit s jiným záznamem. Zneplatněný záznam zůstává v IS CAM.
+podkladu nebo byl zařazen do nesprávné třídy či byl nepřesně vymezen,
+a v žádném případě jej nelze sloučit s jiným záznamem. Zneplatněný záznam
+zůstává v IS CAM. Namísto nepřesně vymezeného zneplatněného záznamu se
+založí dva a více nových záznamů.
 
 Všechny uvedené procesy se provádějí pouze v případě, že panuje naprostá
 jistota o jejich odůvodněnosti.
@@ -52,8 +58,8 @@ pro konkrétní entitu nebo skupinu entit.
 
 Vkládání a úpravy záznamu provádí zpracovatel, po němž kontroluje
 a schvaluje formální správnost k tomu určený schvalovatel (tzv. „princip
-dvou párů očí“). Zpracovatel proto nemůže u téhož záznamu vystupovat
-současně v roli schvalovatele.
+dvou párů očí“). Zpracovatel, který je autorem poslední úpravy, proto
+nemůže u téhož záznamu vystupovat současně v roli schvalovatele.
 
 2. Role a práva uživatelů při správě archivních autoritních záznamů
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -96,12 +102,17 @@ Práva schvalovatele:
 
 1. Schvaluje návrh zpracovatele.
 
-2. Vrací návrh zpracovateli k opravě formálních chyb v popisu entity a
-také i zcela zřejmých věcných chyb, jestliže je schopen jejich
+2. Vrací návrh zpracovateli k opravě formálních chyb v popisu entity
+a také zcela zřejmých věcných chyb, jestliže je schopen jejich
 okamžitého a pracovně nenáročného posouzení; popřípadě oba typy chyb
-opravuje. Jakákoliv oprava provedená schvalovatelem je však vždy
-považována za vytvoření návrhu a musí být schválena jiným
-schvalovatelem.
+opravuje. Jakákoliv oprava takových chyb provedená schvalovatelem je
+však vždy považována za vytvoření návrhu. Takový návrh je řešen
+následovně:
+
+a) musí být schválen jiným schvalovatelem, nebo
+
+b) musí být znovu předložen ke schválení jiným zpracovatelem (pokud nemá
+k návrhu připomínky), aby mohl být schvalovatelem následně schválen.
 
 3. Podává návrhy na změnu ZP lokálnímu metodikovi příslušné instituce.
 
@@ -120,11 +131,7 @@ b) správné zařazení popisu entity do příslušných prvků popisu.
 3. Povinně ověřuje v IS CAM výskyt archivního autoritního záznamu
 entity jím schvalované, aby nedocházelo k duplicitám.
 
-4. Pokud je schvalovatel zpracovatelem, který vytvořil návrh v oblasti
-správy archivních autoritních záznamů, musí jeho návrh posoudit jiný
-schvalovatel.
-
-5. Podle přidělených kompetencí v rámci příslušné instituce garantuje
+4. Podle přidělených kompetencí v rámci příslušné instituce garantuje
 implementaci a dodržování metodiky pro správu archivních autoritních
 záznamů:
 
@@ -152,7 +159,7 @@ instituci.
 
 1. Přijímá a Kolegiu předává návrhy na změnu ZP.
 
-2. Hlásí duplicitu entit.
+2. Hlásí Kolegiu duplicitu záznamů entit v IS CAM.
 
 3. Schvaluje přidělování práv/rolí uživatelům jemu příslušné instituce.
 
