@@ -80,6 +80,6 @@ VAR – variantní označení
 
 XML – Extensible Markup Language
 
-z. z. – zemský zákoník
+z\. z. – zemský zákoník
 
 ZP – Základní pravidla pro zpracování archiválií
