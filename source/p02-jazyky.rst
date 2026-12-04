@@ -4,4 +4,4 @@ Příloha č. 2 Jazyky jednotky popisu
 ==========================================
 
 Viz soubor stažitelný na stránce
-`https://www.mvcr.cz/clanek/metodiky.aspx <https://www.mvcr.cz/clanek/metodiky.aspx>`__.
+`https://mv.gov.cz/metodicke-pokyny-upravujici-vykon-spisove-sluzby-a-archivnictvi?chapter=2 <https://mv.gov.cz/metodicke-pokyny-upravujici-vykon-spisove-sluzby-a-archivnictvi?chapter=2>`__.
