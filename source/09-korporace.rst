@@ -22,7 +22,7 @@ c) skupiny osob náležejících k sociální skupině nebo hnutí (například
    pojem“,
 
 d) díla/výtvory vystupující při popisu v roli nemovitého objektu
-   (například radnice, budova okresního soudu, hotelu na fotografii) –
+   (například radnice, budova okresního soudu, hotel na fotografii) –
    náleží do třídy „dílo/výtvor“,
 
 e) sídla a území vystupující v popisu jako geografický objekt (například
@@ -62,13 +62,15 @@ b) **Entity typu „Velkostatek XY“ existující na území dnešní České r
 
    Tato entita zahrnuje dobu celého trvání daného velkostatku (**viz
    přílohu č. 14**), tzn. od jeho vzniku za feudalismu až do jeho
-   znárodnění (zestátnění) či konfiskaci po 2. světové válce. Do jeho
-   trvání je pojato jak období do roku 1850, kdy byl označován jako panství
+   znárodnění (zestátnění) či konfiskace po 2. světové válce včetně. Do jeho
+   trvání je proto pojato jak období do roku 1850, kdy byl označován jako
+   panství
    (něm. „\ *Herrschaft“,* lat. „\ *Dominium“*) či statek (něm. „\ *Gut“*)
-   a existoval nejen jako hospodářská, ale i jako územně-správní jednotka,
-   tak i období následující, včetně jeho trvání v okleštěném územním
-   rozsahu v důsledku pozemkové reformy, provedené po vzniku
-   Československa.
+   a existoval nejen jako hospodářská, ale i jako územněsprávní jednotka, tak
+   i období následující. V něm je zahrnuta jak existence velkostatku
+   v okleštěném územním rozsahu v důsledku pozemkové reformy provedené po
+   vzniku Československa, tak i fáze národní správy či jiné vnucené nebo
+   úřední správy před, během i po 2. světové válce.
 
    Ostatní administrativně vymezená území s vlastní správou na území České
    republiky, např. kraje, obce, samosprávné okresy ad., se vyjadřují pouze
@@ -150,8 +152,8 @@ c) **okresy**, které jsou vyjadřovány:
    1) orgány územní samosprávy, jakými byly okresní zastupitelstva či
       silniční komise, okresní správní komise, okresní starostenské sbory;
       popřípadě i orgány politické správy, mezi které patřily okresní
-      hejtmanství, okresní správy politické, okresní úřady a landráty (tyto
-      pro léta 1939–1945 na území postoupeném Německu na základě Mnichovské
+      hejtmanství, okresní správy politické, okresní úřady a landráty (tyto pro
+      léta 1938–1945 na území postoupeném Německu na základě Mnichovské
       dohody) – okresy zastupitelské (po roce 1864) a politické (po roce
       1850), které existovaly před rokem 1945,
 
@@ -173,10 +175,10 @@ d) **kraje**, které jsou vyjadřovány:
 
 e) **země**, které na našem území existovaly do roku 1949, jsou
    vyjadřovány příslušnými zemskými sněmy, zemskými zastupitelstvy a
-   zemskými národními výbory, popřípadě i orgány politické správy jako byla
+   zemskými národními výbory, popřípadě i orgány politické správy, jako byla
    místodržitelství, gubernia a zemské úřady,
 
-f) **ostatní administrativně vymezená území s vlastní správou**, se
+f) **ostatní administrativně vymezená území s vlastní správou** se
    obdobně vyjadřují svými příslušnými správními orgány, např. vojenské
    újezdy, Chebsko před rokem 1850, Sudetská župa (Říšská župa Sudety) a
    vládní obvody – v období 1939–1945 na území postoupeném Německu na
@@ -200,7 +202,7 @@ f) **ostatní administrativně vymezená území s vlastní správou**, se
 
    **Obecní úřad Bítovany** *(Bítovany, Chrudim, Česko : 1990-)*
 
-   **Osadní zastupitelstvo Nerad** *(Živanice, Pardubice, Česko :
+   **Osadní zastupitelstvo Nerad** *(Nerad, Živanice, Pardubice, Česko :
    působnost od 1875-1941)*
 
    **Osadní výbor Tašovice** *(Karlovy Vary, Karlovy Vary, Česko :
@@ -266,7 +268,7 @@ skupin a organizací.
 
    **ETA** *(ozbrojená organizace : 1959-2018)*
 
-   **Československé legie** *(1914-1920)*
+   
 
    **Partyzánský oddíl Bořek** *(1944-1945)*
 
@@ -278,7 +280,7 @@ Organizace založené za účelem podnikání
 Podniky, firmy, výrobní a zemědělská družstva, statky, nevýdělečné
 podniky (např. nakladatelství založené pouze za účelem vydávání
 spolkového časopisu), fyzické osoby mající charakter korporace – osoby
-samostatně výdělečné činné (OSVČ), živnostníci používající korporativní
+samostatně výdělečně činné (OSVČ), živnostníci používající korporativní
 jméno podniku, živnost vystupující pod jménem fyzické osoby (např.
 „\ **Jindřich Křižan, zednický mistr ve Zdounkách**\ “, „\ **A. Lanna a
 J. Schebek**\ “). V případě, že označení obsahuje pouze jméno a příjmení
@@ -296,10 +298,7 @@ například projekt „\ **Radio Černá Hora**\ “ provozovaný korporací
    1995-)*
 
    **Místní dráha Otrokovice - Zlín - Vizovice, a. s.** *(Zlín, Zlín,
-   Česko : 1898-1945)*
-
-   **Místní dráha Otrokovice - Zlín - Vizovice, národní správa ve
-   Zlíně** *(Zlín, Zlín, Česko : 1945-1948)*
+   Česko : 1898-1948)*
 
    **Jednotné zemědělské družstvo Bylany** *(Bylany, Chrudim, Česko :
    1954-1990)*
@@ -384,6 +383,28 @@ Nadace a nadační fondy
    **Nadace pro záchranu a obnovu památky I. kategorie Zámek Horšovský
    Týn** *(Horšovský Týn, Domažlice, Česko : 1994-1998)*
 
+Patří sem i nadace zřízené nebo spravované korporací (obec, město, farní
+úřad, velkostatek ad.).
+
+   **Příklady PREF:**
+
+   **Nadace města Hradec Králové na léčbu dětí zdejších chudých
+   příslušníků** *(Hradec Králové, Hradec Králové, Česko : 1910-asi
+   1948)*
+
+   **Chudinská nadace JUDr. Jaroslava Kavalíra** *(Hradec Králové, Hradec
+   Králové, Česko : 1939-asi 1948)*
+
+Další typy sociálních, podpůrných, penzijních a pojišťovacích korporací
+náležejí i do dalších podtříd, jako například „orgány, organizační složky
+a příspěvkové organizace veřejné správy“, „organizace založené za účelem
+podnikání“, „spolky, společenské organizace“ (**viz přílohu č. 14, zde
+například tematickou skupinu 17**).
+
+Chudinské fondy orgánů veřejné správy (obcí, měst, vrchnostenské správy)
+náležejí do podtřídy „kulturní, výchovné, výzkumné a zdravotnické
+organizace a instituce“.
+
 Profesní a zájmové organizace
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -410,7 +431,7 @@ Spolky, společenské organizace
    **Svaz knihovníků a informačních pracovníků České republiky**
    *(Praha, Česko : 1990-)*
 
-   **Sokol** *(Praha, Česko : 1889-1952)*
+   **Sokol.** *Československá obec sokolská (Praha, Česko : 1889-1952)*
 
    **Československá obec legionářská.** *Místní jednota Skuteč (Skuteč,
    Chrudim, Česko : 1921-1948)*
@@ -421,20 +442,30 @@ Zásady popisu korporace
 ---------------------------
 
 Rozlišování různých korporací
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Samostatný záznam korporace se vytváří:
-'''''''''''''''''''''''''''''''''''''''
+I. Archivní autoritní záznam entity třídy korporace se zakládá:
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-**1. Pokud byla nebo je korporace samostatná a splňuje zejména
-následující požadavky nebo jejich podstatnou část:**
+**A) Pokud to pro daný typ korporace stanovuje příloha č. 14.** Každý
+příklad v této příloze vyžaduje samostatný archivní autoritní záznam.
+Nelze vytvářet jeden společný záznam entity pro korporace uvedené **v
+příloze č. 14** ve dvou či více různých příkladech, přičemž modré
+podbarvení jednotlivých částí záznamu (**viz úvod k příloze č. 14**) zde
+nehraje roli. Výjimky z tohoto pravidla jsou stanoveny přímo v uvedené
+příloze v poznámce.
 
-a) funkční a organizační samostatnost, projevující se i samostatnou
-   spisovou službou,
+**B) Jestliže záznam dané korporace, její fáze nebo části neexistuje a
+zároveň tato korporace, popř. její vnitřní organizační jednotka, vznikla a
+existovala jako samostatná odlišitelná entita, jež vykazuje zejména
+následující znaky, nebo alespoň jejich část (viz též kapitolu 9, úvodní
+odstavec, a kapitolu 9.2.2):**
 
-b) právní akt o utvoření, kompetenci a jednacím řádu,
+a) funkční a organizační samostatnost,
 
-c) samostatná bilance a běžný účet ve finančním ústavu,
+b) právní akt o utvoření, kompetenci a jednacím řádu,
+
+c) samostatná bilance, popř. vedení vlastního účetnictví,
 
 d) samostatný organizační řád,
 
@@ -442,281 +473,329 @@ e) vlastní pečeť nebo razítko,
 
 f) hlavička na dopisním papíře,
 
-g) vydávání stanovisek nebo rozhodnutí vlastním jménem.
+g) vydávání stanovisek nebo rozhodnutí vlastním jménem,
 
+h) vlastní samostatná adresa (sídlo),
 
-**2. Pokud to pro daný typ korporace stanovuje příloha č. 14.**
+i) představitelé (vedení),
 
-**3. Změnila se korporativnost** u následujících typů korporací (z i
-na):
+j) samostatná spisová služba.
 
-  - akciová společnost,
-  - komanditní společnost,
-  - komunální podnik,
-  - koncernový podnik,
-  - národní podnik,
-  - obecně prospěšná společnost,
-  - oborový podnik,
-  - odštěpný závod,
-  - příspěvková organizace,
-  - společnost s ručením omezeným,
-  - státní organizace,
-  - státní podnik,
-  - veřejná obchodní společnost,
-  - výrobně hospodářská jednotka,
-  - výrobní družstvo.
+Změny skutečností uvedených v písmenech a–j, které nastaly u již
+existujících korporací, nezakládají samy o sobě důvod pro založení nového
+záznamu entity (**srov. též oddíl II, písm. B/g**).
 
-Ostatní změny korporativnosti neuvedené v příloze č. 14 a v tomto bodě
-se při tvorbě záznamů neuplatňují (například změna z rozpočtové na
-hospodářskou organizaci, z občanského sdružení na zapsaný spolek apod.).
+**C) Jedná se o novou korporaci stejného jména.**
 
-**4. U zbytkových státních podniků; podniků a jiných korporací v
-likvidaci; podniků, živností či dalších korporací (např. zdravotnických
-zařízení a ordinací, právních kanceláří ad.) v národní či jiné vnucené
-nebo úřední správě zavedené v přelomové době a způsobené vnějšími,
-zejména politickými vlivy**, tzn. nevztahuje se na přechodné nucené
-správy a sekvestrace, např. z důvodu zadlužení, kdy po splacení dluhu či
-prodeji byla daná korporace z nucené správy propuštěna a její existence
-pokračovala dále.
-
-   **Příklady**:
-
-   **SPT Telecom, s. p.** *(Praha, Česko : 1994-2005), telekomunikační
-   podnik* – zbytkový státní podnik
-
-   **SPT Telecom, s. p. v likvidaci** *(Praha, Česko : 2005),
-   telekomunikační podnik*
-
-   **Dominik Schöniger, knihtiskárna, národní správa** *(Ostrov, Ostrov,
-   Karlovy Vary, Česko : 1945-asi 1950), tiskařský podnik*
-
-   Poznámka: národní správa dosazená do podniku německého vlastníka na
-   základě dekretu prezidenta republiky č. 5/1945 Sb.
-
-   **Kommissarische Leitung der Fa. S. Bloch** *(Karlovy Vary, Karlovy
-   Vary, Karlovy Vary, Česko : působnost 1938), nevýrobní podnik
-   zaměřený na velkoobchod s vejci a máslem*
-
-   Poznámka: úřední správa dosazená do židovským majitelem vlastněné
-   firmy S. Bloch, Eier- und Butter Großhandlung, v Karlových Varech po
-   záboru československého pohraničí nacistickým Německem.
-
-   **„Techno“ Lederer & Ulm. Erzeugung chem. techn. Artikel.
-   Treuhänder** *(Doubí, Karlovy Vary, Karlovy Vary, Česko : působnost
-   1938), výrobní podnik zaměřený na produkci prskavek a mucholapek*
-
-   Poznámka: úřední správa dosazená do podniku po záboru
-   československého pohraničí nacistickým Německem a po útěku židovské
-   společnice firmy před nacisty.
-
-   **Kurhaus „Nordlicht“** *(Karlovy Vary, Karlovy Vary, Karlovy Vary,
-   Česko : působnost 1938), zdravotnické zařízení následné
-   hospitalizační péče*
-
-   Poznámka: úřední správa dosazená do lázeňského domu po záboru
-   československého pohraničí nacistickým Německem a po útěku židovské
-   majitelky před nacisty.
-
-**5. Jedná se o novou korporaci stejného jména.**
-
-Platí například pro spolky zrušené po Únoru 1948 a obnovené po roce
-1990.
+Platí například pro spolky zrušené po Únoru 1948 a obnovené po roce 1990.
 
    **Příklady PREF:**
 
-   **Československo.** *Ministerstvo železnic (Praha, Česko :
-   1918-1938)*
+   **Československo.** *Ministerstvo železnic (Praha, Česko : 1918-1938)*
 
-   **Československo.** *Ministerstvo železnic (Praha, Česko :
-   1952-1953)*
+   **Československo.** *Ministerstvo železnic (Praha, Česko : 1952-1953)*
 
-   **Sokol** *(Praha, Česko : 1889-1952)*
+   **Premonstráti.** *Kanonie Teplá (Klášter, Teplá, Cheb, Česko :
+   1193-1950)*
 
-   **Sokol** *(Praha, Česko, 1990-)*
+   **Premonstráti.** *Kanonie Teplá (Klášter, Teplá, Cheb, Česko : 1990-)*
 
    **Místní národní výbor Skaštice** *(Skaštice, Kroměříž, Česko :
    1945-1984)*
 
-   **Místní národní výbor Skaštice** *(Skaštice, Kroměříž, Česko :
-   1990)*
+   **Místní národní výbor Skaštice** *(Skaštice, Kroměříž, Česko : 1990)*
 
-**Výjimka:** Spolky s činností přerušenou v průběhu první a druhé
-světové války – viz výše uvedený příklad „\ **Sokol** *(Praha, Česko :
-1889-1952)“*.
+**Výjimka:** Spolky s činností přerušenou v průběhu první a druhé světové
+války, např. „\ **Sokol.** *Československá obec sokolská (Praha, Česko :
+1889-1952)*\ “.
 
-**6. Došlo ke změně jurisdikce, která je uváděna ve jméně popisované
-entity.**
+**D) Pokud u korporace s existujícím záznamem proběhly následující
+změny:**
+
+**1. Změnila se korporativnost u těchto následujících typů, a to z i na**:
+
+   - akciová společnost,
+   - národní podnik,
+
+   - společnost s ručením omezeným,
+   - státní podnik (od roku 1988).
+
+Jakékoliv jiné změny korporativnosti neuvedené **v příloze č. 14** a v
+tomto bodě se při tvorbě záznamů neuplatňují (například změna z rozpočtové
+na hospodářskou organizaci, z občanského sdružení na zapsaný spolek, z
+příspěvkové organizace na veřejnou výzkumnou instituci ad. **– viz též
+oddíl II, písm. B/h**).
+
+**2. Došlo ke změně jurisdikce, která je uváděna ve formě státu/země v
+preferovaném označení popisované entity (viz kapitolu 9.3.1, zde
+Preferované označení, Hlavní část jména).**
 
    **Příklady PREF:**
 
    **Československo.** *Ministerstvo vnitra (Praha, Česko : 1918-1939)*
 
-   **Protektorát Čechy a Morava.** *Ministerstvo vnitra (Praha, Česko :
+   **Protektorát Čechy a Morava.** *Ministerstvo vnitra (Praha, Česko :
    1939-1945)*
 
-**7. Došlo ke změně (nikoli pouhému přejmenování) nadřízené korporace,
-která je součástí preferovaného označení popisované entity.**
+**3. Došlo ke změně (nikoli pouhému přejmenování) nadřízené korporace,
+jejíž vnitřní organizační jednotkou popisovaná entita byla nebo se stala,
+přičemž se zároveň tato změna promítla do preferovaného označení
+popisované entity.**
+
+K vnitřním organizačním jednotkám a uvádění nadřízené korporace v
+preferovaném označení viz **též kapitoly 9.2.2 a 9.3.1**.
 
    **Příklady PREF:**
 
-   **Rakousko 1867-1918.** *K. k. Handelsministerium. Lokalbahnamt
-   (Vídeň, Rakousko : 1894-1896)*
+   **Rakousko 1867-1918.** *K. k. Handelsministerium. Lokalbahnamt (Vídeň,
+   Rakousko : 1894-1896)*
 
-   **Rakousko 1867-1918.** *K. k. Eisenbahnministerium. Lokalbahnamt
-   (Vídeň, Rakousko : 1896-?)*
+   **Rakousko 1867-1918.** *K. k. Eisenbahnministerium. Lokalbahnamt (Vídeň,
+   Rakousko : 1896-?)*
 
-**8. Pokud je u korporací z podtřídy „organizace založené za účelem
-podnikání“ třeba vytvořit zjednodušený záznam podnikové entity
-(podrobněji viz kapitolu č. 9.2.3).**
+   Poznámka: Příklad změny nadřízeného ministerstva u entity „Lokalbahnamt“,
+   jehož název není samostatně srozumitelný, nezaměnitelný a obecně vžitý.
+
+   **Správa státních lesů Jindřichův Hradec** *(Jindřichův Hradec, Jindřichův
+   Hradec, Česko : 1945-1948)*
+
+   **Československé státní lesy, n. p.. Ředitelství lesního závodu Jindřichův
+   Hradec** *(Jindřichův Hradec, Jindřichův Hradec, Česko : 1949-1951)*
+
+**4. Proběhlo sloučení korporací nebo jejich vyčlenění, odštěpení či
+rozdělení, přičemž v daném případě nelze použít přílohy č. 10 a 14:**
+
+a) Pokud jsou při sloučení korporací A a B pochybnosti o tom, která z nich
+   při sloučení zaniká a která pokračuje, zakládá se po sloučení nový
+   záznam pro sloučenou korporaci jako korporace C (tj. A + B = C) a
+   korporace A i B zanikají. To neplatí, jestliže lze u sloučení určit, že
+   korporace A je začleněna do korporace B – pak korporace B kontinuálně
+   pokračuje. Typickým příkladem tohoto procesu je slučování mateřských
+   škol se základními, kdy škola mateřská zaniká, základní škola pokračuje
+   a korporace C se nezakládá.
+
+b) Pokud se při sloučení korporací A a B tyto korporace stávají vnitřními
+   organizačními jednotkami sloučené korporace C, korporace A i B
+   kontinuálně pokračují a pro korporaci C se zakládá nový záznam.
 
    **Příklad:**
 
-   Zjednodušený archivní autoritní záznam podnikové entity, k níž nebyly
-   známy podrobnosti v době vytváření a schvalování záznamu:
+   Korporace A: **Nemocnice Na Homolce** *(Motol, Praha, Česko : 1989-)* –
+   použije se vztah „je část“ korporace C s datací vztahu od 2026 a přidají
+   se nové VAR: *Fakultní nemocnice Motol a Homolka. Pracoviště Na Homolce*;
+   *Fakultní nemocnice Motol a Homolka. Pracoviště Homolka*
 
-   **PREF:** hlavní část jména a doplněk: **TOS Kuřim** *(působnost
-   1978)*
+   Korporace B: **Fakultní nemocnice Motol** *(Motol, Praha, Česko : 1943-)*
+   – použije se vztah „je část“ korporace C s datací vztahu od 2026 a přidá
+   se nové VAR: *Fakultní nemocnice Motol a Homolka. Pracoviště Motol*
 
-   stručná charakteristika: *zjednodušená podniková entita; podnik
-   zabývající se strojírenskou výrobou*
+   Nová korporace C: **Fakultní nemocnice Motol a Homolka** *(Motol, Praha,
+   Česko : 2026-)*
 
-   Následně vytvořené archivní autoritní záznamy po dohledání přesného
-   vývoje (PREF bez stručné charakteristiky):
+c) Pokud jsou při rozdělení korporace A pochybnosti, kterou z
+   nástupnických korporací B a C korporace A pokračuje, zakládají se pro
+   všechny po rozdělení vzniklé korporace samostatné záznamy (tj. A = B +
+   C) a korporace A zaniká. To neplatí, jestliže lze v případě vyčlenění
+   určit, že korporace C je vyčleněna z korporace A – pak korporace A
+   kontinuálně pokračuje.
 
-   **TOS Kuřim, n. p.** *(Kuřim, Brno-venkov, Česko : 1950-1957)*
+Ke zjednodušeným záznamům podnikových entit **viz podrobněji kapitolu
+9.2.3;** k záznamům vnitřních organizačních jednotek **viz kapitolu 9.2.2
+a kapitolu 9.3.11, bod 4, písm. a**; k záznamům strukturovaných korporací
+jako celku bez určeného sídla **viz kapitolu 9.2.5**.
 
-   **Továrny na obráběcí stroje a nářadí, n. p., Praha.** *Závod 05 TOS
-   Kuřim (Kuřim, Brno-venkov, Česko : 1958-1968)*
+II. Samostatný archivní autoritní záznam entity třídy korporace se nezakládá (vedle důvodu uvedeného v kapitole 9.2.4):
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
-   **TOS Kuřim, n. p.** *(Kuřim, Brno-venkov, Česko : 1969-1980)*
+**A) Pro přípravné výbory zřizované za účelem založení korporace** (JZD,
+spolku apod.) – přípravný výbor a jím založená korporace jsou jedna
+entita.
 
-   **Továrny strojírenské techniky, n. p., Praha.** *TOS Kuřim, k. p.
-   (Kuřim, Brno-venkov, Česko : 1980-1989)*
+**B) Pokud došlo u již existující korporace ke změnám, které samy o sobě
+nesouvisejí s kritérii uvedenými výše v oddílu I, písm. D, například:**
+
+a) změna jména,
+
+b) změna rozsahu geografické působnosti,
+
+c) změna zřizovatele, změna majitele,
+
+d) změna sídla a adresy,
+
+e) změna IČO (Poznámka: V řadě případů naopak IČO zůstávalo stejné,
+   přestože došlo k významným změnám – například z MNV na obecní úřad, což
+   v daném případě nebrání zakládání nových záznamů.),
+
+f) změny pravomocí korporace, tj. jejích funkcí, změny v předmětu či
+   náplni její činnosti (**srov. kapitolu 9.3.7**),
+
+g) změny znaků obsažených ve výčtu **v oddíle I, písm. B**,
+
+h) změna korporativnosti neuvedená **v oddíle I, písm. D, bodu 1**.
+
+Takové a další zde neuvedené případy jsou řešeny prostřednictvím
+variantního označení v kombinaci s datací použití jména nebo podáním
+informací v příslušných prvcích popisu či odpovídající událostí či
+vztahem.
+
+Vnitřní organizační jednotky
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Samostatné záznamy pro vnitřní organizační jednotky korporací se zakládají
+v případě, že je některá část významná a je potřebné ji použít při
+vytváření vztahů nebo v souvislosti s událostmi jiných entit (např.
+„\ **Česko.** *Ministerstvo vnitra. Odbor bezpečnostní politiky*\ “). Zvláště
+to platí, pokud organizační jednotka působí v jiném sídle, než je sídlo
+nadřízené korporace (např. „\ **České cementárny a vápenice n. p.
+Prachovice.** *Závod 03 Vápenný Podol*\ “). Naopak není například nutné
+povinně zaznamenávat jednotlivé referáty úřadu. Právě tak se jako entity
+třídy „korporace“ nezaznamenávají funkcionáři a pracovníci korporace.
+
+Pokud lze identifikovat korporaci, jíž byla či je vnitřní organizační
+jednotka součástí, pak se v záznamu vnitřní organizační jednotky vytvoří
+vazba „je část“ na záznam této nadřízené korporace (**viz kapitolu 9.3.11,
+bod 4, písm. a**).
+
+O tom, zda se k jednotce popisu při tvorbě přístupových bodů připojuje jen
+záznam vnitřní organizační jednotky, nebo i archivní autoritní záznam celé
+entity, jejíž je vnitřní organizační jednotka součástí, rozhoduje kontext,
+v němž entita v dané jednotce popisu vystupuje.
+
+Zjednodušený záznam podnikové entity
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Zjednodušený záznam podnikové entity slouží ke zjednodušení tvorby
+archivního autoritního záznamu popisovaného podniku a pro jeho napojení na
+jednotku popisu za situace, kdy zpracovateli nejsou dostupné podrobnosti o
+vývoji daného podniku. Děje se tak za následujících podmínek:
+
+a) zjednodušený záznam podnikové entity se vytváří pouze u korporací z
+   podtřídy „organizace založené za účelem podnikání“,
+
+b) zjednodušený záznam podnikové entity nesmí být použit pro podnik
+   vystupující v roli původce. Je uplatňován pouze pro ostatní role dané
+   entity.
+
+Pravidla tvorby zjednodušeného záznamu podnikové entity:
+
+a) jméno zjednodušené podnikové entity se uvádí do hlavní části jména, a
+   to i v případech, kdy se jedná o vnitřní organizační jednotku,
+
+b) pro preferované označení se použije obvykle nejznámější nebo nejdéle
+   používané jméno bez ohledu na změny korporativnosti podniku a na
+   dočasné přerušení existence (například v období německé okupace za
+   druhé světové války),
+
+c) v případě nejistoty se korporativnost a chronologický doplněk
+   neuvádějí,
+
+d) není-li přesně známo sídlo, je možno uvést geografický doplněk pouze na
+   úrovni stát, popř. níže (okres ad.),
+
+e) na začátku stručné charakteristiky se povinně uvádí text „\ *zjednodušená
+   podniková entita;*\ “ a za středník se připojí standardní bližší
+   specifikace.
+
+   **Příklad:**
+
+   Zjednodušený archivní autoritní záznam podnikové entity, k níž nebyly
+   známy podrobnosti v době vytvoření a schválení záznamu:
+
+   **PREF:** hlavní část jména a doplněk: **TOS Kuřim** *(Kuřim, Brno-venkov,
+   Česko : působnost 1978)*
+
+   stručná charakteristika: *zjednodušená podniková entita; podnik zabývající
+   se strojírenskou výrobou*
+
+   Následně vytvořené archivní autoritní záznamy po dohledání přesného vývoje
+   (PREF bez stručné charakteristiky):
+
+   **TOS Kuřim, n. p.** *(Kuřim, Brno-venkov, Česko : 1950-1957)*
+
+   **Továrny na obráběcí stroje a nářadí, n. p., Praha.** *Závod 05 TOS Kuřim
+   (Kuřim, Brno-venkov, Česko : 1958-1968)*
+
+   **TOS Kuřim, n. p.** *(Kuřim, Brno-venkov, Česko : 1969-1980)*
+
+   **Továrny strojírenské techniky, n. p., Praha.** *TOS Kuřim, k. p. (Kuřim,
+   Brno-venkov, Česko : 1980-1989)*
 
    **TOS Kuřim, s. p.** *(Kuřim, Brno-venkov, Česko : 1989-1990)*
 
    **TOS Kuřim, a. s.** *(Kuřim, Brno-venkov, Česko : 1991-)*
 
-Důvodem pro založení samostatného záznamu není:
-'''''''''''''''''''''''''''''''''''''''''''''''
-
-a) změna jména nesouvisející s výše uvedenými kritérii 1. až 8.,
-
-b) změna rozsahu geografické působnosti, která se nepromítla do jména –
-   vývoj územního rozsahu působnosti se promítá do příslušného prvku IS
-   CAM.
-
-   **Příklad:**
-
-   V roce 1945 byly založeny: Místní národní výbor Měčín, MNV Bíluky,
-   MNV Nedanice a MNV Třebýcina. K 1. 1. 1964 došlo ke sloučení obce
-   Měčín (okres Klatovy) s okolními obcemi Bíluky, Nedanice a Třebýcina.
-   Nadále existoval Místní národní výbor Měčín, jehož územní kompetence
-   se rozšířila i na tři uvedené vesnice, ve kterých byly dosavadní
-   místní národní výbory zrušeny.
-
-   Protože se jméno Místního národního výboru Měčín v důsledku rozšíření
-   územní kompetence nijak nezměnilo, jedná se o tu samou entitu a
-   záznam nové korporace se nezakládá. Doba existence entity MNV Měčín
-   tedy bez ohledu na uvedené rozšíření v roce 1964 trvala: 1945-1990.
-
-c) změna zřizovatele, změna majitele,
-
-d) změna sídla a adresy,
-
-e) změna IČO bez dalších zásadních změn (Poznámka: v řadě případů IČO
-   zůstávalo stejné, přestože došlo k významným změnám – například z MNV na
-   obecní úřad, což v daném případě nebrání zakládání nových záznamů.),
-
-f) přípravné výbory zřizované za účelem založení korporace (JZD, spolku
-   apod.) – přípravný výbor a jím založená korporace jsou jedna entita,
-
-g) změny pravomocí korporace.
-
-
-Takové a další zde neuvedené případy jsou řešeny prostřednictvím
-variantního označení v kombinaci s datací použití jména, případně
-příslušnou událostí či vztahem. Vždy je přitom třeba posoudit konkrétní
-okolnosti.
-
-Vnitřní organizační jednotky
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-Samostatné záznamy pro vnitřní organizační jednotky korporací se
-zakládají v případě, že je některá část významná a je potřebné ji použít
-při vytváření vztahů nebo v souvislosti s událostmi jiných entit (např.
-„\ **Česko.** *Ministerstvo vnitra. Odbor bezpečnostní politiky*\ “).
-Zvláště to platí, pokud organizační jednotka působí v jiném sídle, než
-je sídlo nadřízené složky (např. „\ **České cementárny a vápenice n. p.
-Prachovice.** *Závod 03 Vápenný Podol*\ “). Naopak není například nutné
-povinně zaznamenávat jednotlivé referáty úřadu. Právě tak se jako entity
-třídy korporace nezaznamenávají funkcionáři a pracovníci korporace.
-
-O tom, zda se k jednotce popisu při tvorbě přístupových bodů připojuje
-jen záznam vnitřní organizační jednotky, nebo i archivní autoritní
-záznam entity, jejíž je součástí, rozhoduje kontext, v němž entita ve
-zdroji informace vystupuje.
-
-Zjednodušený záznam podnikové entity
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-Zjednodušený záznam podnikové entity slouží ke zjednodušení tvorby
-archivního autoritního záznamu a vytvoření přístupového bodu s pomocí
-tohoto záznamu, pokud zpracovateli nejsou dostupné podrobnosti o vývoji
-daného podniku. Děje se tak za následujících podmínek:
-
-a) archivní autoritní záznam se vytváří pouze u korporací z podtřídy
-   „organizace založené za účelem podnikání“,
-
-b) archivní autoritní záznam nesmí být použit pro podnik vystupující v
-   roli původce. Je uplatňován pouze pro ostatní role dané entity.
-
-
-Pravidla tvorby zjednodušeného záznamu podnikové entity:
-
-a) jméno zjednodušené podnikové entity se uvádí do hlavní části jména, a
-   to i v případech, kdy se jedná o vnitřní organizační jednotku,
-
-b) v případě nejistoty se korporativnost a chronologický doplněk
-   neuvádí,
-
-c) geografický doplněk se uvádí na úrovni stát a níže,
-
-d) na začátku stručné charakteristiky se povinně uvádí text
-   „\ *zjednodušená podniková entita;*\ “, za středníkem se uvede
-   standardní bližší specifikace,
-
-e) pro označení entity se použije obvykle nejdéle používané nebo
-   nejznámější jméno bez ohledu na změny korporativnosti podniku a na
-   dočasné přerušení existence (například v období německé okupace za druhé
-   světové války).
-
-
 **Vztah „zjednodušená podniková entita“**
 
-Napojení archivních autoritních záznamů přesně vymezených a známých
-entit podtřídy „organizace založené za účelem podnikání“ (například v
-roli původce) na zjednodušený záznam podnikové entity se řeší vztahem
-„zjednodušená podniková entita“. U entit typu zřizovaná organizace z
-jiné podtřídy (například podnikové učiliště, mateřská škola, výzkumný
-ústav) se tento vztah nepoužívá. Vztah „zjednodušená podniková entita“
-se dále neaplikuje k vyjádření nadřízenosti a podřízenosti korporací – k
-tomu slouží vztah „je část“. Vztah „zjednodušená podniková entita“ je
-opakovatelný a jeho datace se neuvádí.
+Napojení archivních autoritních záznamů přesně vymezených a známých entit
+podtřídy „organizace založené za účelem podnikání“ (například v roli
+původce) na zjednodušený záznam podnikové entity se řeší vztahem
+„zjednodušená podniková entita“, který je opakovatelný a jehož datace se
+neuvádí.
 
-Jako jedno z variantních označení přesně vymezených entit se vždy
-používá preferované označení ze zjednodušeného záznamu podnikové entity,
-pokud u nich byl zpracovatelem vytvořen k oné „zjednodušené“ entitě
-vztah.
+U entit typu zřizovaná organizace z jiné podtřídy (například podnikové
+učiliště, mateřská škola, výzkumný ústav) se vztah „zjednodušená podniková
+entita“ nepoužívá. Dále se neaplikuje pro vyjádření nadřazenosti či
+nadřízenosti a podřízenosti korporací – k tomu slouží vztah „nadřazená
+korporace“, popř. vztah „je část“ (**viz kapitolu 9.3.11, bod 4, písm. a,
+e**).
 
-Pokud je dodatečně zpřesněn popis korporace, pak se zjednodušený záznam
-podnikové entity od jednotky popisu odpojí a napojí se na ni zpřesněný
-záznam daného podniku (viz též příklady **v kapitole 9.2.1**).
+Jako jedno z variantních označení přesně vymezených entit se vždy používá
+preferované označení ze zjednodušeného záznamu podnikové entity, pokud u
+nich byl zpracovatelem vytvořen k oné „zjednodušené“ entitě vztah (o něm
+**viz kapitolu 9.3.11, bod 4, písm. b**).
 
-Anonymní a blíže neznámé korporace
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+I když je podniková entita, původně vyjádřená zjednodušeným záznamem,
+následně přesně popsána jinými archivními autoritními záznamy (viz též
+příklad **TOS Kuřim** výše), původní záznam zjednodušené podnikové entity
+se zachová. U nových jednotek popisu je možné zjednodušený záznam
+podnikové entity i nadále použít v odůvodněných případech (například pokud
+není známa přesná datace vzniku jednotky popisu), přestože přednost mají
+zpřesněné záznamy. U dříve vytvořených jednotek popisu se nahrazení již
+napojeného zjednodušeného záznamu podnikové entity zpřesněným záznamem
+(záznamy) provede v případě, že je to účelné.
+
+Anonymní a blíže neznámé korporace
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Není-li známo jméno, záznam takové entity se nezakládá.
+
+Popis strukturovaných korporací jako celku bez určeného sídla
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Složitěji strukturované korporace s vnitřní hierarchií, které je třeba
+popsat jako celek bez určeného sídla, nemají vyplněn vztah „sídlo“. Stát
+je třeba do geografického doplňku ručně dopsat tehdy, nevyplývá-li z
+preferovaného označení a zároveň je třeba rozlišit více entit.
+
+   **Příklady:**
+
+   **Římskokatolická církev** *(1. st.-)*
+
+   **Československo.** *Sbor národní bezpečnosti (1945-1990)*
+
+   **Policie České republiky** *(1991-)*
+
+   **Armáda České republiky** *(1993-)*
+
+   **Sokol** *(Česko : 1862-)*
+
+   **Sokol** *(Rakousko : 1867-)*
+
+   **Svazarm** *(1951-1990)*
+
+   **Komunistická strana Československa** *(1921-1990)*
+
+   **Příklady – korporace jako celek vs. její konkrétní samostatné části:**
+
+   **Sokol** *(Česko : 1862-)* – záznam pro korporaci jako celek
+
+   *vs.*
+
+   **Sokol.** *Předsednictvo České obce sokolské (Praha, Česko : 1990-)* –
+   záznam pro nejvyšší řídicí orgán Sokola
+
+   **Sokol.** *Tělocvičná jednota Karlovy Vary (Karlovy Vary, Karlovy Vary,
+   Česko : 1990-)* – záznam pro místní organizaci Sokola
 
 Součásti a prvky popisu korporace
 -------------------------------------
@@ -740,7 +819,7 @@ pracoviště Pardubice“ postačí uvést do hlavní a vedlejší části jmén
 „\ **Česko.** *Státní zemědělský intervenční fond. Regionální pracoviště
 Pardubice*\ “).
 
-Hierarchicky nadřazené celky se neuvádějí u vnitřních organizačních
+Hierarchicky nadřízené celky se neuvádějí u vnitřních organizačních
 jednotek se samostatně srozumitelnými, nezaměnitelnými a obecně vžitými
 jmény (například „\ **Státní okresní archiv Pardubice**\ “ namísto
 „\ **Státní oblastní archiv v Hradci Králové.** *Státní okresní archiv
@@ -773,11 +852,12 @@ c) celé jméno, pokud neexistuje jurisdikce a nadřízená korporace není
 Pokud sídlo nebo jiná specifikace není součástí jména, uměle se do něj
 nepřidává.
 
-Jurisdikce (územní působnost) ve formě označení státu/země se uvádí jako
-hlavní část jména, jestliže se jedná o korporaci státní správy nebo
-územní samosprávy, která zároveň působí na celém území státu nebo země
-(**srovnej přílohu č. 11**). Tato jurisdikce se uvádí i v případě
-vnitřních organizačních jednotek centrálních celostátních a celozemských
+Jurisdikce (územní působnost) ve formě označení státu/země se uvádí jako hlavní
+část jména pouze tehdy, jestliže se jedná o korporaci státní správy, justice
+nebo územní samosprávy, která zároveň působí na celém území státu nebo země
+(**srovnej přílohu č. 11**, jež obsahuje jurisdikce směrodatné pro historický
+vývoj českých zemí a Slovenska, které se závazně používají). Tato
+jurisdikce se uvádí i u vnitřních organizačních jednotek centrálních celostátních a celozemských
 orgánů (např. regionálních pracovišť centrálních úřadů). Neuvádí se
 naopak v případě, že je patrná z vlastního jména korporace.
 
@@ -799,14 +879,15 @@ naopak v případě, že je patrná z vlastního jména korporace.
    hlavní část jména: **Moravské gubernium**
 
 Příklady jurisdikcí pro území bývalého Československa jsou uvedeny **v
-příloze č. 11**.
+příloze č. 11**. Jurisdikce se u zahraničních korporací uvádí analogicky
+k příkladům **z přílohy č. 11**.
 
 V preferovaném označení lze zkratku použít pouze:
 
 a) pokud se označuje korporativnost (například „\ *k. s.*\ “; „\ *spol.
    s r. o.*\ “; „\ *s.r.o.*\ “; „\ *GmbH*\ “; „\ *a.s.*\ “; „\ *AG*\ “;
    „\ *n. p.*\ “; „\ *z. s.*\ “); rozepsání těchto zkratek ve VAR je
-   nepovinné (viz kapitolu 6.3.5);
+   nepovinné (**viz kapitolu 6.3.5**);
 
 b) pokud je zkratka součástí úřední podoby jména nebo toto jméno bylo
    vybráno jako preferované označení (např. „\ **SPT Telecom**\ “,
@@ -833,7 +914,9 @@ též **kapitolu 6.3.5**):
 3. V případě nestátních korporací (např. samospráva, školství) v
    jazykově smíšených oblastech, které existovaly i po roce 1918, je
    použití cizojazyčného jména povinné, pokud jej korporace preferovala.
-   České jméno se musí v takovém případě uvést jako variantní označení.
+   České jméno se musí v takovém případě uvést jako variantní označení
+   (např. **PREF:** **Miejscowa rada szkołna w Łąkach**; **VAR:**
+   *Místní školní rada Louky*, *MŠR Louky*).
 
 4. V případě institucí a organizací na odtržených československých
    územích v období 1938–1945 se použije cizojazyčné jméno povinně (např.
@@ -862,7 +945,7 @@ se neuvádí.
 **Pravidla:**
 
 Prvek je neopakovatelný. Používá se jen v případě, že v hlavní části
-jména se vyplňuje jurisdikce ve formě jména státu/země, nebo nadřízená
+jména se vyplňuje jurisdikce ve formě jména státu/země nebo nadřízená
 korporace.
 
 Pokud je do prvku popisu vedlejší část jména potřeba zapsat
@@ -932,18 +1015,26 @@ a) pokud korporace současně sídlí/sídlila ve více obcích (netýká se
    entity),
 
 b) stálé sídlo neexistuje (např. „\ **Partyzánská brigáda Mistr Jan
-   Hus**\ “) nebo není dohledatelné.
+   Hus**\ “), nebo není dohledatelné,
+
+c) jedná se o popis strukturované korporace jako celku bez určeného
+   sídla (**viz kapitolu 9.2.5**).
 
 
 V geografickém doplňku se používá údaj ze vztahu „sídlo“ (vždy poslední
 známé), pokud je v něm napojen nezaniklý, tj. dosud existující
-geografický objekt, a to na úrovni obec či vojenský újezd a níže.
-Skutečnost, že sídlo je nebo není uvedeno již ve jméně korporace, nemá
+geografický objekt, a to na úrovni obec či vojenský újezd a níže. Pokud je však
+ve vztahu „sídlo“ napojen záznam zaniklého geografického objektu, použije se
+jeho geografický doplněk – srovnej níže příklad korporace, jejíž sídlo bylo
+v dnes již zaniklé obci. Skutečnost, že sídlo je nebo není uvedeno již ve jméně
+korporace, nemá
 na tuto zásadu vliv. Pouze výjimečně, například pokud nemůžeme přesně
 stanovit sídlo nalézající se v nižší sídelní jednotce, která však byla
 později rozdělena mezi dvě sousední obce, lze uvést geografický doplněk
 začínající na nejbližší společnou úroveň pro tyto dvě obce (okres,
-stát).
+stát). Při popisu strukturovaných korporací jako celku podle kapitoly
+9.2.5 se, pokud je to potřeba, uvádí geografický doplněk na úrovni
+stát.
 
 Pokud korporace změnila v době své existence sídlo, připouští se ve
 variantním označení uvést geografický doplněk, který odpovídá sídlu
@@ -1013,13 +1104,15 @@ na úrovni stát a níže (viz **kapitolu 9.2.3**).
 
    **Příklad korporace, jejíž sídlo bylo v dnes již zaniklé obci:**
 
-   **Četnická stanice Ervěnice** *(Most, Most, Česko: asi 1877-1938)* –
-   v geografickém doplňku je použita současná lokalita („město Most“),
-   která původní sídlo teritoriálně zahrnuje. Zapisuje se zpravidla
+   **Četnická stanice Ervěnice** *(Komořany, Most, Most, Česko : 1877-1938)* –
+   v geografickém doplňku je použita současná existující lokalita (Komořany,
+   část obce Most), která původní sídlo teritoriálně zahrnuje. Zapisuje se
+   zpravidla
    ručně, neboť ve vztahu sídlo je napojen pouze archivní autoritní
-   záznam zaniklé obce – „\ **Ervěnice** *(Most, Most, Česko :
-   zaniklo)*\ “, který nesmí být v geografickém doplňku použit (viz
-   **kapitolu 6.3.5** – Společná pravidla pro geografický doplněk).
+   záznam zaniklé obce – „\ **Ervěnice** *(Komořany, Most, Most, Česko :
+   zaniklo)*\ “, který nesmí být v geografickém doplňku použit (viz
+   **kapitolu 6.3.5, Společná pravidla pro geografický doplněk**).
+   Využije se tudíž geografický doplněk ze záznamu zaniklé obce Ervěnice.
 
    **Magistrat der Stadt Duppau** *(Hradiště, Karlovy Vary, Česko :
    1795-1850)* – v geografickém doplňku je použit současný vojenský
@@ -1028,8 +1121,8 @@ na úrovni stát a níže (viz **kapitolu 9.2.3**).
 
 Úrovně nižší než obec (např. část obce, ulice) se do geografického
 doplňku dále zapisují na pozici před obcí u korporací, je-li třeba
-upřesnit sídlo, identifikovat sídlo uvedené v cizím jazyce, nebo odlišit
-dané korporace od jiných v rámci nižší sídelní jednotky (např. u
+upřesnit sídlo, identifikovat sídlo uvedené v cizím jazyce nebo odlišit dané
+korporace od jiných v rámci nižší sídelní jednotky (např. u
 živností, základních škol v rámci jedné čtvrti, ulice apod.).
 
    **Příklady upřesnění sídla v PREF:**
@@ -1064,8 +1157,10 @@ dané korporace od jiných v rámci nižší sídelní jednotky (např. u
 **Povinnost:** povinný PP za určitých okolností, v ostatních případech
 doporučený.
 
-**Pravidla:** Používá se údaj z prvků popisu datum vzniku, datum zániku,
-datace působnosti. Povinně se uvádí pouze tehdy, pokud je třeba od sebe
+**Pravidla:** Používá se údaj z prvků popisu „Datum vzniku“, „Datum zániku“,
+„Datace působnosti“. Pokud je některý z těchto prvků popisu vyplněn, pak se
+uvádí i chronologický doplněk. Povinně se uvádí pouze tehdy, pokud je třeba od
+sebe
 odlišit dvě různé korporace se stejným jménem, které existovaly v různém
 období, nebo pokud jsou uvedeny **v příloze č. 14** (viz též komentář k
 rámcovému chronologickému doplňku v uvedené příloze).
@@ -1087,8 +1182,7 @@ Typ formy jména
 a) úřední,
 
 b) uměle vytvořené – uvádí se vždy u entity podtřídy „administrativně
-   vymezená území s vlastní správou“ typu jméno obce/města XY (obec) či
-   Velkostatek XY,
+   vymezená území s vlastní správou“ typu jméno obce/města XY (obec),
 
 c) jediný známý tvar,
 
@@ -1220,6 +1314,13 @@ rozhodující tato kritéria: pokud je datum vzniku známo nebo je lze
 odhadnout, použije se událost „Vznik“, v opačném případě se použije
 událost „Působnost od“.
 
+Pokud je třeba od sebe odlišit dvě různé korporace se stejným jménem,
+které existovaly v různém období, platí, že jedna z datací – buď „vznik“,
+nebo „působnost od“ – je povinná. Obdobně pokud daná korporace zanikla, je
+nutné uvést jednu z datací – buď „zánik“, nebo „působnost do“. Vznik musí
+být datován také tehdy, je-li **v příloze č. 14** uveden rámcový
+chronologický doplněk (viz též komentář v uvedené příloze).
+
 Událost Vznik
 ''''''''''''''''''''''''''
 
@@ -1243,10 +1344,18 @@ známo, může se uvést kvalifikovaný odhad.
 a) zakladatel/zřizovatel (vztah) – vazba na archivní autoritní záznam
    (dále též jen „záznam“) zakladatele/zřizovatele,
 
-b) předchůdce (vztah) – vazba na záznam entity, ze které korporace
-   vznikla nebo jejíž převzala agendu; o předchůdci platí analogicky totéž,
-   co je uvedeno o nástupci níže v kap. 9.3.3; **povinnost:** existuje-li
-   jeho záznam, povinný u původců, v ostatních případech doporučený,
+b) předchůdce (vztah) – vazba na záznam entity, která popisované
+   korporaci odevzdala agendu, pravomoci (všechny, či jen část), a za tímto
+   účelem i dokumenty. Zjednodušeně vyjádřeno – kdo předává dokumenty
+   i s příslušnou agendou, ten je i předchůdcem. Přitom není rozhodující
+   sídlo, geografická působnost, hierarchická úroveň a počet předchůdců.
+
+   Zánik předchůdce musí bezprostředně časově předcházet vzniku popisované
+   korporace, nebo musí předchůdce v době, kdy se od něj popisovaná
+   korporace oddělila, existovat.
+
+   **Povinnost:** existuje-li jeho záznam, povinný u původců, v ostatních
+   případech doporučený.
 
 c) dokument (vztah) – vazba na záznam dokumentu, který se týká vzniku
    korporace,
@@ -1260,7 +1369,7 @@ e) entita související se vznikem (vztah) – vazby na záznamy entit ze
 3. Typ vzniku
 ^^^^^^^^^^^^^^^^^^^
 
-**Povinnost:** povinný PP u původců, v ostatních případech doporučený.
+**Povinnost:** nepovinný PP.
 
 **Pravidla:** Výběr z číselníkové nabídky:
 
@@ -1270,7 +1379,7 @@ a) vznik zřízením/založením – např. zřizovatel vydal zřizovací listin
    listinou, rozhodnutím či právní normou, zřizovatel vydal rozhodnutí,
    korporace byla obnovena (znovu založena),
 
-b) vznik zahájením činnosti – používá se pokud:
+b) vznik zahájením činnosti – používá se, pokud:
 
    1) se datum zahájení činnosti výrazně liší od jiného data vzniku
       (typické u spolků a přípravných výborů zřízených za účelem založení
@@ -1280,9 +1389,9 @@ b) vznik zahájením činnosti – používá se pokud:
       neoficiálních korporací),
 
 c) vznik změnou předchůdce – např. vznik změnou právního statusu
-   předchůdce, vznik změnou korporativnosti předchůdce, vznik sloučením
-   předchůdce/předchůdců, které se promítne do preferovaného označení nové
-   sloučené korporace, vznik přeřazením předchůdce – změna nadřízené
+   předchůdce, vznik změnou korporativnosti předchůdce, vznik změnou
+   jurisdikce, vznik sloučením předchůdce/předchůdců, vznik přeřazením
+   předchůdce – změna nadřízené
    korporace nebo organizačního začlenění, které se promítne do
    preferovaného označení (ne vždy spojeno se změnou sídla), vznik
    odštěpením od předchůdce – opuštění organizační struktury a vznik
@@ -1353,7 +1462,7 @@ Vyplňuje se:
 
 **Povinnost:** povinný PP u původců, v ostatních případech doporučený.
 
-**Pravidla:** přesné datum skutečného zániku, není-li přesné datum
+**Pravidla:** Přesné datum skutečného zániku. Není-li přesné datum
 známo, může se uvést kvalifikovaný odhad.
 
 2. Vztahy spojené s událostí Zánik
@@ -1365,34 +1474,21 @@ známo, může se uvést kvalifikovaný odhad.
 
 a) likvidátor (vztah) – vazba na záznam likvidátora,
 
-b) nástupce (vztah) – vazba na záznam entity, která se stala nástupcem
-   popisované korporace nebo převzala její agendu. Nástupcem je pouze
-   taková entita, která vstupuje na místo dané korporace do téhož právního
-   poměru, což znamená, že stejně jako popisovaná korporace:
+b) nástupce (vztah) – vazba na záznam entity, která od popisované
+   zaniklé korporace převzala agendu, pravomoci (všechny, či jen část),
+   a za tímto účelem i dokumenty. Zjednodušeně vyjádřeno – komu jsou
+   předávány dokumenty zanikající korporace i s příslušnou agendou, ten je
+   i nástupcem (netýká se samozřejmě soukromého či veřejnoprávního
+   archivu, který převzal dokumenty zaniklé korporace pouze k trvalému či
+   přechodnému uložení, aniž by ve vedení její agendy pokračoval). Přitom
+   není rozhodující sídlo, geografická působnost, hierarchická úroveň
+   a počet nástupců.
 
-   1. je na stejné hierarchické úrovni,
-
-   2. má stejné, nedělené věcné kompetence a zpravidla i geografickou
-      působnost.
-
-   Zda daný nástupce sídlí ve stejném místě jako jeho předchůdce, či
-   nikoliv, nemá význam.
-
-   **Příklady:**
-
-   Dne 1. 1. 1964 došlo ke sloučení obce Bíluky a Měčín (okres Klatovy).
-   Obec Bíluky byla připojena k obci Měčín, kde nadále fungoval MNV
-   Měčín. Místní národní výbor Bíluky byl zrušen. V připojené obci
-   Bíluky, nyní osadě obce Měčín, byl místo někdejšího místního
-   národního výboru ustaven Občanský výbor Bíluky.
-
-   Vzhledem k výše uvedené definici je nástupcem MNV Bíluky Místní
-   národní výbor Měčín, nikoliv Občanský výbor Bíluky.
-
-   K 31. 12. 2002 došlo k zániku Okresního úřadu Karlovy Vary. Jeho
-   kompetence byly rozděleny mezi příslušný krajský úřad, úřad pro
-   zastupování státu ve věcech majetkových, pověřené obecní úřady atd. Z
-   toho vyplývá, že nástupce neměl Okresní úřad Karlovy Vary žádného.
+   Vznik nástupce musí bezprostředně časově navazovat na zánik popisované
+   korporace, nebo musí nástupce v době, kdy k němu byla popisovaná
+   korporace připojena, existovat. Nástupce obvykle provádí příslušné
+   právní kroky související s ukončením činnosti předchůdce a převzetím
+   jeho agendy, kompetencí atd.;
 
    **Povinnost:** existuje-li jeho záznam, povinný u původců, v ostatních
    případech doporučený.
@@ -1403,13 +1499,14 @@ c) dokument (vztah) – vazba na záznam dokumentu, který se týká zániku
 d) místo (vztah) – vazba na záznam místa zániku,
 
 e) entita související se zánikem (vztah) – vazby na záznamy entit ze
-   všech tříd souvisejících se zánikem.
+   všech tříd souvisejících se zánikem. Tyto entity nesmí vzniknout až po
+   zániku popisované entity.
 
 
 3. Typ zániku
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-**Povinnost:** povinný PP u původců, v ostatních případech doporučený.
+**Povinnost:** nepovinný PP.
 
 **Pravidla:** Výběr z číselníkové nabídky:
 
@@ -1479,7 +1576,7 @@ doporučená.
 ze státních nebo jiných informačních systémů a druh tohoto systému.
 Uvádí se unikátní identifikační číslo právnické osoby, podnikající
 fyzické osoby nebo organizační složky státu přidělené Českým
-statistickým úřadem. Před 1. lednem 1990 se uvádí identifikační čísla
+statistickým úřadem. Před 1. lednem 1990 se uvádějí identifikační čísla
 organizací. Tento údaj je povinný v případě, že původci bylo
 identifikační číslo přiděleno.
 
@@ -1497,25 +1594,25 @@ Dějiny
 **Pravidla:**
 
 Volnou (narativní) formou se uvádí informace o činnosti, působení a
-funkcích a kompetencích dané korporace (zde jsou blíže vysvětleny
-funkce, uvedené v prvku popisu funkce korporace pouze v bodech), právním
-statutu korporace atd. Zejména se jedná o vysvětlení vzniku a zániku
-korporace, vymezení její územní kompetence, uvedení souvislostí
-politického, hospodářského, sociálního nebo kulturního vývoje s vývojem
-korporace. Případné zkratky je nezbytné při jejich prvním použití v
+funkcích a kompetencích dané korporace (zde jsou blíže vysvětleny funkce
+uvedené v prvku popisu funkce korporace pouze v bodech), právním
+statutu korporace atd. Zejména se jedná o vysvětlení vzniku a zániku korporace,
+o její stručnou historii a nástin těch souvislostí a reálií, které jsou
+důležité pro pochopení jejího vývoje, a dále o vymezení její územní působnosti.
+Případné zkratky je nezbytné při jejich prvním použití v
 textu vysvětlit.
 
 Funkce korporace
 ~~~~~~~~~~~~~~~~~~~~~~
 
-**Povinnost:** povinný PP u původců, v ostatních případech doporučený.
+**Povinnost:** nepovinný PP.
 
 **Pravidla:** stručná hlavní náplň činnosti korporace v bodech.
 
 Normy – konstitutivní
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-**Povinnost:** povinný PP u původců, v ostatních případech doporučený.
+**Povinnost:** nepovinný PP.
 
 **Pravidla:** citace právních předpisů a normativních aktů, na jejichž
 základě korporace vznikla, zanikla a které vymezují její územní
@@ -1537,17 +1634,17 @@ akty řízení popisující vymezenou působnost korporace.
 Vnitřní struktury korporace
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-**Povinnost:** povinný PP u původců, v ostatních případech doporučený.
+**Povinnost:** nepovinný PP.
 
 **Pravidla:** Narativní formou se přiměřeně uvádí přehled vnitřní
-organizační struktury korporace včetně organigramů a její změny.
-Případné zkratky je nezbytné při jejich prvním použití v textu
+organizační struktury korporace včetně organigramů a jejích změn. Případné
+zkratky je nezbytné při jejich prvním použití v textu
 vysvětlit.
 
 Události a vztahy (korporace)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-**Povinnost:** nepovinné kromě vztahu „sídlo“.
+**Povinnost:** nepovinné kromě vztahů „je část“ a „sídlo“ (viz níže).
 
 **Pravidla:**
 
@@ -1557,9 +1654,9 @@ Vyplňuje se:
 ''''''''''''''''''''''
 
 a) je členem (vztah) – vazba na záznam korporace, jíž byla nebo je
-popisovaná entita členem. Jde o volnější vztah jako je například
-členství v mezinárodních korporacích, mikroregionech apod. Nezaměňovat s
-užšími organizačními a řídícími vazbami, které jsou řešeny vztahy „je
+popisovaná entita členem. Jde o volnější vztah, jako je například členství v
+mezinárodních korporacích, mikroregionech apod. Nezaměňovat s užšími
+organizačními a řídicími vazbami, které jsou řešeny vztahy „je
 část“ a „nadřazená korporace“ (viz níže),
 
 b) zástupce (vztah) – vazba na záznam entity, která korporaci v dané
@@ -1583,8 +1680,7 @@ Zřizovatel (vztah) – vazba na záznam nového zřizovatele (první
 zřizovatel je spojen s událostí „vznik“).
 
 Poznámka: Při změně nadřízené korporace, která se promítne do PREF, je
-nutné založit nový archivní autoritní záznam (**srov. kapitolu 9.2.1,
-bod 7**).
+nutné založit nový archivní autoritní záznam (**srov. kapitolu 9.2.1, I. D) bod 3**).
 
 4. související entity (vztahy mimo událost):
 ''''''''''''''''''''''''''''''''''''''''''''
@@ -1596,8 +1692,11 @@ a) je část (vztah) – vazba na záznam korporace, jejíž byla nebo je
    státních oblastních archivů po roce 2002). V případě vícestupňové
    hierarchie se uvádí vždy bezprostředně nadřízený stupeň, například
    provoz je částí závodu, závod je částí podniku a podnik je částí výrobní
-   hospodářské jednotky. Tímto vztahem se uvádí i členství v holdingové
-   společnosti.
+   hospodářské jednotky.
+
+   **Povinnost:** doporučený vztah, pokud záznam korporace, jejíž byla
+   nebo je popisovaná korporace částí přímo podřízenou, tzn. vnitřní
+   organizační jednotkou, existuje.
    
 b) zjednodušená podniková entita – vazba na zjednodušený záznam
    podnikové entity (**viz kapitolu 9.2.3**),
@@ -1611,9 +1710,10 @@ d) majitel (vztah) – vazba na záznam entity, která byla nebo je
 e) nadřazená korporace (vztah) – vazba na záznam bezprostředně nadřazené
    korporace (například ministerstvo vnitra ve vztahu ke státním oblastním
    archivům, mateřská firma ve vztahu k dceřiné společnosti). Oproti vztahu
-   „je členem“ je zde důležitá užší hierarchická vazba (řídící funkce
-   apod.). Oproti vztahu „je část“ se nejedná o vazbu vnitřní organizační
-   jednotky k celku.
+   „je členem“ je zde důležitá užší hierarchická vazba (řídicí funkce apod.).
+   Oproti vztahu „je část“ se nejedná o vazbu vnitřní organizační
+   jednotky k celku. Tímto vztahem se uvádí i členství v holdingové
+   společnosti.
    
 f) pojmenováno po (vztah) – vazba na záznam entity, po níž byla nebo je
    korporace pojmenována, např. T. G. Masaryk u korporace „Masarykova
@@ -1624,7 +1724,8 @@ g) sídlo (vztah) – vazba na záznam geografického objektu na úrovni obec
    Uvádí se období jeho užívání s přesností na roky, je-li odlišné od data
    vzniku a zániku.
    
-   Ve vztahu sídlo nesmí být použito katastrální území.
+   Ve vztahu sídlo nesmí být použito katastrální území (**viz kapitolu 6.3.8,
+   Vztah**).
    
    Více vztahů se vytváří v případech, kdy korporace změnila sídlo nebo
    měla více sídel najednou (netýká se vnitřních organizačních jednotek,
@@ -1633,7 +1734,7 @@ g) sídlo (vztah) – vazba na záznam geografického objektu na úrovni obec
    Pokud korporace sídlila v dnes již zaniklé lokalitě, napojuje se zde
    pouze záznam této zaniklé lokality.
    
-   Pokud ji lze zjistit, uvádí se přesná adresa, nebo adresy. Pro výčet
+   Pokud ji lze zjistit, uvádí se přesná adresa nebo adresy. Pro výčet
    adres v rámci napojeného geografického objektu je v IS CAM určena
    poznámka k tomuto vztahu. U původců se v IS PEvA adresa zapisuje do
    příslušného prvku. Vyplňuje se často u zaniklých původců, např. u škol
@@ -1641,11 +1742,11 @@ g) sídlo (vztah) – vazba na záznam geografického objektu na úrovni obec
    
    U existujících korporací lze sídlo i s adresou dohledat na webovém
    portálu „ARES – ekonomické subjekty“, popř. ve veřejném rejstříku
-   provozovaném ministerstvem spravedlnosti (**viz přílohu č. 13**).
+   provozovaném Ministerstvem spravedlnosti (**viz přílohu č. 13**).
    
    Pokud není sídlo jednoznačně určitelné, vztah sídlo se nevytváří (např.
    u kočovných divadelních společností, partyzánských jednotek). Další
-   pravidla **viz v kapitole 9.3.1**.
+   pravidla **viz kapitolu 9.3.1**.
    
    **Povinnost:** povinný u původců za určitých okolností, v ostatních
    případech doporučený.
@@ -1656,15 +1757,18 @@ h) vazba na objekt (vztah) – vazba na záznam entity třídy „dílo/výtvor�
    ve které korporace sídlila.
    
 i) geografická působnost (vztah) – vazba na záznam entity třídy
-   „geografický objekt“. Územní vymezení působnosti (jurisdikce) korporace
-   (pokud ji lze stanovit) včetně období s přesností na roky, pokud je
-   odlišné od data vzniku a zániku.
+   „geografický objekt“. Územní vymezení/obvod působnosti popisované
+   korporace (pokud jej lze stanovit), včetně období, je-li odlišné od data
+   vzniku a zániku (**viz kapitolu 6.3.8, Vztah, bod 3**).
+
+   Tento vztah se nedoporučuje u podtřídy „organizace založené za účelem
+   podnikání“.
    
    Pokud se u korporací lokálního významu, které existovaly zejména v 1.
    polovině 20. století a dříve, vyjadřuje jejich geografická působnost
    napojením záznamů obcí, je třeba mít na paměti následující okolnost:
-   Obce jako entity třídy „geografický objekt“, podtřída „administrativně
-   či jinak lidmi vymezená území“, jsou vyjadřovány svými záznamy pouze ve
+   Obce jako entity třídy „geografický objekt“, podtřídy „administrativně či
+   jinak lidmi vymezená území“, jsou vyjadřovány svými záznamy pouze ve
    svém současném stavu (**viz níže kapitolu 12.2.1, bod 1**). To se týká i
    jejich geografického rozsahu. Ten se ovšem (někdy i radikálně) zvětšil v
    průběhu 2. poloviny 20. století v důsledku slučování obcí. Proto obec co
@@ -1691,7 +1795,10 @@ i) geografická působnost (vztah) – vazba na záznam entity třídy
    Rovněž lze v daném případě řešit tuto situaci napojením záznamů
    katastrálních území.
    
-j) tematický celek (vztah) – vazba na záznam entity z třídy obecný
-   pojem. Například na archivní autoritní záznam entity soudního orgánu
+j) tematický celek (vztah) – vazba na záznam entity ze třídy „obecný pojem“.
+   Například na archivní autoritní záznam entity soudního orgánu
    může být napojen pojem „justice“.
+
+   Doporučuje se vytvářet vazby na obecné pojmy uvedené **v příloze
+   č. 14**.
 
