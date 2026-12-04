@@ -18,7 +18,7 @@ vychází z pravidel uvedených **v kapitolách 6 až 10**.
 
 Povinnost prvků je vztažena k druhům archivních pomůcek a některým
 druhům archiválií (**viz kapitoly 2 a 3**), při tvorbě archivního popisu
-musí být vždy využity pouze ty prvky, které jsou pro příslušný druh
+musí být vždy využity ty prvky, které jsou pro příslušný druh
 archivní pomůcky povinné. Nejméně povinných položek má pochopitelně
 manipulační seznam, nejvíce katalog, používání prvků v jiných než
 určených druzích pomůcek však není vyloučeno.
@@ -28,8 +28,8 @@ uplatnění škály prvků se předpokládá při zpracování pomocí speciáln
 (databázových) aplikací.
 
 V souladu s normou ISAD(G) se kontext a struktura archivního souboru
-(**viz kapitolu 3.3**), který má být podle příslušné legislativy uveden
-v úvodech archivních pomůcek, popisuje přímo na úrovni archivní soubor,
+(**viz kapitolu 3.3**), které mají být podle příslušné legislativy uvedeny
+v úvodech archivních pomůcek, popisují přímo na úrovni archivní soubor,
 série, složka a jednotlivost. Pokud to bude účelné (například u
 tiskových výstupů), není vyloučen jejich přenos do příslušných kapitol
 úvodu.
@@ -42,7 +42,8 @@ prvek opakovatelný.
 Názvy prvků jsou orientační a lze je přiměřeně upravit, musí být však
 ošetřena kompatibilita (databázových)
 
-struktur na úrovni národní a mezinárodní evidence.
+struktur na úrovni národní a mezinárodní evidence. Hodnoty některých prvků
+popisu mohou být uváděny v jiných jazykových variantách (překlad).
 
 K níže uvedeným prvkům popisu lze na základě specifických potřeb archivu
 přidat další, jejich náplň se však nesmí ani částečně překrývat s prvky
@@ -81,13 +82,14 @@ objednávání archiválií.
 
 **Pravidla:**
 
-Referenční označení plní mimo jiné funkci dosavadních inventárních
-čísel, katalogových čísel, signatur vytvořených zpracovatelem archivní
-pomůcky a signatur daných celostátně platnou metodikou vzniklou před
+Referenční označení plní mimo jiné funkci archivního identifikátoru obdobně
+jako dříve používaná inventární čísla, katalogová čísla, signatury vytvořené
+zpracovatelem archivní pomůcky a signatury dané celostátně platnou metodikou
+vzniklou před
 vznikem těchto Základních pravidel.
 
-1. **Označení instituce**, která archivní soubor vede v základní
-   evidenci NAD a země, ve které instituce působí, se uvádí jen jednou na
+1. **Označení instituce**, která archivní soubor vede v základní evidenci NAD,
+   a země, ve které instituce působí, se uvádí jen jednou na
    úrovni archivního souboru, na dalších úrovních se dědí v souladu s
    principem víceúrovňového popisu. Přes označení se provádí napojení
    popisu archiválií na popis instituce, která archivní soubor vede v
@@ -111,17 +113,18 @@ vznikem těchto Základních pravidel.
     listu NAD. Pokud tomu tak není a k jednomu archivnímu souboru se váže
     více archivních pomůcek, tvoří každá z nich samostatnou sérii.
 
-  • Čísel, vyjadřujících strukturu a umístění záznamů v rámci příslušné
+  • Čísel vyjadřujících strukturu a umístění záznamů v rámci příslušné
     větve (větví) popisu (viz příklad).
 
 3. V rámci referenčního označení má každá úroveň popisu svou pevně danou
    pozici. Úrovně složka a jednotlivost sdílejí společnou pozici a v prvku
    referenční označení se již nerozlišují. Vnořování je vyjádřeno
-   oddělovači – dvě lomítka ohraničují příslušnou úroveň popisu, jedno
-   lomítko vyjadřuje vnořování v rámci této úrovně: země a instituce
-   (zapisuje se bez mezery):
+   oddělovači. Dvě lomítka ohraničují příslušnou úroveň popisu (mimo
+   úrovně mezi složkou a jednotlivostí, kde se použije jako oddělovač jen
+   jedno lomítko). Jedno lomítko vyjadřuje vnořování v rámci této úrovně;
+   úroveň země a archiv se zapisuje bez oddělovače:
 
-   //archiv
+   země a archiv
 
    //číslo NAD
 
@@ -135,7 +138,7 @@ vznikem těchto Základních pravidel.
 
       /podsložka 2. úrovně atd.
 
-      //jednotlivost – zde je jednotlivost podřízena podsložce
+      /jednotlivost – zde je jednotlivost podřízena podsložce
 
       /část jednotlivosti
 
@@ -145,7 +148,7 @@ vznikem těchto Základních pravidel.
 
       //složka
 
-      //jednotlivost– zde je jednotlivost podřízena složce
+      /jednotlivost– zde je jednotlivost podřízena složce
 
       /část jednotlivosti
 
@@ -172,9 +175,9 @@ vznikem těchto Základních pravidel.
    příslušné úrovně (s výjimkou případu, kdy má být v systému logického
    uspořádání skutečně záznamem posledním).
 
-6. V případě přesunu jednotky popisu v rámci archivního souboru, nebo v
-   případě delimitace mimo archivní soubor se dosavadní referenční kód
-   přesune do prvku Jiné označení a přidělí se nové označení. Tato operace
+6. V případě přesunu jednotky popisu v rámci archivního souboru nebo v případě
+   delimitace mimo archivní soubor se dosavadní referenční označení přesune do
+   prvku Jiné označení a přidělí se nové označení. Tato operace
    by měla být spíše výjimečná než obvyklá.
 
 **Povinnost:** I, K a všechny úrovně popisu.
@@ -242,15 +245,14 @@ archiváliemi:**
 
 Příklad úplného referenčního označení pro výše uvedenou část
 jednotlivosti (Výstava u příležitosti kongresu, pohled na expozici):
-CZ100000010//742/1//1/15/2//1//10/1-1. V tištěném výstupu může
-referenční číslo vypadat následovně: 742/1//1/15/2//1//10/1-1. Způsob
-citace této archiválie badateli je následující: Národní archiv, fond
+CZ100000010//742/1//1/15/2//1/10/1-1. V tištěném výstupu může referenční označení vypadat následovně: 742/1//1/15/2//1/10/1-1. Způsob citace
+této archiválie badateli je například následující: Národní archiv, fond
 Klub československých turistů, Praha, Klub československých turistů -
 fotografie, Praha (uvádí se pouze v případě, existuje-li dílčí list),
-referenční označení 1/15/2//1//10/1-1. Z uvedeného je patrné, že u
+referenční označení 1/15/2//1/10/1-1. Z uvedeného je patrné, že u
 tohoto způsobu citace se referenční označení uvádí až od série níže.
 Zkrácená citace téže archiválie: NA, fond KČsT, KČsT-foto, ref.
-1/15/2//1//10/1-1. V případě potřeby je možné uvádět ukládací jednotku
+1/15/2//1/10/1-1. V případě potřeby je možné uvádět ukládací jednotku
 (číslo) nebo jiné identifikační údaje. U nezpracovaného fondu se
 referenční označení nahrazuje jinými evidenčními údaji (například číslem
 přírůstku). Pokud existuje k jednomu archivnímu souboru více archivních
@@ -258,8 +260,9 @@ pomůcek, může se před celým referenčním označením uvádět též čísl
 archivní pomůcky z evidence archivu, který vede danou pomůcku v základní
 evidenci.
 
-**Další použití prvku:** Prvek se dále povinně používá pro pořadové
-číslo v MS, kde referenční označení není přípustné.
+**Další použití prvku:** V manipulačním seznamu je možné řetězec
+referenčního označení nahradit pořadovým číslem (průběžné číslo jednotek
+popisu v rámci manipulačního seznamu).
 
 
 Jiná označení
@@ -302,7 +305,7 @@ podobě archivní pomůcky nebudou použity odkazy hesel v rejstřících na
 referenční označení. Pravidla pro tvorbu tohoto čísla si stanovuje každý
 archiv, může se například jednat o prosté přírůstkové číslo. Nic to však
 nemění na pravidlu, že v informačním systému musí rejstříky povinně
-odkazovat na referenční označení.
+odkazovat na jednotku popisu.
 
 **Povinnost:**
 
@@ -321,7 +324,7 @@ konkordance ztrácí smysl nebo je neproveditelná.
 +--------------------------------------+-----------------+-----------------------+
 | Signatura přidělená původcem         | sign. pův.      | XIII/2                |
 +--------------------------------------+-----------------+-----------------------+
-| Signatura přidělená při zpracování   | sign.           | VI.                   |
+| Signatura přidělená při zpracování   | sign.           | VI\.                  |
 | archiválie                           |                 |                       |
 +--------------------------------------+-----------------+-----------------------+
 | Ukládací/Spisový znak                | ukl./sp. znak   | 302.1                 |
@@ -341,7 +344,7 @@ konkordance ztrácí smysl nebo je neproveditelná.
 | Neplatné inventární číslo (ze        | nepl. inv. č.   | 25                    |
 | zrušené pomůcky)                     |                 |                       |
 +--------------------------------------+-----------------+-----------------------+
-| Signatura přidělená při předchozím   | nepl. sign.     | 1. 12. 138            |
+| Signatura přidělená při předchozím   | nepl. sign.     | 1\. 12. 138           |
 | zpracování                           |                 |                       |
 +--------------------------------------+-----------------+-----------------------+
 | Delimitovaná úřední kniha nově       | nepl. sign.     | č. 75 (2022)          |
@@ -381,136 +384,166 @@ konkordance ztrácí smysl nebo je neproveditelná.
 | vyznamenání)                         |                 |                       |
 +--------------------------------------+-----------------+-----------------------+
 
-Obsah, regest
-~~~~~~~~~~~~~~~~~~~
+Název jednotky popisu
+~~~~~~~~~~~~~~~~~~~~~
 
-**Obsah prvku:** Identifikace podstaty, která uživateli umožňuje určit
-význam jednotky.
+**Obsah prvku:** Pojmenování jednotky popisu.
 
 **Pravidla:**
 
 1. **Neopakují se informace**, které jsou uvedeny v jiných prvcích a na
    vyšších úrovních popisu.
 
-2. **Hloubka popisu** v této položce je odvozena od typu archivní
-   pomůcky (obvykle nejpodrobnější je v pomůcce typu katalog), dále od
-   obsahu a formy jednotky popisu, předpokládaného využití informací v ní
-   obsažených a od dalších okolností s jednotkou popisu souvisejících.
-   Zohledňovat by se měla skutečnost, že jednotka popisu obsahuje části
-   nebo informace, které ze zařazení do pořádacího schématu nevyplývají a
-   jsou tak pro uživatele archivní pomůcky bez bližší specifikace ztraceny.
+2. Uvádí se název nebo stručná informace **o obsahu** nebo jiných
+   individuálních charakteristikách jednotky popisu (subjekt, objekt,
+   funkce, činnost, věc, lokalita, událost, téma apod.).
 
-3. Zpracovatel nemusí v obsahu vyjadřovat, do jaké míry byla skutečnost
-   v něm uvedená naplněna. Například regest „Technická dokumentace stavby
-   hasičské zbrojnice v obci Blato“ nemusí být doplněn informací, že ke
-   stavbě nedošlo, u soudních spisů nemusí být uváděn výsledek soudního
-   řízení apod.
+3. **Rozsah názvu** jednotky popisu je omezen a text prvku nelze
+   formátovat do odstavců.
 
-4. **Preferováno je používání** geografických názvů v aktuálně platném
+4. Hodnota prvku má zpravidla **větší význam** pro vyhledání záznamu než
+   informace uvedené v prvku ZP 4.3.4 Obsah, tematický popis jednotky
+   popisu.
+
+5. Hodnota prvku by měla v kombinaci s prvky popisu ZP 4.2.2 Jiná označení
+   a ZP 4.2.5 Datace vzniku jednotky popisu **usnadňovat přirozené
+   odlišení dané jednotky popisu od ostatních jednotek popisu**, a to
+   zejména na stejné úrovni.
+
+6. V prvku se neuvádí, do jaké míry byla skutečnost v něm uvedená
+   naplněna. Například hodnota „Technická dokumentace stavby hasičské
+   zbrojnice v obci Blato“ není doplněna informací, že ke stavbě nedošlo,
+   u soudních spisů není uváděn výsledek soudního řízení apod.
+
+7. **Preferováno je** používání geografických názvů v aktuálně platném
    znění, dále pak klíčových jmen a názvů v prvním pádě, nesmí se to však
-   dít na úkor srozumitelnosti a pravidel spisovného jazyka (pravidly
-   zápisu se zabývá také **kapitola 6**).
+   dít na úkor srozumitelnosti a pravidel spisovného jazyka.
 
-5. V inventáři se v tomto prvku uvádějí **informace o částech jednotky
-   popisu** významných z hlediska případného využití nebo vyžadujících
-   specifickou péči či ochranu. Náleží sem mimo jiné části jednotky popisu,
-   které by byly, pokud by netvořily součást jiného dokumentu, popsány jako
-   jednotlivost, resp. evidenční jednotka (například fotografie vlepená do
-   kroniky). Toto pravidlo neplatí pro K, při níž je každá taková
-   jednotlivost popisována v samostatném záznamu jako část jednotlivosti
-   (naopak části jednotky popisu, které nemohou tvořit jednotlivost, se i
-   při katalogizaci popisují společně se svou jednotkou popisu).
+8. **Používání zkratek** je dovoleno, pokud to není na úkor
+   srozumitelnosti nebo jsou vysvětleny v ostatních prvcích dané jednotky
+   popisu, popřípadě na vyšších úrovních popisu.
 
-   **Příklady:**
+9. Obsah prvku může vycházet z upravené hodnoty prvku ZP 4.2.4 Formální
+   název JP nebo jiných vhodných prvků.
 
-   • Obsahuje vyobrazení uděleného znaku.
+10. **Tvorba názvů** archivních souborů se řídí příslušnou metodikou.
 
-   • Papír označen vodoznaky papírny Svídnice.
+**Povinnost:** Prvek je povinný pro všechny úrovně popisu kromě případů,
+kdy má zůstat v důsledku pravidla neopakování informací z vyšších úrovní
+prázdný nebo je u dané jednotky popisu uveden prvek ZP 4.2.4 Formální
+název jednotky popisu, popřípadě jiné odpovídající prvky [2]_, s
+hodnotou vyhovující pravidlům pro prvek ZP 4.2.3 Název.
 
-   • Přitištěna pečeť cechu.
-
-   • Obsahuje technické výkresy.
-
-   • Připojena magnetofonová páska.
-
-   • Součástí je poštovní obálka se známkou.
-
-   • Listina byla opatřena nálepkou Národopisné výstavy v Praze 1895,
-     jež byla při restaurování v roce 2001 oddělena.
-
-   • Obsahuje rejstřík míst a osob.
-
-   • Vlepený obsah kroniky: fotografie, pohlednice, malby, kresby,
-     výstřižky z časopisů, losy, sázkové tikety a různé další tiskoviny,
-     účtenky, pivní tácky, etikety, ubrousek, složenka, podací lístek,
-     pozvánky, poštovní známky.
-
-   • Obsah dokumentace: pohledy, řezy, půdorysy, technická zpráva,
-     stavební povolení, kolaudační rozhodnutí.
-
-   • Obsah mapy (prvky legendy): vodní toky, královská a poddanská
-     města, vesnice, císařské silnice, kláštery, pevnosti, způsob
-     zachycení terénu: vrstevnice, typ a umístění mapové legendy:
-     parergon.
-
-   • Filmové záznamy: obsahuje titulky.
-
-
-6. **V případě potřeby** se v tomto prvku uvádějí rovněž:
-
-   • Časové hiáty uvnitř intervalu datace. Například: chybí zápisy z let
-     1920 a 1925. Nebo: obsahuje zápisy z let 1900–1912, 1915, 1918–1945. Pro
-     výčet hiátů může být rovněž použit prvek 4.2.6.
-
-   • Údaje o vybavení jednotky popisu.
-
-   • Údaje vztahující se k otázce pravosti jednotky popisu (včetně citací
-     příslušných zdrojů informací), pokud existují podezření nebo důkazy o
-     falzifikaci, padělání apod.
-
-   • Údaje o verzi a platnosti dokumentu.
-
-   • Způsob promítnutí u technických výkresů (například půdorys, bokorys,
-     nárys, řez).
-
-   • Údaje o předchozím vydání u tisků do roku 1800.
-
-   • Nominální hodnoty cenných papírů a numizmatických předmětů.
-
-
-**Povinnost:** Prvek je povinný pro všechny typy archivních pomůcek a
-úrovně popisu kromě případů, kdy má zůstat v důsledku pravidla
-neopakování informací z vyšších úrovní prázdný.
+Prvek může být nahrazen prvkem ZP 4.3.4 Obsah, tematický popis JP, pokud k
+tomu existují vážné metodické důvody. [3]_
 
 **Opakovatelnost:** Prvek není opakovatelný.
 
-Formální název jednotky popisu
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+**Příklady:**
 
-**Obsah prvku:** Za formální názvy se považují názvy archivních souborů,
-původní názvy dokumentů (například názvy městských úředních knih) a
-názvy autorských děl.
+Trestní věci (série 1. úrovně)
+
+Vyhrazená agenda (série 2. úrovně)
+
+Vykoukal, Josef, dělník, Liberec (složka)
+
+Žádost o milost (jednotlivost)
+
+Nástupní audience (série)
+
+Koch, Walter, německý vyslanec v ČSR (složka)
+
+Nákres uvítání na I. nádvoří Pražského hradu (jednotlivost)
+
+Socialistické závazky (série)
+
+Závody V. I. Lenina Plzeň (složka)
+
+Soudní agenda (série)
+
+Pozůstalostní spisy (složka)
+
+/1. podsložka bez názvu – spisy z let 1800–1825 uložené v kartonu 1/
+
+/2. podsložka bez názvu – spisy z let 1826–1850 uložené v kartonu 2/
+
+(podsložky dědí název z vyšší úrovně a mezi sebou se liší pouze datací a
+ukládacím číslem)
+
+Registraturní pomůcky (série)
+
+Podací deník (jednotlivost)
+
+Index osob, A–H (jednotlivost)
+
+Matrika narozených, oddaných a zemřelých farnosti Nechvalice
+(jednotlivost)
+
+Hodkov (část jednotlivosti)
+
+Nechvalice (část jednotlivosti)
+
+Setěkovy (část jednotlivosti)
+
+Prezident Edvard Beneš (série 1. úrovně)
+
+Program prezidenta republiky (série 2. úrovně)
+
+Cesta do jižních Čech, 6.–8. 5. 1937 (série 3. úrovně)
+
+Vyšší Brod, 7. 5. 1937 (série 4. úrovně)
+
+Shromáždění občanů na náměstí (složka fotografií)
+
+Příslušníci hasičského sboru s novou stříkačkou (jednotlivost –
+fotografie)
+
+Přivítání prezidenta republiky: E. Beneš (třetí zleva), starosta města
+Hans Sonnberger (zády), zástupci spolků, školní děti [...] (jednotlivost –
+fotografie)
+
+Listiny (série 1. úrovně)
+
+Listiny týkající se právních a administrativních potřeb města jako celku
+(série 2. úrovně)
+
+Privilegia (série 3. úrovně)
+
+[varianta 1] Přemysl Otakar II. uděluje městu Opava horní práva města
+Jihlava (jednotlivost) [4]_
+
+[varianta 2] Listina Přemysla Otakara II. městu Opava: udělení horních
+práv města Jihlava
+
+[varianta 3] Město Opava: udělení horních práv města Jihlava
+
+Formální název jednotky popisu
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**Obsah prvku:** Za formální názvy se považují původní názvy dokumentů
+(například názvy městských úředních knih) a názvy autorských děl.
 
 **Pravidla:**
 
-1. Tvorba názvů archivních souborů se řídí příslušnou metodikou.
+1. Názvy autorských děl lze ve vhodných případech uvádět pomocí prvku
+   5.2.2 Autorské dílo.
 
-2. Pokud není formální název nebo název autorského díla znám, nebo jej
-   lze těžko určit, uměle se nevytváří.
+2. Pokud není formální název nebo název autorského díla znám, nebo jej lze
+   těžko určit, uměle se nevytváří.
 
-3. Legenda na grafických listech a kresbách se popisuje **v prvku 5.11.1 Legenda**.
+3. Legenda na grafických listech a kresbách se popisuje **v prvku 5.11.1
+   Legenda**.
 
 4. Název se přepisuje přesně, pokud jde o stylizaci (znění), slovosled a
    pravopis, ale není nezbytné dodržet interpunkci a velikost písmen
-   (velká/malá). Velmi dlouhý formální název je možné zkrátit, pokud se tím
-   neztratí podstata informace. Zkrácení na konci názvu se vyznačuje třemi
-   tečkami, zkrácení v názvu třemi tečkami v kulaté závorce. Tato pravidla
-   platí pro české i cizojazyčné názvy. V případě, že existuje pouze
-   cizojazyčný formální název, do českého jazyka se nepřekládá.
+   (velká/malá). Velmi dlouhý formální název je možné zkrátit, pokud se
+   tím neztratí podstata informace. Zkrácení na konci názvu se vyznačuje
+   třemi tečkami, zkrácení v názvu třemi tečkami v kulaté závorce. Tato
+   pravidla platí pro české i cizojazyčné názvy. V případě, že existuje
+   pouze cizojazyčný formální název, do českého jazyka se nepřekládá.
 
-
-**Povinnost:** MS, I, K na úrovni archivní soubor. V I a K se název
-eviduje, pokud má odpovídající informační hodnotu.
+**Povinnost:** V I a K se název eviduje, pokud má odpovídající informační
+hodnotu.
 
 Datace vzniku jednotky popisu
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -527,7 +560,7 @@ kapitole 5.2.1.
 1. Základní časovou stupnicí je gregoriánský kalendář. Přepočet z
    juliánského do gregoriánského kalendáře není povinný. Pokud je potřeba
    uvést dataci vzniku podle jiných kalendářů, uvádí se formou doplňujícího
-   slovního zápisu k základní dataci vzniku **v prvku 4.2.6. Textový způsob
+   slovního zápisu k základní dataci vzniku **v prvku 4.2.6 Textový způsob
    zápisu datace**.
 
 2. Pokud je dochován spolehlivý údaj o čase vzniku, může se datace
@@ -536,7 +569,8 @@ kapitole 5.2.1.
    uvádí vždy při popisu listin a při katalogizaci, pokud je to účelné.
 
 3. Datace se uvádí ve formě solitérního údaje (století, rok, měsíc, den,
-   hodina, sekunda) nebo časového intervalu. U neznámé a nejisté datace se
+   hodina, minuta, sekunda) nebo časového intervalu. U neznámé a nejisté datace
+   se
    uvádí kvalifikovaný odhad. Čím menší je jistota o dataci, tím širší
    časový rozsah odhadu se uvádí. Odhadem může být i jen dolní či horní mez
    časového intervalu.
@@ -545,8 +579,8 @@ kapitole 5.2.1.
    popisu.
 
 5. Časové hiáty uvnitř intervalu datace se v případě potřeby vyjadřují
-   buď pozitivním, nebo negativním výčtem **v prvku 4.2.3. Obsah, regest**
-   nebo **v prvku 4.2.6. Textový způsob zápisu datace**.
+   buď pozitivním, nebo negativním výčtem **v prvku 4.3.4 Obsah, tematický
+   popis** nebo **v prvku 4.2.6 Textový způsob zápisu datace**.
 
 
 **Povinnost:** MS, I, K na úrovních popisu archivní soubor, složka,
@@ -576,9 +610,9 @@ slovně, zda jsou použity lomené či hranaté závorky apod.
 +-----------------------------------+----------------------------------+
 | 23. ledna 2005                    | 23.1.2005                        |
 |                                   |                                  |
-|                                   | 23. 1. 2005                      |
+|                                   | 23\. 1. 2005                     |
 |                                   |                                  |
-|                                   | 23. ledna 2005                   |
+|                                   | 23\. ledna 2005                  |
 +-----------------------------------+----------------------------------+
 | leden 2005                        | leden 2005                       |
 +-----------------------------------+----------------------------------+
@@ -592,9 +626,9 @@ slovně, zda jsou použity lomené či hranaté závorky apod.
 +-----------------------------------+----------------------------------+
 | 23. ledna 2005, 12 hodin, 20      | 23.1.2005 12:20:15               |
 | minut, 15 sekund                  |                                  |
-|                                   | 23. 1. 2005 12:20:15             |
+|                                   | 23\. 1. 2005 12:20:15            |
 |                                   |                                  |
-|                                   | 23. ledna 2005 12:20:15          |
+|                                   | 23\. ledna 2005 12:20:15         |
 +-----------------------------------+----------------------------------+
 | rok 221 před naším letopočtem –   | 221 př. n. l.                    |
 | záporný letopočet                 |                                  |
@@ -623,9 +657,9 @@ mez časového rozsahu vkládají spojovníky či pomlčky.
 +------------------------------------------+--------------------------+
 | od 2. ledna 1945 do 15. ledna 1945 *–    | 2.1.1945-15.1.1945       |
 | časový rozsah (nikoli odhad), zadaný     |                          |
-| konec a začátek intervalu je součástí    | 2. 1. 1945-15. 1. 1945   |
+| konec a začátek intervalu jsou součástí  | 2\. 1. 1945-15. 1. 1945  |
 | intervalu*                               |                          |
-|                                          | 2. ledna 1945-15. ledna  |
+|                                          | 2\. ledna 1945-15. ledna |
 |                                          | 1945                     |
 +------------------------------------------+--------------------------+
 | od 2. ledna 1945 do 15. ledna 1945 *–    | [2.1.1945-15.1.1945]     |
@@ -689,11 +723,11 @@ mez časového rozsahu vkládají spojovníky či pomlčky.
 |                                          | asi leden 1945-asi       |
 |                                          | březen 1945              |
 +------------------------------------------+--------------------------+
-| před 1. dubnem 1900 (a po roce 1850) *–  | [1850-1.4.1990]          |
+| před 1. dubnem 1900 (a po roce 1850) *–  | [1850-1.4.1900]          |
 | odhad časového rozsahu*                  |                          |
-|                                          | /1850-1.4.1990/          |
+|                                          | /1850-1.4.1900/          |
 |                                          |                          |
-|                                          | asi 1850-asi 1. 4. 1990  |
+|                                          | asi 1850-asi 1. 4. 1900  |
 |                                          |                          |
 |                                          | *+ varianty se slovním   |
 |                                          | vyjádřením názvů měsíců* |
@@ -704,11 +738,11 @@ mez časového rozsahu vkládají spojovníky či pomlčky.
 |                                          |                          |
 |                                          | asi 1950                 |
 +------------------------------------------+--------------------------+
-| pravděpodobně v dubnu 1961 *– odhad      | [duben 1950]             |
+| pravděpodobně v dubnu 1961 *– odhad      | [duben 1961]             |
 | časového rozsahu*                        |                          |
-|                                          | /duben 1950/             |
+|                                          | /duben 1961/             |
 |                                          |                          |
-|                                          | asi duben 1950           |
+|                                          | asi duben 1961           |
 +------------------------------------------+--------------------------+
 | po roce 1900 (a před rokem 1945) *–      | [1900-1945]              |
 | odhad časového rozsahu*                  |                          |
@@ -736,7 +770,7 @@ mez časového rozsahu vkládají spojovníky či pomlčky.
 | *– odhad dolní hranice časového rozsahu* |                          |
 |                                          | /1850/-1904              |
 |                                          |                          |
-|                                          | asi 1850-1902            |
+|                                          | asi 1850-1904            |
 +------------------------------------------+--------------------------+
 | od roku 1878 (přesně) do pravděpodobně   | 1878-[1890]              |
 | roku 1890 *– odhad horní hranice         |                          |
@@ -761,7 +795,7 @@ mez časového rozsahu vkládají spojovníky či pomlčky.
    • Soudní rejstřík vedený v letech 1950 až 1955 obsahující nepodstatné
      poznámky z roku 2004: 1950-1955.
 
-   • Matrika narození vedená v letech 1850–1910 obsahující dodatečný
+   • Matrika narozených vedená v letech 1850–1910 obsahující dodatečný
      zápis (opravu) z roku 2000: 1850-1910.
 
    • Fotografie z roku 1900 prohlášená za archiválii nahrazující
@@ -774,22 +808,45 @@ mez časového rozsahu vkládají spojovníky či pomlčky.
 
 
 Textový způsob zápisu datace
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-**Obsah prvku:** Prvek slouží k slovnímu doplnění datace vzniku
-jednotky, slouží například pro zápis prior a posterior nebo datace v
-jiném kalendáři, než je gregoriánský nebo juliánský, nebo pro zápis
-hiátů. Pro výčet hiátů může být rovněž použit prvek 4.2.3.
+**Obsah prvku:** Prvek slouží ke slovnímu vyjádření, zpřesnění nebo
+zaznamenání jiné formy datace vzniku jednotky popisu (např. zápis hiátů,
+datace dle jiného kalendáře, určení časového pásma). Při převodu dat z
+pomůcek vzniklých dle předchozích pravidel nebo ze zdrojů inherentního
+archivního popisu může být použit pro zápis prior a posterior nebo jiných
+strojově nepřevoditelných údajů (např. s. d. – sine dato). Pro výčet hiátů
+může být rovněž použit prvek 4.3.4.
 
-**Pravidla:** Pokud je slovní zápis použit, musí popis jednotky popisu
-vždy obsahovat kromě něj i strojově čitelný zápis v prvku 4.2.5.
+**Pravidla:**
+
+1. Pokud je slovní zápis použit, musí popis jednotky popisu v MS, I a K
+   vždy obsahovat kromě něj i strojově čitelný zápis v prvku 4.2.5.
+
+2. Pokud je slovní zápis použit pro vyjádření hiátů, jeho krajní hodnoty
+   musí být shodné s prvkem 4.2.5.
+
+**Příklady:**
+
++---------------------------+--------------------------------+--------------------------------+
+|                           | **ZP 4.2.5**                   | **ZP 4.2.6**                   |
+|                           |                                |                                |
+|                           | **Datace vzniku jednotky       | **Textový způsob zápisu        |
+|                           | popisu**                       | datace**                       |
++---------------------------+--------------------------------+--------------------------------+
+| **správný** způsob zápisu | 1919-1930                      | 1919, 1923–1930                |
++---------------------------+--------------------------------+--------------------------------+
+| **správný** způsob zápisu | 1919-1930                      | 1919–1930, chybí 1920–1922     |
++---------------------------+--------------------------------+--------------------------------+
+| **chybný** způsob zápisu  | 1919-1930                      | chybí 1920–1922                |
++---------------------------+--------------------------------+--------------------------------+
 
 **Povinnost:** Prvek je nepovinný.
 
 **Opakovatelnost:** Prvek není opakovatelný.
 
 Úroveň popisu
-~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~
 
 **Obsah prvku:** vyjádření vertikální úrovně jednotky popisu (**viz
 kapitolu 3**) v hierarchii archivního popisu za účelem pochopení funkce
@@ -797,13 +854,20 @@ popisu příslušné jednotky popisu v rámci archivního souboru.
 
 **Povinnost:** MS, I, K a všechny úrovně popisu.
 
-**Povinně užívané termíny:** archivní soubor, část archivního souboru na
-dílčím listu NAD, série, složka, podsložka, jednotlivost, část
-jednotlivosti. V případě, že se úrovně popisu série, podsložka a část
-jednotlivosti dále vertikálně člení, doplňují se uvedené termíny o
-specifikaci úrovně, tj. například: série 1. úrovně, série 2. úrovně,
-podsložka 1. úrovně, podsložka 2. úrovně, část jednotlivosti 1. úrovně,
-část jednotlivosti 2. úrovně.
+**Pravidla:**
+
+1. U zpracovaných archiválií se povinně používají termíny: archivní
+   soubor, část archivního souboru na dílčím listu NAD, série, složka,
+   podsložka, jednotlivost, část jednotlivosti. V případě, že se úrovně
+   popisu série, podsložka a část jednotlivosti dále vertikálně člení,
+   doplňují se uvedené termíny o specifikaci úrovně, tj. například:
+   série 1. úrovně, série 2. úrovně, podsložka 1. úrovně, podsložka 2. úrovně,
+   část jednotlivosti 1. úrovně, část jednotlivosti 2. úrovně.
+
+2. U nezpracovaných archiválií se úrovně popisu volitelně uvádějí v
+   samostatném prvku popisu. Jedná se například o spisový plán, věcnou
+   skupinu, typový spis, díl typového spisu, součást typového spisu, spis,
+   dokument, komponentu.
 
 **Opakovatelnost:** Prvek není opakovatelný.
 
@@ -871,16 +935,7 @@ V I a K se zapisuje v tomto prvku povinně:
 Uvádění jiných součtů než výše uvedených není povinné ani v informačním
 systému, ani v tištěné archivní pomůcce.
 
-**Příklad nejnižší úrovně popisu s více druhy evidenčních jednotek v
-manipulačním seznamu:**
 
-============================ ========= =========== =========
-**Úroveň popisu**            **Obsah** **Druh EJ** **Počet**
-Složka manipulačního seznamu Film X    kar         1
-\                                      fsn         2
-\                                      kza         3
-\                                      pkt         2
-============================ ========= =========== =========
 
 **Příklad nižší série s jedním druhem evidenční jednotky v inventáři:**
 
@@ -997,19 +1052,18 @@ do příslušných kapitol úvodu (viz odkazy na čísla kapitol v definicích),
 na nižších úrovních se zvolí vhodnější z obou uvedených variant
 (například s ohledem na přehlednost tištěného výstupu). Údaje v
 kapitolách úvodu u těchto nižších úrovní odkazují na pořadové číslo (u
-manipulačních seznamů) nebo na referenční číslo (u inventářů a
-katalogů).
+manipulačních seznamů bez referenčního označení) nebo na referenční označení (u
+manipulačních seznamů s referenčním označením, inventářů a katalogů).
 
 Dějiny původců jednotky popisu
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-**Obsah prvku:** Základní údaje o původci (definici viz **v kapitole
+**Obsah prvku:** Základní údaje o původci (definici viz **kapitolu
 2.6**) nebo původcích archiválií popisovaných v archivní pomůcce, a to
-včetně prior a posterior (na úrovni archivní soubor náleží **do 1.
-kapitoly** úvodu archivní pomůcky).
+včetně prior a posterior.
 
-**Pravidla:** Struktura a obsah zápisu je uveden **v kapitolách 6 až
-10**. Informace se vyplňují nebo převezmou z IS CAM technickými
+**Pravidla:** Struktura a obsah zápisu jsou uvedeny **v kapitolách 6 až
+10**. Informace se vyplňují nebo přebírají z IS CAM technickými
 prostředky v digitální podobě nebo na základě tiskové sestavy v případě
 archivních pomůcek analogových.
 
@@ -1033,8 +1087,7 @@ Dějiny jednotky popisu
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 **Obsah prvku:** Informace významné pro doložení věrohodnosti,
-celistvosti a dějin jednotky popisu (na úrovni archivní soubor náleží
-**do 2. kapitoly** úvodu archivní pomůcky).
+celistvosti a dějin jednotky popisu.
 
 **Pravidla:** Zaznamenávají se informace (včetně časového určení) o
 vývoji vlastnictví, odpovědnosti a institucionálním uložení dokumentů a
@@ -1051,8 +1104,7 @@ Způsob uspořádání jednotky popisu
 **Obsah prvku:** Informace o vnitřní struktuře, uspořádání, vnitřní
 skartaci nebo způsobu roztřídění jednotky popisu, u archiválií přijatých
 z jiného archivu nebo kulturně vědecké instituce informace o nakládání s
-nimi před delimitací apod. (na úrovni archivní soubor náleží **do 3.
-kapitoly** úvodu archivní pomůcky).
+nimi před delimitací apod.
 
 **Pravidla:**
 
@@ -1083,30 +1135,183 @@ A dále:
   v době uložení v archivu.
 
 
-Tematický popis jednotky popisu
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Obsah, tematický popis jednotky popisu
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 **Obsah prvku:** Informace o obsahu jednotky popisu a jeho relevanci ve
-vztahu ke studiu (na úrovni archivní soubor náleží **do 4. kapitoly**
-úvodu archivní pomůcky).
+vztahu ke studiu.
 
-**Pravidla:** Zaznamenávají se informace o obsahu, časovém a
-geografickém rozsahu archiválií (včetně upozornění na výjimky z běžného
-časového rozsahu archiválií, například u prior a posterior) a formě
-archiválií. Upozorňuje se na možnost využití dochovaných archiválií pro
-různé okruhy historického bádání nebo jiné využití, a pokud je to účelné
-i na jednotlivé významné archiválie, korporace, osoby, události, místa a
-témata, jichž se archiválie týkají.
+**Pravidla:**
+
+1. Zaznamenávají se informace o obsahu, časovém a geografickém rozsahu
+   archiválií (včetně upozornění na výjimky z běžného časového rozsahu
+   archiválií, například u prior a posterior) a formě archiválií.
+   Upozorňuje se na možnost využití dochovaných archiválií pro různé
+   okruhy historického bádání nebo jiné využití, a, pokud je to účelné, i
+   na jednotlivé významné archiválie, korporace, osoby, události, místa a
+   témata, jichž se archiválie týkají.
+
+2. Neopakují se informace, které jsou uvedeny v jiných prvcích a na
+   vyšších úrovních popisu.
+
+3. Hloubka popisu v této položce je odvozena od typu archivní pomůcky
+   (obvykle nejpodrobnější je v pomůcce typu katalog), dále od obsahu a
+   formy jednotky popisu, předpokládaného využití informací v ní
+   obsažených a od dalších okolností s jednotkou popisu souvisejících.
+   Zohledňovat by se měla skutečnost, že jednotka popisu obsahuje části
+   nebo informace, které ze zařazení do pořádacího schématu nevyplývají a
+   jsou tak pro uživatele archivní pomůcky bez bližší specifikace
+   ztraceny.
+
+4. Preferováno je používání geografických názvů v aktuálně platném znění,
+   dále pak klíčových jmen a názvů v prvním pádě, nesmí se to však dít na
+   úkor srozumitelnosti a pravidel spisovného jazyka (pravidly zápisu se
+   zabývá také kapitola 6).
+
+5. V inventáři se v tomto prvku uvádějí informace o částech jednotky
+   popisu významných z hlediska případného využití nebo vyžadujících
+   specifickou péči či ochranu. Náleží sem mimo jiné části jednotky
+   popisu, které by byly, pokud by netvořily součást jiného dokumentu,
+   popsány jako jednotlivost, resp. evidenční jednotka (například
+   fotografie vlepená do kroniky). Toto pravidlo neplatí pro K, u něhož je
+   každá taková část popisována v samostatném záznamu jako část
+   jednotlivosti (naopak části jednotky popisu, které nemohou tvořit
+   jednotlivost, se i při katalogizaci popisují společně se svou jednotkou
+   popisu).
+
+   **Příklady:**
+
+   • Obsahuje vyobrazení uděleného znaku.
+
+   • Papír označen vodoznaky papírny Svídnice.
+
+   • Přitištěna pečeť cechu.
+
+   • Obsahuje technické výkresy.
+
+   • Připojena magnetofonová páska.
+
+   • Součástí je poštovní obálka se známkou.
+
+   • Listina byla opatřena nálepkou Národopisné výstavy v Praze 1895, jež
+     byla při restaurování v roce 2001 oddělena.
+
+   • Obsahuje rejstřík míst a osob.
+
+   • Vlepený obsah kroniky: fotografie, pohlednice, malby, kresby,
+     výstřižky z časopisů, losy, sázkové tikety a různé další tiskoviny,
+     účtenky, pivní tácky, etikety, ubrousek, složenka, podací lístek,
+     pozvánky, poštovní známky.
+
+   • Obsah dokumentace: pohledy, řezy, půdorysy, technická zpráva,
+     stavební povolení, kolaudační rozhodnutí.
+
+   • Obsah mapy (prvky legendy): vodní toky, královská a poddanská města,
+     vesnice, císařské silnice, kláštery, pevnosti, způsob zachycení
+     terénu: vrstevnice, typ a umístění mapové legendy: parergon.
+
+   • Filmové záznamy: obsahuje titulky.
+
+6. V případě potřeby se v tomto prvku uvádějí rovněž:
+
+   • Časové hiáty uvnitř intervalu datace. Například: chybí zápisy z let
+     1920 a 1925. Nebo: obsahuje zápisy z let 1900–1912, 1915, 1918–1945.
+     Pro výčet hiátů může být rovněž použit prvek 4.2.6.
+
+   • Údaje o vybavení jednotky popisu.
+
+   • Údaje vztahující se k otázce pravosti jednotky popisu (včetně citací
+     příslušných zdrojů informací), pokud existují podezření nebo důkazy o
+     falzifikaci, padělání apod.
+
+   • Údaje o verzi a platnosti dokumentu.
+
+   • Způsob promítnutí u technických výkresů (například půdorys, bokorys,
+     nárys, řez).
+
+   • Údaje o předchozím vydání u tisků do roku 1800.
+
+   • Nominální hodnoty cenných papírů a numizmatických předmětů.
+
+**Příklady současného uvedení hodnot prvku Název jednotky popisu a prvku
+Obsah, tematický popis** [5]_
+
++-------------------+--------------------------------+--------------------------------+
+| **Úroveň popisu** | **Název**                      | **Obsah, tematický popis**     |
+|                   |                                |                                |
+| **(EJ)**          |                                |                                |
++-------------------+--------------------------------+--------------------------------+
+| Složka            | Ústavní rada                   | Pozvánky, zápisy z jednání,    |
+|                   |                                | podkladové materiály,          |
+| (kar)             |                                | statistiky, seznamy členů a    |
+|                   |                                | jiné                           |
++-------------------+--------------------------------+--------------------------------+
+| Jednotlivost      | Přivítání prezidenta republiky | E. Beneš (třetí zleva),        |
+|                   |                                | starosta města Hans Sonnberger |
+| (fsn)             |                                | (zády), zástupci spolků,       |
+|                   |                                | školní děti [...]              |
++-------------------+--------------------------------+--------------------------------+
+| Jednotlivost      | Dožínková slavnost, Petrovice  | Program: 1. uvítání, 2. zpěv   |
+|                   | u Sedlčan, 5. 9. 1936          | státní hymny, 3. projevy       |
+| (kza)             |                                | starosty obce a pozvaných      |
+|                   |                                | hostů, 4. předávání zdobených  |
+|                   |                                | věnců, 5. krojovaný průvod s   |
+|                   |                                | alegorickými vozy, 6. hudební  |
+|                   |                                | zábava v hostinci U Kubíčků    |
+|                   |                                |                                |
+|                   |                                | Řečníci: Josef Hejhal          |
+|                   |                                | (starosta), Anna Mrskošová     |
+|                   |                                | (poslankyně Národního          |
+|                   |                                | shromáždění), Karel Svoboda    |
+|                   |                                | (předseda sboru dobrovolných   |
+|                   |                                | hasičů)                        |
+|                   |                                |                                |
+|                   |                                | Lokace a zobrazené objekty:    |
+|                   |                                | náves, kostel sv. Petra a      |
+|                   |                                | Pavla, okresní silnice         |
+|                   |                                | Petrovice – Sedlčany, obecní   |
+|                   |                                | silnice Petrovice – Skoupý,    |
+|                   |                                | rybník Krašák                  |
++-------------------+--------------------------------+--------------------------------+
+| Jednotlivost      | Mikuláš Pázmány, hrabě z       | Mikuláš Pázmány prodává obci   |
+|                   | Panasu a pán v Ivanovicích,    | Ivanovice roli zvanou          |
+| (lio)             | stvrzuje převod pozemků s obcí | Hatlapatlovská zahrada, zčásti |
+|                   | Ivanovice                      | chmelnici, zbytek travou       |
+|                   |                                | porostlý; mimo to mu obec      |
+|                   |                                | postupuje louku u řeky Hané    |
+|                   |                                | zvanou Leslu a kus role pod    |
+|                   |                                | rybníkem „Hrubé Počápky“       |
+|                   |                                | ležící mezi panskými loukami   |
+|                   |                                | [...]                          |
++-------------------+--------------------------------+--------------------------------+
+| Série             | Zúčtovací knihy                | Knihy obsahují podrobné        |
+|                   |                                | vyúčtování aktiv a pasiv       |
+|                   |                                | různých subjektů vůči          |
+|                   |                                | důchodnímu úřadu panství       |
+|                   |                                | Zelená Hora. Poskytují         |
+|                   |                                | vynikající přehled o           |
+|                   |                                | zaměstnancích panství,         |
+|                   |                                | hospodářích v jednotlivých     |
+|                   |                                | vsích panství, ale také o      |
+|                   |                                | cizích subjektech, s nimiž     |
+|                   |                                | bylo panství v peněžním styku. |
+|                   |                                | Obvykle bývají jednotlivé      |
+|                   |                                | subjekty včetně zaměstnanců    |
+|                   |                                | uváděny jmenovitě.             |
++-------------------+--------------------------------+--------------------------------+
+
+**Povinnost:** Prvek je povinný na úrovni archivní soubor.
+
+**Opakovatelnost:** Prvek není opakovatelný.
 
 Přímý zdroj akvizice
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 **Obsah prvku:** Informace o bezprostředním zdroji příjmu archiválií,
 jejich výběru a dalších okolnostech přijetí do archivu nebo kulturně
-vědecké instituce zpracovávající archivní pomůcku (na úrovni archivní
-soubor náleží **do 2. kapitoly** úvodu archivní pomůcky).
+vědecké instituce zpracovávající archivní pomůcku.
 
-**Pravidla:** Zaznamenávají se všechny údaje (včetně časových) o
+**Pravidla:** Zaznamenávají se dostupné údaje (včetně časových) o
 přírůstcích a okolnostech výběru a předání archiválií do archivu nebo
 kulturně vědecké instituce (odkazy na protokoly o výběru archiválií,
 záznamy o předání či jiné dokumenty, na jejichž základě se předání
@@ -1118,19 +1323,28 @@ Budoucí přírůstky
 
 **Obsah prvku:** Informace o uzavřenosti jednotky popisu a
 předpokládaných dalších přírůstcích včetně datace, obsahu, frekvence
-nebo množství předpokládaných přírůstků (na úrovni archivní soubor
-náleží **do 3. kapitoly** úvodu archivní pomůcky).
+nebo množství předpokládaných přírůstků.
 
 Univerzální prvky popisu – oblast podmínek přístupnosti a využití
----------------------------------------------------------------------
+-----------------------------------------------------------------
+
+Prvky 4.4.1, 4.4.2 a 4.4.3 se zpravidla zaznamenávají pomocí strojově
+čitelných hodnot, které blíže specifikují obsah, důvody, důsledky a dobu
+trvání omezení přístupnosti, včetně případného uplatnění příslušných lhůt
+a spouštěcích událostí.
+
+Způsob zápisu je závislý na implementaci v konkrétním informačním systému.
+Informace jsou vhodně interpretovány pro účely prezentace (např. publikační
+systémy, tiskové výstupy) a vždy musí být zajištěna jejich úplná
+srozumitelnost při textové reprezentaci.
 
 Podmínky přístupu, práva k jednotce popisu a její reprodukci
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 **Obsah prvku:** Identifikace držitelů vlastnických, autorských a jiných
 práv a informace s příslušným zdůvodněním o tom, že jednotka popisu nebo
-její reprodukce je pouze částečně přístupná nebo zcela nepřístupná,
-upozornění na statut archivní kulturní památky a národní kulturní
+její reprodukce je pouze částečně přístupná nebo zcela nepřístupná, upozornění
+na status archivní kulturní památky a národní kulturní
 památky.
 
 **Pravidla:** Údaje se zaznamenávají, pokud to vyžaduje:
@@ -1242,9 +1456,7 @@ Fyzický stav jednotky popisu a technické požadavky
 
 **Obsah prvku:** Informace o fyzickém stavu nosiče informace a látky
 záznamu jednotky popisu, okolnostech majících vliv na její fyzický stav
-a o nutnosti či provedení restaurátorských a konzervátorských zásahů (na
-úrovni archivní soubor náleží **do 3. kapitoly** úvodu archivní
-pomůcky).
+a o nutnosti či provedení restaurátorských a konzervátorských zásahů.
 
 **Pravidla:** U sfragistického materiálu se zachycují základní údaje dle
 příkladů a) až d), pro jeho podrobný popis je určena speciální aplikace
@@ -1308,8 +1520,7 @@ Odkazy na příbuzné dokumenty, archiválie a pomůcky pro vyhledávání
 **Obsah prvku:** Důležité odkazy na jiné dokumenty, archiválie nebo
 evidence, které s jednotkou popisu obsahově, formálně nebo fyzicky
 souvisejí. Může jít o dokumenty mimo archivní soubor i archiválie v
-rámci téhož archivního souboru (na úrovni archivní soubor náleží **do 3.
-kapitoly** úvodu archivní pomůcky).
+rámci téhož archivního souboru.
 
 **Pravidla:**
 
@@ -1324,8 +1535,8 @@ kapitoly** úvodu archivní pomůcky).
    průběhu péče o materiál. Jsou jimi registraturní pomůcky původce
    (například podací deníky, elenchy, rejstříky), předávací seznamy (pokud
    již nejsou nahrazeny archivní pomůckou), archivní pomůcky (například
-   inventáře, katalogy, soupisy dokumentů), tak i různé prospekty a
-   informační letáky určené k propagaci a využití archiválií. Citace
+   inventáře, katalogy, soupisy dokumentů), a také různé prospekty a informační
+   letáky určené k propagaci a využití archiválií. Citace
    archivních pomůcek a informačních dokumentů se zaznamená podle
    příslušných norem. Registraturní pomůcky se uvádějí odkazem na
    příslušnou jednotku popisu zpravidla prostřednictvím referenčního
@@ -1355,7 +1566,7 @@ kapitoly** úvodu archivní pomůcky).
          vytvořených tímto typářem),
 
       c) otisku typáře nebo odlitku otisku (používá se pouze při popisu
-         typáře, který vytvořil otisk nebo otisk, z něhož byl zhotoven
+         typáře, který vytvořil otisk, nebo otisku, z něhož byl zhotoven
          odlitek).
 
    Příklad záznamu č. 6173, který odkazuje na záznam o druhé straně
@@ -1396,7 +1607,7 @@ kapitoly** úvodu archivní pomůcky).
 
    • Příklad pevného spojení s jinou archiválií, zde dva soudní
      rejstříky v jedné knize, příklad užití prvku u jednotky popisu, ve
-     které je popsáno fyzické uložení smíšené archiválie, a tudíž na ní
+     které je popsáno fyzické uložení smíšené archiválie, a tudíž na ni
      archivní popis ostatních částí odkazuje: Odkazující JP 2/1/10//27
      Rejstřík občanskoprávního dozoru 1954-1955.
 
@@ -1406,14 +1617,15 @@ Existence kopií jednotky popisu
 
 **Obsah prvku:** Identifikace studijních a bezpečnostních analogových i
 digitálních kopií (reprodukcí) jednotky popisu, případně potřeba
-zhotovení těchto kopií.
+zhotovení těchto kopií nebo bližší popis způsobu jejich vzniku či
+vlastností, pokud je to účelné.
 
-**Pravidla:** Prvek se používá pouze u (analogových) jednotek popisu,
-které byly digitalizovány za účelem zveřejnění, nikoli při popisu
-digitálních datasetů, digitálních archivních jednotek a replik. Rovněž
-tak se tento prvek nepoužívá pro odkaz na webové stránky či jiné
-způsoby, jimiž byla reprodukce zveřejněna (k tomu slouží **prvek 5.2.11
-Edice a literatura**).
+**Pravidla:** Prvek se používá u (analogových) jednotek popisu, které
+byly digitalizovány a nejsou propojeny s digitalizátem technickou vazbou. Prvek
+se neuvádí při popisu digitálních datasetů, digitálních archivních jednotek a
+replik. Rovněž
+tak se tento prvek nepoužívá pro případy, kdy je využit **prvek 5.2.11
+Edice a literatura**.
 
 **Povinnost:** Prvek je povinný:
 
@@ -1439,7 +1651,7 @@ Edice a literatura**).
      digitalizovanou sadu.
 
    • Digitalizační sada CZ_225201010_1_p1, identifikační číslo bylo
-     převzato z archivní pomůcky č. 453. [2]_
+     převzato z archivní pomůcky č. 453. [6]_
 
    • Nová digitalizační sada CZ_225201010_35_p1, původní digitalizační
      sada CZ_225201010_1_p1.
@@ -1461,8 +1673,8 @@ popisu.
 Veřejná poznámka
 ~~~~~~~~~~~~~~~~~~~~~~
 
-**Obsah prvku:** Speciální nebo jinak důležité informace k zápisu, nebo
-k jednotce popisu, které nemohou být uvedeny v jiných definovaných
+**Obsah prvku:** Speciální nebo jinak důležité informace k zápisu nebo k
+jednotce popisu, které nemohou být uvedeny v jiných definovaných
 prvcích popisu a které je možné zveřejnit. Jde například o stručné
 informace, které vysvětlují údaje uvedené v jiných prvcích, a to
 nejčastěji formou citace pro podporu uvedených tvrzení.
@@ -1486,30 +1698,45 @@ Univerzální prvky popisu – oblast kontroly popisu
 -----------------------------------------------------
 
 Zpracovatel jednotky popisu
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-**Obsah prvku:** Informace o zpracovatelích jednotky popisu nebo
-autorovi popisu včetně časového určení (na úrovni archivní soubor náleží
-**do 5. kapitoly** úvodu archivní pomůcky).
+**Obsah prvku:** Informace o zpracovatelích jednotky popisu nebo autorovi
+popisu včetně případného časového určení. Hodnotou prvku je archivní
+autoritní záznam nebo textový prvek popisu s možným vysvětlením činnosti a
+rolí jednotlivých aktérů.
 
 **Pravidla:** Při změně se původní údaj nepřepisuje, ale doplňuje.
 
 **Povinnost:** Prvek je povinný pro MS, I, K vždy na úrovni popisu
-archivní soubor, na dalších úrovních pouze tehdy, je-li třeba
-specifikovat či doplnit informace z vyšších úrovní.
+archivní soubor v podobě archivního autoritního záznamu, na dalších
+úrovních pouze tehdy, je-li třeba specifikovat či doplnit informace z
+vyšších úrovní.
 
-**Opakovatelnost:** Prvek není opakovatelný.
+**Opakovatelnost:** Prvek není opakovatelný při textovém způsobu zápisu.
 
-   **Příklady:**
+**Příklady:**
 
-   • Archiválie byly poprvé pořádány v letech 1871–1874 registrátorem
-     pražského magistrátu Josefem Rankem, vyčleněný fond pak zpracovala a
-     inventář sestavila v prosinci 2001 v Archivu hlavního města Prahy
-     Zlata Brátková.
+• Svoboda, Josef, PhDr. (1927-2021), archivář, nositel Medaile Za zásluhy
+  o české archivnictví
 
-   • Sérii živnostenských spisů zpracovala v roce 1962 Marie Matysová, v
-     roce 1998 provedla reinventarizaci a dodatky zapracovala Renata
-     Brožková.
+• Týfová, Eva, Mgr. (působnost od 1997-), archivářka, metodička archivního
+  popisu
+
+• Žížala, Karel, Mgr. (1954-), historik
+
+• Mgr. Petr Kubalík
+
+• Archiválie byly poprvé pořádány v letech 1871–1874 registrátorem
+  pražského magistrátu Josefem Rankem, vyčleněný fond pak zpracovala a
+  inventář sestavila v prosinci 2001 v Archivu hlavního města Prahy Zlata
+  Brátková.
+
+• Sérii živnostenských spisů zpracovala v roce 1962 Marie Matysová, v roce
+  1998 provedla reinventarizaci a dodatky zapracovala Renata Brožková.
+
+• Archivní soubor zpracovali v roce 1998 Jaroslav Černý a Dagmar
+  Vítovcová. Reinventarizaci, prohloubení popisu archiválií, včetně
+  zpracování přírůstku, provedla v roce 2025 Hana Kudrnová.
 
 
 Pravidla zpracování jednotky popisu
@@ -1520,8 +1747,7 @@ kterými se popis řídí.
 
 **Povinnost:** Prvek je povinný pro MS, I, K vždy na úrovni popisu
 archivní soubor, na dalších úrovních pouze tehdy, je-li třeba
-specifikovat či doplnit informace z vyšších úrovní (na úrovni archivní
-soubor náleží **do 3. kapitoly** úvodu archivní pomůcky).
+specifikovat či doplnit informace z vyšších úrovní.
 
 **Opakovatelnost:** Prvek není opakovatelný.
 
@@ -1537,8 +1763,7 @@ Datum (data) popisu
 
 **Povinnost:** Prvek je povinný pro MS, I, K vždy na úrovni popisu
 archivní soubor, na dalších úrovních pouze tehdy, je-li třeba
-specifikovat či doplnit informace z vyšších úrovní (na úrovni archivní
-soubor náleží do 5. kapitoly úvodu archivní pomůcky).
+specifikovat či doplnit informace z vyšších úrovní.
 
 **Opakovatelnost:** Prvek není opakovatelný.
 
@@ -1553,6 +1778,22 @@ soubor náleží do 5. kapitoly úvodu archivní pomůcky).
    pravidla archivu.
 
 .. [2]
+   *Například prvky standardu pro popis matrik narozených, oddaných a
+   zemřelých, celostátního soupisu pečetí nebo celostátního soupisu vedut
+   vzniklých do roku 1850.*
+
+.. [3]
+   *Například různorodost či rozmanitost archiválií sloučených do jedné
+   jednotky popisu, kdy není možné vytvořit odpovídající hodnotu prvku
+   4.2.3 Název jednotky popisu.*
+
+.. [4]
+   *Viz variantní příklady u prvku ZP 4.3.4 Obsah, tematický popis.*
+
+.. [5]
+   Srov. příklady u prvku ZP 4.2.3 Název jednotky popisu.
+
+.. [6]
    V uvedeném příkladu je název digitalizační sady tvořen z těchto
    prvků: kód země_číslo archivu_číslo NAD_pořadové nebo identifikační
    číslo. Pravidla pro tvorbu názvů digitalizačních sad si archivy
