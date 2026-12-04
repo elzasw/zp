@@ -27,7 +27,7 @@ projevuje pomocí obecného doplňku a stručné charakteristiky.
    **Příklady:**
 
    **Uživatelské označení:** **Tajanovský Mlýn** *(Tajanov, Kolinec,
-   Klatovy, Česko : nižší sídelní jednotka), samota u vsi Tajanov* =
+   Klatovy, Česko : nižší sídelní jednotka), osada u vsi Tajanov* =
    třída „geografický objekt“, podtřída „administrativně či jinak lidmi
    vymezená území“
 
@@ -51,44 +51,6 @@ projevuje pomocí obecného doplňku a stručné charakteristiky.
 
    **Uživatelské označení:** **Lesná** *(Brno, Brno-město, Česko :
    sídliště), panelové sídliště ve stejnojmenné části města*
-
-   = třída „dílo/výtvor“, podtřída „stavby, trasy, zásahy do přírodních
-   útvarů s vlastním jménem nebo jinou identifikací“
-
-   **Uživatelské označení:** **Bory** *(Jižní Předměstí, Plzeň,
-   Plzeň-město, Česko : nižší sídelní jednotka), čtvrť města Plzeň* =
-   třída „geografický objekt“, podtřída „administrativně či jinak lidmi
-   vymezená území“.
-
-   vs.
-
-   **Uživatelské označení:** **Věznice Bory** *(správa věznice : Plzeň,
-   Plzeň-město, Česko : 1997-), orgán zajišťující výkon trestu*
-
-   **VAR 1:** hlavní část jména: *Bory*
-
-   **VAR 2:** hlavní část jména: *Věznice Plzeň*
-
-   **VAR 3:** hlavní část jména: *Vězeňská služba České republiky.*
-   Vedlejší část jména: Věznice Plzeň
-
-   **VAR 4:** hlavní část jména: *VS ČR*. Vedlejší část jména: Věznice
-   Plzeň
-
-   **VAR 5:** hlavní část jména: *Borská věznice*
-
-   = třída „korporace“, podtřída „vojenské a bezpečnostní jednotky“
-
-   vs.
-
-   **PREF:** **Věznice Bory** *(Plzeň, Plzeň-město, Česko : stavba :
-   1878-)*
-
-   **VAR 1:** hlavní část jména: *Bory*
-
-   **VAR 2:** hlavní část jména: *Věznice Plzeň*
-
-   **VAR 3:** hlavní část jména: *Borská věznice*
 
    = třída „dílo/výtvor“, podtřída „stavby, trasy, zásahy do přírodních
    útvarů s vlastním jménem nebo jinou identifikací“
@@ -145,14 +107,14 @@ Jedná se například o:
 - historické, tj. nyní již správně zrušené či zaniklé oblasti.
 
 
-Pokud není níže uvedeno jinak, míní se hierarchickou úrovní “obec” nejen
-typ “obec”, ale i “vojenský újezd” a “obec se širší působností” (blíže
+Pokud není níže uvedeno jinak, míní se hierarchickou úrovní „obec“ nejen
+typ „obec“, ale i „vojenský újezd“ a „obec se širší působností“ (blíže
 viz **přílohu č. 10**).
 
 Nepatří sem administrativně vymezená území v přírodě, která mají vlastní
 podtřídu. Území správních obvodů far a škol se jako geografické objekty
 netvoří, neboť je jako entity vyjadřují příslušné farní úřady a školy
-z třídy korporace.
+ze třídy korporace.
 
    **Příklady PREF:**
 
@@ -160,7 +122,7 @@ z třídy korporace.
 
    **Velkomoravská říše** *(9. st.-asi 907)*
 
-   **Pardubický kraj** *(Česko : 2000-)*
+   **Pardubický kraj** *(Česko : kraj : 2000-)*
 
    **Adolfovice** *(Bělá pod Pradědem, Jeseník, Česko)*
 
@@ -232,7 +194,7 @@ vodopády. Patří sem také umělé vodní plochy (např. rybníky, údolní
 nádrže, vodní a plavební kanály, průplavy, umělé cvičné peřeje apod.),
 neboť ty nejsou považovány za entity třídy „dílo/výtvor“\ *.*
 
-Naopak do třídy „dílo/výtvor“, podtřída „stavby, trasy…“ patří
+Naopak do třídy „dílo/výtvor“, podtřídy „stavby, trasy…“ patří
 vodohospodářské stavby typu přehradní a rybniční hráze, zdymadla, jezy,
 splavy, stavidla, kanalizace, vodovody, meliorační systémy, kašny apod.
 
@@ -241,7 +203,7 @@ splavy, stavidla, kanalizace, vodovody, meliorační systémy, kašny apod.
    **Štrbské pleso** *(Štrba, Poprad, Slovensko : jezero), morénové
    ledovcové jezero*
 
-   **Rolava** *(Česko : řeka)*
+   **Rolava** *(Česko : řeka), řeka na západě Čech*
 
    **Vřídlo** *(Karlovy Vary, Karlovy Vary, Česko : pramen), pramen
    léčivé termální vody*
@@ -308,20 +270,23 @@ Geografické objekty vyvíjející se v čase
 
 Pro popis se vždy preferuje současný stav. Změny vyplývající
 z historického vývoje geografického objektu se zaznamenávají pomocí
-datovaných vztahů a událostí. Pouze pokud je to nevyhnutelné, je některá
-z etap vyčleněna do samostatného záznamu.
+datovaných vztahů a událostí. Pouze u některých typů geografických objektů,
+které stanoví tato Základní pravidla, je možné vyčlenit některou z etap
+historického vývoje dané geografické entity do samostatného záznamu.
 
 U podtřídy „administrativně či jinak lidmi vymezená území“ se postupuje
 následovně:
 
 **1. Pro typy geografických objektů „obec“ a hierarchicky nižších
-sídelních jednotek** se preferuje současné jméno a jeho změny
-v historickém vývoji se uvádějí formou VAR s případnou datací použití
-jména.
+sídelních jednotek** platí, že se v jejich archivních autoritních
+záznamech popisuje současný stav. Eventuální jednotlivé fáze historického
+vývoje se zaznamenávají do prvku popisu *Dějiny* a jako samostatné entity
+se nikdy neevidují. Preferuje se současné jméno a jeho změny v historickém
+vývoji se uvádějí formou VAR s případnou datací použití jména.
 
 Je třeba mít na paměti, že obce jako entity třídy „geografický objekt“
-a podtřídy „administrativně či jinak lidmi vymezená území“, jsou
-vyjadřovány svými záznamy pouze ve svém současném stavu. Rozsah velkého
+a podtřídy „administrativně či jinak lidmi vymezená území“ jsou vyjadřovány
+svými záznamy pouze ve svém současném stavu. Rozsah velkého
 množství z nich se ovšem (někdy i radikálně) zvětšil v průběhu 2.
 poloviny 20. století v důsledku slučování obcí. Obec proto co do rozsahu
 často nemusí být totožná s obcí/městem, jež existovala v době, ke které
@@ -336,14 +301,13 @@ je nutno pečlivě zvážit, zda je v dané situaci třeba použít záznam obc
    je součástí obce Merklín. Jako geografický objekt se proto Oldřiš vždy
    zapisuje jako osada Merklína (současný stav), tedy „\ **Oldřiš**
    *(Merklín, Karlovy Vary, Česko)*\ “, a nikdy jako samostatná obec. Jako
-   variantní označení se zapisuje německá verze jména „\ *Ullersgrün*\ “.
-   Datace použití tohoto jména bude doba před rokem 1945. Podobně viz níže
-   příklady **v kapitole 12.2.2**.
+   variantní označení se uvádí německá verze jména „\ *Ullersgrün*\ “.
+   Podobně viz níže příklady **v kapitole 12.2.2**.
 
 **Výjimka:** „městské části/obvody“, u kterých se jednotlivé fáze
 historického vývoje evidují jako samostatné entity.
 
-   **Příklad:** **Praha XIV – Nusle** *(Praha, Česko : správní obvod :
+   **Příklad:** **Praha XIV - Nusle** *(Praha, Česko : správní obvod :
    1947-1949), historický správní obvod Prahy*
 
 **2. Pro typy geografických objektů hierarchicky vyšších než „obec“** se
@@ -354,17 +318,24 @@ Uvedené zaniklé územní útvary jsou primárně evidovány kvůli potřebě
 vyjádřit územní působnost dnes již zaniklého administrativního území ve
 vztahu ke korporacím. Dále slouží k tomu, aby se dalo přesněji vyjádřit
 určité výrazně změněné nebo zaniklé administrativní území zachycené
-v obsahu popisované archiválie. Pokud tato přesnost není potřebná,
-upřednostňuje se napojení archivního autoritního záznamu současného
+v obsahu popisované archiválie. Pokud tato přesnost není potřebná a primárním
+účelem je určení daného místa či oblasti, upřednostňuje se napojení archivního
+autoritního záznamu současného
 administrativního území (stát, okres atd.).
 
    **Příklady:**
 
-   U entity „\ **Československo.** *Ministerstvo techniky*\ “ z třídy
+   U entity „\ **Československo.** *Ministerstvo techniky*\ “ ze třídy
    „korporace“ se ve vztahu „geografická působnost“ použije napojení na
    archivní autoritní záznam entity „\ **Československo**
-   *(1918-1992)*\ “ z třídy „geografický objekt“, nikoli na záznam
+   *(1918-1992)*\ “ ze třídy „geografický objekt“, nikoli na záznam
    entity „\ **Česko**\ “ z téže třídy.
+
+   U jednotky popisu týkající se povodně v oblasti dolního toku řeky Teplé
+   v roce 1890 se napojí záznam současného okresu „\ **Karlovy Vary**
+   *(Česko : okres : 1960-)*\ “, popř. i současné lokality (obce a části
+   obcí), neboť zde primárně nejde o geografickou působnost nějaké
+   korporace, ani o územní rozsah či popis určitého historického okresu.
 
    U archivního popisu týkajícího se písemností konkrétního soudního
    okresu je vhodnější napojení archivního autoritního záznamu entity
@@ -407,7 +378,8 @@ místě leží.
    jednotka)* – jako současná nižší sídelní jednotka se používá i pro
    původní samostatnou obec, která byla v roce 1943 sloučena s Veselím
    nad Lužnicí. Entita byla založena jako nová, neboť RÚIAN tuto
-   lokalitu neobsahuje.
+   lokalitu se statusem obec nebo část obce neobsahuje. Je v něm evidována
+   pouze jako základní sídelní jednotka.
 
    **Původní historická lokalita vs. současné administrativní části
    různého jména**
@@ -431,9 +403,9 @@ Jde zpravidla o obce, které vznikaly v 60. až 80. letech 20. století
 jako uměle sdružené (střediskové) obce, ke spojení však docházelo
 i v minulosti (po roce 1850). Jelikož na jejich teritoriu nedošlo
 k fyzickému zániku osídlení, pouze k územně správním změnám, nelze tyto
-entity považovat za zaniklé geografické objekty a zakládat pro ně
-archivní autoritní záznamy. Jak správně postupovat při propojování
-archivního popisu s archivními autoritními záznamy je vysvětleno na
+entity považovat za zaniklé geografické objekty a zakládat pro ně (jako pro
+zaniklé) archivní autoritní záznamy. Jak správně postupovat při propojování
+archivního popisu s archivními autoritními záznamy, je vysvětleno na
 následujících příkladech:
 
    **Příklady:**
@@ -443,14 +415,16 @@ následujících příkladech:
    V letech 1961–1979 byly sloučeny obce Vinary, Lýsky a Popovice v obec
    se jménem „Viničná“. Od roku 1980 se tyto tři lokality staly součástí
    Přerova jako jeho části obce: „Přerov XI-Vinary“, „Přerov IX-Lýsky“
-   a „Přerov X-Popovice“.
+   a „Přerov X-Popovice“ a název Viničná se přestal používat.
 
    Na archivní popis vztahující se k obci Viničná se napojí zároveň tři
    archivní autoritní záznamy všech tří současných částí obce. Ve všech
    záznamech uvedených tří částí obce bude jako variantní označení
    uvedeno Viničná (s datací použití jména od 1961 do 1979). Napojení
    archivního autoritního záznamu entity reprezentující celé město
-   Přerov by bylo v daném případě nepřesné.
+   Přerov by bylo v daném případě nepřesné. Pro někdejší obec Viničná
+   (a analogicky i pro všechny další obce tohoto typu) se archivní
+   autoritní záznam nezakládá.
 
    **Stejnojmenná lokalita se složitějším územně správním vývojem
    a přejmenováním**
@@ -461,36 +435,44 @@ následujících příkladech:
 
    Stručná historie jednotlivých částí:
 
-   • Sklenov – do roku 1960 samostatná obec. V pramenech se vyskytují
-     dvě části obce Sklenov, a to „Dolní Sklenov“ (zvaný také „Velký
-     Sklenov“) a „Horní Sklenov“ (zvaný též „Malý Sklenov“).
+   • Sklenov – samostatná obec, která se do roku 1960 skládala ze tří
+     osad (v dnešní terminologii „části obce“): „Dolní Sklenov“ (zvaný
+     také „Velký Sklenov“), „Horní Sklenov“ (zvaný též „Malý Sklenov“)
+     a „Hukvaldy“.
 
-   • Hukvaldy – po roce 1849 osada Sklenova.
+   • Rychaltice – do roku 1960 samostatná obec, jejíž součástí byla
+     i skupina domů nazývaná Krnalovice (vyjádřeno terminologií ZP: nižší
+     sídelní jednotka).
 
-   • Rychaltice – do roku 1960 samostatná obec.
+   V roce 1960 byla obec Rychaltice připojena k obci Sklenov. K 1. 7. 1960
+   proto měla obec Sklenov již osady čtyři: „Dolní Sklenov“, „Horní
+   Sklenov“, „Hukvaldy“ a „Rychaltice“ (s Krnalovicemi).
 
+   K 1. 7. 1982 došlo k přejmenování obce „Sklenov“ na „Hukvaldy“.
 
-   V roce 1960 došlo ke sloučení výše zmíněných lokalit do jedné obce se
-   společným jménem „Sklenov“.
+   K 29. 6. 2016 byla malá oblast sousední obce Fryčovice přičleněna ke
+   Krnalovicím a ty byly povýšeny na část obce, tj. od 29. 6. 2016 již
+   nebyly pouhou nižší sídelní jednotkou části Rychaltice. Tím počet částí
+   obce Hukvaldy vzrostl na pět, jak je uvedeno na začátku tohoto
+   příkladu.
 
-   K 1. 7. 1982 došlo k přejmenování sloučené obce „Sklenov“ na
-   „Hukvaldy“. V roce 2016 byly k Hukvaldům připojeny „Krnalovice“ jako
-   samostatná část obce. Část území Krnalovic dříve patřila
-   k Rychalticím, část k sousední obci Fryčovice.
+   Na archivní popis dokumentu vztahujícího se k obci Sklenovu z období
+   před rokem 1960 se napojí tři archivní autoritní záznamy současných
+   částí obce „\ **Dolní Sklenov** *(Hukvaldy, Frýdek-Místek, Česko)*\ “,
+   „\ **Horní Sklenov** *(Hukvaldy, Frýdek-Místek, Česko)*\ “
+   a „\ **Hukvaldy** *(Hukvaldy, Frýdek-Místek, Česko)*\ “.
 
-   Na archivní popis dokumentu vztahujícího se ke Sklenovu z období před
-   sloučením v roce 1960 se napojí dva archivní autoritní záznamy obou
-   současných částí obce, tj. „\ **Dolní Sklenov** *(Hukvaldy,
-   Frýdek-Místek, Česko)*\ “ a „\ **Horní Sklenov** *(Hukvaldy,
+   Na jednotku popisu týkající se obce Rychaltice z období před jejím
+   připojením ke Sklenovu v roce 1960 se napojí dva archivní autoritní
+   záznamy současných částí obce „\ **Rychaltice** *(Hukvaldy,
+   Frýdek-Místek, Česko)*\ “ a „\ **Krnalovice** *(Hukvaldy,
    Frýdek-Místek, Česko)*\ “.
 
-   Obdobně se záznamy stejnojmenných částí nynější obce Hukvaldy napojí
-   i na archivní popisy, které se vztahují k Hukvaldům, Rychalticím
-   a Krnalovicím. Na archivní popis vážící se k celé obci po sloučení
-   v roce 1960 se ovšem napojí archivní autoritní záznam entity
-   „Hukvaldy“, tj. „\ **Hukvaldy** *(Frýdek-Místek, Česko)*\ “, který
-   bude obsahovat variantní označení „\ *Sklenov*\ “ s datací použití
-   jména od 1960 do 1982.
+   Na archivní popis vážící se k celé obci po sloučení v roce 1960 se
+   ovšem napojí archivní autoritní záznam entity „Hukvaldy“, tj.
+   „\ **Hukvaldy** *(Frýdek-Místek, Česko)*\ “, s datací použití jména
+   od 1. 7. 1982, který bude obsahovat variantní označení „\ *Sklenov*\ “
+   s datací použití jména do 30. 6. 1982.
 
 Sídla obnovená či se změněnou polohou
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -527,8 +509,8 @@ Jako jedna entita se popisuje vždy:
 
 
 Pokud je třeba přesněji určit například původní historické centrum
-zatopené obce, může se nově vytvořit entita typu geografického objektu
-„nižší sídelní jednotka“. Do stručné charakteristiky se uvede „původní
+zatopené obce, může se nově vytvořit entita zaniklého geografického objektu
+typu „nižší sídelní jednotka“. Do stručné charakteristiky se uvede „původní
 historické centrum zatopené obce XY“ a zároveň se uvedou souřadnice
 původního centra obce.
 
@@ -561,7 +543,7 @@ jako část obce v RÚIAN. Fyzický zánik je ověřován s pomocí aktuální
 map nebo dostupných satelitních či leteckých snímků.
 
 U zaniklých sídel je potřeba vždy vytvořit událost „Zánik“. Ve spojení
-s chronologickým doplňkem „\ *zaniklo*\ “, se tak vyjadřuje, že sídlo
+s chronologickým doplňkem „\ *zaniklo*\ “ se tak vyjadřuje, že sídlo
 již neexistuje. Kvůli možným komplikacím při zjišťování informací
 o zániku nemusí být v události Zánik uvedena datace, související entita
 či poznámka, nejsou-li známy. Povinně se u této události však vždy
@@ -609,14 +591,14 @@ Další skutečnosti se vysvětlí ve stručné charakteristice.
    **Typ geografického objektu:** *obec*
 
 U ostatních typů geografických objektů podtřídy „administrativně či
-jinak lidmi vymezená území“, ani u ostatních podtříd se chronologický
+jinak lidmi vymezená území“ ani u ostatních podtříd se chronologický
 doplněk „zaniklo“ nepoužívá. Není-li známo přesné datum či rok vzniku
 a zániku, uplatňuje se odhad či první/poslední zmínka (tj. uváděno
 od/do).
 
    **Příklad uživatelského označení:** **Kreuzteich** *(Rybáře, Karlovy
    Vary, Karlovy Vary, Česko : rybník : uváděno od 1842-uváděno do
-   1947), zaniklý rybník v katastrálním území Rybáře*
+   1847), zaniklý rybník v katastrálním území Rybáře*
 
 Anonymní, blíže neznámé a fiktivní geografické objekty
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -628,8 +610,8 @@ Není přípustné vytvářet archivní autoritní záznamy typu „\ *neznámá
 Lhota v Česku*\ “, „\ *Albrechtice (Česko)*\ “ apod., pokud nelze
 geografický objekt přesně lokalizovat.
 
-Jsou-li sousedící sídla (obce) obdobného jména v archiválii blíže
-nerozlišeny, je řešením připojit oba, nebo více přístupových bodů.
+Jsou-li sousedící sídla (obce) obdobného jména v archiválii blíže nerozlišena,
+je řešením připojit oba, nebo více přístupových bodů.
 
 Pokud se jedná o reálně existující entitu neznámého jména, která si
 s ohledem na svůj význam zaslouží vlastní přístupový bod (zaniklá
@@ -650,8 +632,8 @@ Záznamy fiktivních geografických objektů (např. „Atlantida“,
 formě archivního autoritního záznamu entity třídy „dílo/výtvor“, ve
 které je fiktivní geografický objekt obsažen, např. „\ **U nás
 v Kocourkově** *(film)*\ “, „\ **Neználek ve Slunečním městě** *(Nikolaj
-Nikolajevič Nosov : kniha)*\ “, „\ **Osadníci z Katanu** *(Klaus Teuber
-: společenská hra)*\ “.
+Nikolajevič Nosov : kniha)*\ “, „\ **Osadníci z Katanu** *(společenská
+hra)*\ “.
 
 Součásti a prvky popisu geografického objektu
 --------------------------------------------------
@@ -692,12 +674,9 @@ zjednodušená podoba jména dle oficiální databáze zeměpisných (krátkých
 jmen zemí OSN, spravované ČSÚ. Například „\ **Česko**\ “ místo „\ *Česká
 republika*\ “.
 
-V preferovaném označení lze zkratku použít pouze pokud:
-
-a) je zkratka součástí hlavní části úředního jména (např. „\ *Nám. T. G.
-   Masaryka*\ “, „\ *Washington, D. C.*\ “),
-
-b) se v geografickém doplňku uvádí katastrální území („\ *k. ú.*\ “).
+V preferovaném označení lze zkratku použít, pouze pokud je zkratka
+součástí hlavní části úředního jména (např. „Nám. T. G. Masaryka“,
+„Washington, D. C.“).
 
 
 Geografické objekty ležící mimo ČR
@@ -714,14 +693,14 @@ k transkripci či transliteraci platného názvu.
 
 Pro ostatní entity třídy „geografický objekt“ (aktuálně existující
 i zaniklé) se jako zdroj pro preferované označení použije výše uvedená
-aplikace, resp. se doporučují další důvěryhodné a hojně využívané zdroje
-(např. mapy.cz, Google Maps, Wikipedie). Takto zjištěné české názvy jsou
+aplikace, resp. se doporučují další důvěryhodné a hojně využívané zdroje (např.
+Mapy.com, Google Maps, Wikipedie). Takto zjištěné české názvy jsou
 používány jak v hlavní části jména, tak i v geografickém doplňku. Jsou
 povoleny i kombinované varianty, pokud se v těchto zdrojích vyskytují
 (např. francouzský region Burgundsko-Franche-Comté). Původní cizojazyčné
 jméno entity se uvádí vždy jako variantní označení.
 
-Názvy okresu se zapisují formou jmen jejich center/sídel s výjimkou
+Názvy okresů se zapisují formou jmen jejich center/sídel s výjimkou
 případů, kdy v úředním jméně centrum/sídlo okresu uvedeno není. Název
 okresu se zapisuje českým ekvivalentem, pakliže i u archivního
 autoritního záznamu entity reprezentující toto centrum/sídlo je rovněž
@@ -740,7 +719,7 @@ Doplněk není opakovatelný.
 
 Pro každý typ doplňku existuje samostatný prvek popisu.
 
-Typy doplňků a jejich pořadí:
+Typy doplňků:
 
 .. _zp-12-geo-obecnydoplnek:
 1. Obecný doplněk
@@ -764,19 +743,23 @@ se neuvádí.
 Povinnost je definována dle konkrétního typu geografického objektu –
 **viz přílohu č. 10**.
 
-Navrhuje se ze vztahů „administrativní zařazení“.
+Navrhuje se ze vztahu „administrativní zařazení“.
 
-Nezobrazuje historický vývoj; skládá se ze současných jmen geografických
-objektů.
+Nezobrazuje historický vývoj. Skládá se ze současných jmen geografických
+objektů a administrativní zařazení je také současné. Jednotlivé
+hierarchické části geografického doplňku se oddělují čárkou následovanou
+mezerou.
 
-Pokud se v záznamech entit ležících mimo ČR uvádí v jejich geografickém
+Pokud se v záznamech entit ležících mimo ČR uvádí v jejich geografickém
 doplňku takové jméno okresu, které je odvozené od jména jeho
-centra/sídla (**viz přílohu č. 10**, typ geografického objektu Okres),
-zapisuje se zde tento okres českým ekvivalentem – např. Markersdorf
-(Zhořelec, Německo), pakliže i v záznamu entity tohoto centra/sídla je v
-preferovaném označení použita čeština, např. **PREF:** *Zhořelec
-(Zhořelec, Německo)*, **VAR**: *Görlitz*, **VAR:** *Gorlitium*; na
-rozdíl od např. **PREF:** *Baracs (Dunaújváros, Maďarsko)*.
+centra/sídla (**viz přílohu č. 10**, **typ geografického objektu
+„okres“**), zapisuje se zde tento okres českým ekvivalentem – např.
+„\ **Lappersdorf** *(Řezno, Německo)*\ “, pakliže i v záznamu entity
+tohoto centra/sídla je v preferovaném označení použita čeština, např.
+**PREF:** **Řezno** *(Německo)*, **VAR:** *Regensburg*, **VAR:** *Castra
+Regia*, **VAR:** *Ratisbona*; na rozdíl od např. **PREF:** **Baracs**
+*(Dunaújváros, Maďarsko)*, **PREF:** **Markersdorf** *(Görlitz,
+Německo)*.
 
 **Způsoby zápisu:**
 
@@ -789,12 +772,14 @@ i část obce předřadit ještě katastrální území nebo některý typ ze
 skupiny nižších sídelních jednotek (ulice apod.).
 
 Okres se v geografickém doplňku povinně zapisuje ve všech případech, tj.
-i u okresních měst, např. „\ *Pardubice (Pardubice, Česko)*\ “. Tím je
+i u okresních měst, např. „\ **Pardubice** *(Pardubice, Česko)*\ “. Tím je
 bez pochybností a zcela jasné, že v geografickém doplňku:
 
 a) první pozice před výrazem „Česko“ znamená vždy okres,
 
 b) druhá pozice před „Česko“ znamená vždy obec nebo vojenský újezd,
+s výjimkou příkladů G124 a G125 **v příloze č. 10**, ve kterých je
+uvedeno na této pozici katastrální území,
 
 c) třetí pozice před „Česko“ znamená část obce, popř. hierarchicky nižší
 část, např. ulici, katastrální území apod.,
@@ -815,13 +800,15 @@ hlavní město Bavorska“*.
 
 **3. Pro entity z ostatních zemí** se doplněk vytváří řetězením
 informací pouze o části obce, obci / obci se širší působností a státu
-(vždy v současném znění). Příslušná, zpravidla nejbližší nadřazená,
-vnitřní část státu (**blíže viz přílohu č. 10, kapitolu Geografické
+(vždy v současném znění). Příslušná, zpravidla nejbližší nadřazená vnitřní část
+státu (**blíže viz přílohu č. 10, kapitolu Geografické
 objekty – hierarchie administrativního zařazení**) se do doplňku uvede,
 jen pokud je potřeba odlišit v daném státě dvě entity se stejným jménem.
-Přitom je třeba mít na zřeteli, že i nadřazené části mohou mít stejné
-označení a v takovém případě se uvádí i další nadřazená část (např.
-u stejnojmenných okresů v USA se uvádí i část „země“).
+Přitom je třeba mít na zřeteli, že i tato nadřazená část může mít shodné
+označení s jinou geografickou entitou téhož typu, a v takovém případě se proto
+do doplňku vkládá ještě další nadřazená úroveň (např. u stejnojmenných okresů
+v USA se uvádí i typ geografického objektu „země“ **– viz přílohu č. 10,
+příklady G26, G77.2**).
 
 Z hlediska použití českých nebo cizojazyčných jmen u entit mimo ČR se
 při tvorbě geografického doplňku postupuje podle stejných pravidel,
@@ -839,14 +826,11 @@ abecedně.
 b) více států – uvede se kontinent/světadíl, např. „\ **Šumava** *(Evropa :
 pohoří)*\ “
 
-Pokud nelze entitu zařadit pod konkrétní stát, lze jako geografický
-doplněk použít jméno kontinentu/světadílu nebo jméno objektu ve vesmíru
-(planety, měsíce, hvězdy). U geografických objektů mimo pevninu,
-u kterých není možné určit příslušnost ke státu či kontinentu/světadílu,
-je možné použít moře či oceán.
-
-Jednotlivé hierarchické části geografického doplňku se oddělují čárkou
-následovanou mezerou.
+**4.** Pokud nelze entitu zařadit pod konkrétní stát, je možné jako
+geografický doplněk použít jméno kontinentu/světadílu nebo jméno objektu
+ve vesmíru (planety, měsíce, hvězdy). U geografických objektů mimo
+pevninu, u kterých není možné určit příslušnost ke státu či
+kontinentu/světadílu, lze v geografickém doplňku uvést moře či oceán.
 
    **Příklady geografického doplňku v PREF:**
 
@@ -911,16 +895,18 @@ objektu, Městská část/obvod),
 
 b) u zaniklých entit s typem geografického objektu hierarchicky vyšším
 než „obec“, „obec se širší působností“ a „vojenský újezd“ – uvádí se dle
-datačních hodnot obsažených v událostech „Vznik“ a „Zánik“ či pouze ve
-zjednodušené formě těchto údajů (století apod.).
+datačních hodnot obsažených v událostech „Vznik“ a „Zánik“.
 
    **Příklad**:
 
    **Bechyňsko** *(Česko : kraj : 9. st.-1751), zaniklý hradský obvod,
-   později kraj, v jižních Čechách*
+   později kraj, v jižních Čechách*
+
+Dále se chronologický doplněk používá, je-li třeba od sebe odlišit
+geografické entity se stejným jménem.
 
 U ostatních geografických objektů této podtřídy (např. u současných
-nezaniklých sídel a oblastí – kraje, státy ad.) se chronologický doplněk
+nezaniklých sídel a oblastí – státy ad.) se chronologický doplněk
 neuvádí bez ohledu na to, zda je v události „Vznik“ vyplněna „datace
 vzniku/první písemné zmínky“, či nikoliv.
 
@@ -979,7 +965,7 @@ Struktura je stejná jako u preferovaného označení.
    datace použití jména od: *1922*
 
    poznámka: *k zavedení úředního českého jména viz vyhlášku
-   ministerstva vnitra č. 13/1923 Sb., bod 4.*
+   ministra vnitra č. 13/1923 Sb., bod 4.*
 
    **VAR:** hlavní část jména: *Fischern*
 
@@ -1065,17 +1051,30 @@ případech doporučený.
 
 **Pravidla:**
 
-Vyjadřuje se formou vztahu/reference na jiný geografický objekt.
+Administrativní zařazení se povinně uplatňuje pro všechny entity
+podtřídy „administrativně či jinak lidmi vymezená území“. Lze jej použít
+i u ostatních podtříd.
 
-Nadřazená entita („administrativní zařazení“) slouží k vyjádření
-primární hierarchie, není opakovatelná a zároveň nesmí být zaniklá.
+Vyjadřuje se formou vztahu/reference napojením záznamu popisované entity
+na jiný geografický objekt. Tento vztah není opakovatelný.
 
-Jako nadřazená entita se vždy určuje nejnižší identifikovatelná úroveň
-v hierarchii entit podtřídy „administrativně či jinak lidmi vymezená
+Administrativní zařazení slouží k vyjádření primární současné hierarchie.
+Nadřazená geografická entita, na níž se zde za tímto účelem záznam
+popisované entity napojuje, proto nesmí být zaniklá.
+
+Jako nadřazená entita se pro všechny geografické objekty vždy určuje nejnižší
+identifikovatelná úroveň v současné hierarchii entit podtřídy „administrativně
+či jinak lidmi vymezená
 území“ či „vesmír a jeho části“, která plně popisovanou entitu obsáhne.
-Detailněji je použití, včetně přesného vymezení typu geografických
-objektů, které mohou být v rámci prvku popisu „administrativní zařazení“
-uplatněny, popsáno **v příloze č. 10, kapitole Geografické objekty –
+Archivní autoritní záznamy typu ulice, nábřeží a náměstí však musí být
+v tomto vztahu napojeny pouze na záznam geografického objektu typu
+„obec“. Katastrální území se ve vztahu „administrativní zařazení“
+nepoužívá (**viz kapitolu 6.3.8, Vztah**).
+
+Pro entity podtřídy „administrativně či jinak lidmi vymezená území“ je
+použití, včetně přesného vymezení typu geografických objektů, které
+mohou být v rámci prvku popisu „administrativní zařazení“ uplatněny,
+podrobněji popsáno **v příloze č. 10, kapitole Geografické objekty –
 hierarchie administrativního zařazení**.
 
 Uplatňuje se povinně pro všechny entity podtřídy „administrativně či
@@ -1088,7 +1087,7 @@ typy geografických objektů v této hierarchii: stát > kraj > okres > obec
 nebo vojenský újezd > část obce. V případě, že existuje pouze jedna část
 obce totožného jména jako obec, záznam části obce se nezakládá.
 
-**2. U zahraničních entit buď:**
+**2. U zahraničních entit (kromě Slovenska) buď:**
 
 a) mohou být použity následující typy geografických objektů v této
 hierarchii: planeta Země > kontinent/světadíl > stát > administrativně
@@ -1099,14 +1098,14 @@ vymezená vnitřní část státu > obec > část obce,
 b) je umožněno navázat archivní autoritní záznam obce nebo nižší sídelní
 jednotky přímo na archivní autoritní záznam státu bez nutnosti zadávat
 administrativně vymezenou vnitřní část státu, avšak za předpokladu, že
-jsou vyplněny souřadnice. Archivní autoritní záznamy ulice, nábřeží
-a náměstí musí být ve vztahu „administrativní zařazení“ napojeny na
-záznam geografického objektu typu obec.
+jsou vyplněny souřadnice (s výjimkou Německa, Rakouska, Maďarska, Polska
+a Ukrajiny, u nichž se obec vždy napojuje na okres).
 
 **3. U zaniklých lokalit** (v Česku i v zahraničí) je umožněno navázat
 archivní autoritní záznam entity na archivní autoritní záznam nejblíže
 určitelné nadřazené entity bez ohledu na požadavek přesněji definovat
-hierarchii.
+hierarchii (**srov. přílohu č. 10, Geografické objekty – hierarchie
+administrativního zařazení**).
 
 U ostatních podtříd z této třídy je „administrativní zařazení“, na
 rozdíl od geografického doplňku, doporučené.
@@ -1119,16 +1118,27 @@ okolností, v ostatních případech doporučená.
 
 **Pravidla:**
 
-Uplatňuje se ve formě zápisu jako PP „Definiční bod“ nebo „Hranice“,
+Uplatňuje se ve formě zápisu jako PP „Definiční bod“, nebo „Hranice“,
 přičemž je možné použít obojí.
 
-Vyplnění alespoň jedné z forem je povinné u entit podtřídy
+1. U všech geografických entit je vyplnění souřadnic důrazně
+doporučeno.
+
+2. Vyplnění alespoň jedné z forem je povinné u entit podtřídy
 „administrativně či jinak lidmi vymezená území“ mimo ČR, jejichž
 archivní autoritní záznamy jsou ve vztahu „administrativní zařazení“
 napojeny na archivní autoritní záznam geografického objektu typu „stát“.
 
-U všech geografických entit je vyplnění tohoto PP důrazně doporučeno
-(postačuje PP „Definiční bod“).
+3. U nezaniklých entit podtřídy „administrativně či jinak lidmi
+vymezená území“, pokud jde o vnitřní části státu (kraj, okres,
+autonomní část státu, země, oblast, region, kanton, okruh, župa,
+provincie, vojvodství, departement, hrabství, jiná část státu), se
+doporučuje uvádět i definiční bod i hranici.
+
+4. U nezaniklých entit podtřídy „administrativně či jinak lidmi
+vymezená území“ typu obec se širší působností, obec, vojenský újezd,
+část obce, městská část/obvod, nižší sídelní jednotka se doporučuje
+uvádět definiční bod.
 
 Vznik
 ~~~~~~~~~~~~
@@ -1233,7 +1243,7 @@ Událost Zánik
 
 Vyplňuje se:
 
-1. Datace Zániku
+1. Datace zániku
 ''''''''''''''''
 
 **Povinnost:** doporučený PP.
@@ -1258,29 +1268,39 @@ všech tříd souvisejících se zánikem.
 
 **Povinnost:** povinný PP u zaniklých objektů v případě, že není
 vyplněna ani datace zániku, ani vztah spojený se zánikem, ani poznámka
-k zániku , v ostatních případech doporučený.
+k zániku, v ostatních případech doporučený.
 
 **Pravidla:** Výběr z číselníkové nabídky:
 
-a) zánik změnou; např. sloučení, rozdělení – nepoužívá se u sídel, tj.
-geografických objektů typu „obec“ a hierarchicky nižších,
+a) zánik změnou; např. sloučení, rozdělení – používá se jen pro podtřídy
+„administrativně či jinak lidmi vymezená území“ (přitom se nepoužívá
+u sídel, tj. geografických objektů typu „obec“ a hierarchicky nižších),
+„administrativně vymezené části přírody“, „další vymezené lokality,
+oblasti a zóny“ a „pojmenované útvary“,
 
-b) zánik zrušením – nepoužívá se u sídel, tj. geografických objektů typu
-„obec“ a hierarchicky nižších,
+b) zánik zrušením – používá se podle stejných pravidel jako typ a),
 
-c) zánik z důvodu vysídlení po roce 1945,
+c) zánik z důvodu vysídlení po roce 1945 – používá se jen pro podtřídu
+„administrativně či jinak lidmi vymezená území“,
 
-d) zánik z důvodu výstavby vodního díla,
+d) zánik z důvodu výstavby vodního díla – nepoužívá se pro podtřídy
+„pojmenované trvalé klimatické jevy“, „geomorfologické útvary na dně
+moře“ a „vesmír a jeho části“,
 
-e) zánik z důvodu zřízení vojenského prostoru,
+e) zánik z důvodu zřízení vojenského prostoru – používá se pro stejné
+podtřídy jako typ d),
 
-f) zánik z důvodu průmyslové činnosti,
+f) zánik z důvodu průmyslové činnosti – nepoužívá se pro podtřídy
+„pojmenované trvalé klimatické jevy“ a „vesmír a jeho části“,
 
-g) zánik z důvodu důlní činnosti,
+g) zánik z důvodu důlní činnosti – používá se pro stejné podtřídy jako
+typ f),
 
-h) zánik z důvodu vojenského konfliktu,
+h) zánik z důvodu vojenského konfliktu – používá se pro stejné podtřídy
+jako typ f),
 
-i) zánik z důvodu živelní pohromy,
+i) zánik z důvodu živelní pohromy – používá se pro stejné podtřídy jako
+typ f),
 
 j) jiný typ zániku – do poznámky se uvede bližší určení; bez poznámky je
 tato hodnota chápána jako nespecifikovaný zánik.
@@ -1333,8 +1353,8 @@ Popis (geografického objektu)
 
 **Povinnost:** nepovinný PP.
 
-**Pravidla:** popis současného stavu geografického objektu v širším
-rozsahu než umožňuje stručná charakteristika.
+**Pravidla:** popis současného stavu geografického objektu v širším rozsahu,
+než umožňuje stručná charakteristika.
 
 Dějiny (geografického objektu)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
