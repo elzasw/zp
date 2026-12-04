@@ -24,7 +24,8 @@ konvoje, povstání, revoluce, popravy, hnutí, sjezdy, konference,
 semináře, slavnosti, oslavy, festivaly, soutěže, veletrhy, výstavy,
 dobročinné akce (humanitární a záchranné operace, sbírky apod.). Dále
 sem patří konkrétní realizace entity ze třídy „dílo/výtvor“ – podtřídy
-„programy…“ a konkrétní realizace entity z podtřídy „lidové zvyky,
+„programy, projekty, granty, rozvojové plány, kampaně, nemají-li charakter
+korporace“ a konkrétní realizace entity z podtřídy „lidové zvyky,
 významné dny a svátky“.
 
    **Příklady PREF:**
@@ -44,7 +45,8 @@ významné dny a svátky“.
    **bitva na Marně** *(1914 : Francie)*
 
    **akce Z** *(1964 : Most, Most, Česko)* – konkrétní realizace
-   entity „akce Z“ z třídy „dílo/výtvor“ – „podtřídy programy…“
+   entity „akce Z“ ze třídy „dílo/výtvor“ – podtřídy „programy, projekty,
+   granty, rozvojové plány, kampaně, nemají-li charakter korporace“
 
    **staroměstská exekuce** *(1621 : Praha, Česko)*
 
@@ -208,13 +210,13 @@ stejným označením, které nastaly v různém období.
 se neuvádí.
 
 **Pravidla:** Používá se, pokud jej lze vyjádřit údajem ze vztahu „místo
-konání“ (více viz kapitolu 10.3.6). Pak se tento údaj píše i do
+konání“ (více **viz kapitolu 10.3.6**). Pak se tento údaj píše i do
 geografického doplňku. Skutečnost, že místo konání je nebo není uvedeno
 již ve jméně události, nemá na tuto zásadu vliv. Pokud se událost
 odehrává v různých obcích či lokalitách, do geografického doplňku se
 uvede jejich nejnižší společná zeměpisná úroveň potřebná pro
-jednoznačnou identifikaci. Pro místa konání v dnes již zaniklých sídlech
-platí zásady, stanovené pro geografický doplněk u třídy „korporace“.
+jednoznačnou identifikaci. Pro místa konání v dnes již zaniklých sídlech platí
+zásady stanovené pro geografický doplněk u třídy „korporace“.
 
    **Příklady:**
 
@@ -236,7 +238,7 @@ platí zásady, stanovené pro geografický doplněk u třídy „korporace“.
 se neuvádí.
 
 **Pravidla:** Uvádí se, pokud je potřeba blíže charakterizovat typ
-události, který nevyplývá z hlavní části jména a dále pokud označení
+události, který nevyplývá z hlavní části jména, a dále pokud označení
 události není jednoznačné a připomíná označení osoby, korporace nebo
 jiné události. Uvádí se proto například „\ *svátek*\ “,
 „\ *slavnost*\ “, „\ *bouře*\ “, „\ *filmový festival*\ “, „\ *divadelní
@@ -336,13 +338,13 @@ a) organizátor, svolavatel (vztah) – vazba na archivní autoritní záznam
    (dále též jen „záznam“) přípravného výboru, organizátora nebo
    svolavatele události,
 
-b) dokument (vztah) – vazba na záznam dokumentu, který se týká vzniku
+b) dokument (vztah) – vazba na záznam dokumentu, který se týká začátku
    události,
 
-c) místo (vztah) – vazba na záznam místo začátku události,
+c) místo (vztah) – vazba na záznam místa začátku události,
 
 d) entita související se začátkem (vztah) – vazba na záznam entit ze
-   všech tříd souvisejících se vznikem.
+   všech tříd souvisejících se začátkem.
 
 
 3. Typ vzniku
@@ -401,15 +403,15 @@ a) dokument (vztah) – vazba na záznam dokumentu, který se týká konce
 b) místo (vztah) – vazba na záznam místa konce události,
 
 c) entita související s koncem (vztah) – vazba na záznam entity
-   související se zánikem.
+   související s koncem.
 
 
 3. Typ zániku
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 **Povinnost:** povinný PP u původců z podtřídy „organizované akce a
-události“, v ostatních případech doporučený, u podtřídy “dočasné
-přírodní jevy” se neuvádí.
+události“, v ostatních případech doporučený, u podtřídy „dočasné
+přírodní jevy“ se neuvádí.
 
 **Pravidla:** Výběr z číselníkové nabídky:
 
@@ -479,7 +481,10 @@ a) místo konání (vztah) – vazba na záznam geografického objektu, na
    v různých časech; konkrétní ročník Tour de France – jednotlivé etapy
    v různých lokalitách v různých časech.
 
-   Pokud ji lze zjistit, uvádí se přesná adresa, nebo adresy. Pro výčet
+   Pokud se místo konání události nalézalo v dnes již zaniklé lokalitě,
+   napojuje se zde pouze záznam této zaniklé lokality.
+
+   Pokud ji lze zjistit, uvádí se přesná adresa nebo adresy. Pro výčet
    adres v rámci napojeného geografického objektu je v IS CAM určena
    poznámka k tomuto vztahu. U původců se v IS PEvA adresa zapisuje do
    příslušného prvku.
