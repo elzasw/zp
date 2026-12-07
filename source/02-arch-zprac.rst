@@ -70,19 +70,19 @@ instituce, kam se řadí knihovny, muzea, galerie, památníky, veřejné
 výzkumné instituce a vysoké školy.
 
 Základní cíle paměťových institucí jsou v zásadě shodné – uchování
-kulturního dědictví, ovšem naplňování těchto cílů dosahují různými
-prostředky a také se řídí různou legislativou. Dokumenty, které tyto
+kulturního dědictví, ovšem instituce jich dosahují různými prostředky a také se
+řídí různou legislativou. Dokumenty, které tyto
 instituce uchovávají, mají často povahu archiválie v komplexnějším
 pojetí.
 
 Definici jednotlivých paměťových institucí uvádí příslušná legislativa:
 
-a) archiv je zařízení podle zákona č. 499/2004 Sb., o archivnictví a
-   spisové službě a změně některých zákonů ve znění pozdějších předpisů, 
+a) archiv je zařízení podle zákona č. 499/2004 Sb., o archivnictví a spisové
+   službě a o změně některých zákonů, ve znění pozdějších předpisů, 
    které slouží k ukládání archiválií a péči o ně,
 
 b) muzeum je instituce, která získává a shromažďuje přírodniny a lidské
-   výtvory pro vědecké a studijní účely,zkoumá prostředí, z něhož jsou 
+   výtvory pro vědecké a studijní účely, zkoumá prostředí, z něhož jsou 
    přírodniny a lidské výtvory získávány, z vybraných přírodnin a lidských 
    výtvorů vytváří sbírky, které trvale uchovává, eviduje a odborně 
    zpracovává, umožňuje způsobem zaručujícím
@@ -153,8 +153,8 @@ Principiálně se paměťové instituce odlišují v pojetí svých fondů
    | vzhledem k době vzniku,   |                      |                  |
    | obsahu, původu, vnějším   | § 2 odst. 2 písm. d) |                  |
    | znakům a trvalé hodnotě   | vyhlášky             |                  |
-   | dané politickým,          | Ministerstvo kultury |                  |
-   | hospodářským, právním,    | 275/2000 Sb.).       |                  |
+   | dané politickým,          | Ministerstva kultury |                  |
+   | hospodářským, právním,    | č. 275/2000 Sb.).    |                  |
    | historickým, kulturním,   |                      |                  |
    | vědeckým nebo informačním |                      |                  |
    | významem vybrány a vzaty  |                      |                  |
@@ -176,7 +176,7 @@ dědictví (dále jen NAD), přičemž obě podmínky musí být naplněny. V
 tradičním pojetí dochází k tomuto výběru až v poslední – historické fázi
 života dokumentu, a to převážně v rámci odborné činnosti příslušného
 archivu. Systém spisové služby umožňuje označit dokumenty potenciálně
-určené k výběru a umožnit upřesnění tohoto výběru ve skartačním řízení.
+určené k výběru a upřesnit tento výběr ve skartačním řízení.
 
 Pro výběr dokumentu za archiválii má klíčový význam obsahová stránka
 dokumentu. Tradiční archiválie jsou většinou jedinečné i po stránce
@@ -216,8 +216,8 @@ existenci dokumentů předkládaných k výběru. Tento výběr musí zohledňov
 řadu faktorů a lze ho legislativně nebo metodicky objektivizovat pouze
 částečně.
 
-Zákonem určení původci (zejména z oblasti veřejné správy), mají
-povinnost předkládat všechny své dokumenty k výběru archiválií primárně
+Zákonem určení původci (zejména z oblasti veřejné správy) mají povinnost
+předkládat všechny své dokumenty k výběru archiválií primárně
 ve skartačním řízení, což navazuje na jejich povinnost vést zákonem
 stanoveným způsobem spisovou službu. V dalších případech je sice
 povinnost nabízet dokumenty k výběru mimo skartační řízení zákonem
@@ -244,8 +244,9 @@ Obecně se provádí akvizice archiválií dvěma základními způsoby:
     Ministerstvo vnitra na základě žádosti Úřadu pro zastupování státu ve
     věcech majetkových,
 
-    bf) převzetím od původce, který má povinnost provádět výběr archiválií
-    ve skartačním řízení, ale z různých závažných důvodů je nemohl zařadit
+    bf) převzetím od původce, který nemá povinnost výběru archiválií ve
+    skartačním řízení, nebo ji má, ale z různých závažných důvodů je nemohl
+    zařadit
     do skartačního řízení.
 
 
@@ -332,8 +333,8 @@ přejímání archiválií do archivu (i v rámci spisovny původce), při
 zapsání do evidence NAD nebo nejpozději při zpracování fondu v rámci
 jeho třídění a pořádání. Znamená jeho věcné, časové a fyzické ohraničení
 a systémové zařazení mezi ostatní soubory NAD. K novému ověřování
-vymezení archivního fondu, případně k jeho korekci dochází vždy při
-zařazování dodatků a přírůstků.
+vymezení archivního fondu, případně k jeho korekci, dochází vždy při zařazování
+dodatků a přírůstků.
 
 Určujícím pro vymezení archivního fondu podle provenience je také
 posouzení, zda je původce samostatný a v případě korporací, zda splňuje
@@ -344,8 +345,8 @@ samostatnost organizační, dislokační nebo registraturní. Např. Volební
 soud 1920–1939 byl samostatným právním subjektem, i když funkce soudců a
 administrativního aparátu vykonávali soudci a úředníci Nejvyššího
 správního soudu a registratura Volebního soudu byla uložena ve spisovně
-Nejvyššího správního soudu. Naopak, důvodem vzniku samostatného
-archivního fondu není rozsah dokumentů nebo převzaté členění z jiné
+Nejvyššího správního soudu. Důvodem vzniku samostatného archivního fondu rovněž
+není rozsah dokumentů nebo převzaté členění z jiné
 instituce – to lze zabezpečit na nižších úrovních archivního popisu.
 
 Rozhodný význam pro vymezení archivního fondu má vznik a zánik původce,
@@ -365,8 +366,8 @@ financí, delimitací Správy pro dopravu z Ministerstva vnitra do
 Ministerstva dopravy apod.), změnou podřízenosti (např. Sbor nápravné
 výchovy, přeřazený z resortu spravedlnosti do resortu vnitra a zpět),
 změnou sídla, změnou vnitřní organizační struktury původce, změnou
-organizace spisové služby a hranice manipulačního období, volební nebo
-funkční období, nepodstatnou věcnou a územní změnou kompetence apod.
+organizace spisové služby a hranice manipulačního období, volebního nebo
+funkčního období, nepodstatnou věcnou a územní změnou kompetence apod.
 
 Je-li soubor archiválií vnitřně členitý, avšak rozdíly a předěly mezi
 jeho částmi nejsou dostatečným důvodem pro rozdělení do jednotlivých
@@ -388,7 +389,7 @@ se řídí příslušnou archivní metodikou. [2]_
 Podle mezinárodního standardu ISAAR(CPF) je **původcem** *„entita
 (korporace, rod nebo osoba), která vytvořila, shromáždila nebo
 spravovala dokumenty při provádění svých osobních nebo korporátních
-(úředních) aktivit.“*. Tomu odpovídá i definice původce v zákoně o
+(úředních) aktivit“*. Tomu odpovídá i definice původce v zákoně o
 archivnictví a spisové službě. Původce nelze směšovat s archivním
 souborem.
 
@@ -397,21 +398,19 @@ entit:
 
 1. Osoba/bytost: jedná se o osobu fyzickou.
 
-2. Rod/rodina: Souhrn fyzických osob spojených příbuzenskou vazbou
-   (především souhrn všech potomků počínající od jedněch rodičů a rodiče a
-   jejich děti v jedné generaci) podílejících se na vytváření,
-   shromažďování a správě dokumentů. Do této skupiny je zahrnuta i rodina.
-   Entita ze třídy „rod/rodina“ se jako původce volí v případě, že
-   dochovaný materiál neumožňuje přesnou identifikaci všech konkrétních
-   jednotlivých členů (fyzických osob) vytvářejících a spravujících
-   dokumenty. V případě, že archivní fond umožňuje identifikovat jako
-   původce archiválií jednotlivé členy rodu, popisuje se jako původce
-   nikoli rod, ale jednotlivé (fyzické) osoby – jedná se o případ, kdy bude
-   popis původců vyjádřen archivními autoritními záznamy jednotlivých osob.
-   Pokud však lze identifikovat pouze několik členů rodu/rodiny a ostatní
-   zůstávají skryti pod souhrnným označením rodu/rodiny (např.
-   Šternberkové), jsou v roli původce napojeny záznamy konkrétních členů a
-   zároveň záznam rodu/rodiny.
+2. Rod/rodina: Rod je souhrn fyzických osob spojených přímou příbuzenskou
+   posloupností od společného předka nebo právním svazkem (sňatkem,
+   adopcí), sdílejících společné rodové jméno. Rodina je skupina fyzických
+   osob navzájem spjatých příbuzenstvím nebo právním či jiným svazkem
+   (manželstvím, adopcí, partnerstvím), které spolu dlouhodobě žijí nebo
+   žily. Rod nebo rodina zpravidla vystupují v roli původce archiválií,
+   pokud se jejich členové podíleli na vytváření, shromažďování a správě
+   dokumentů spojených do dochovaného uceleného souboru. Za původce
+   takového souboru mohou být označeni také jednotliví členové rodu nebo
+   rodiny, kteří se systematicky podíleli zejména na shromažďování
+   a správě dokumentů. Pokud se podaří určit a označit jako původce všechny
+   fyzické osoby, které se podílely na vzniku souboru, není povinné uvádět
+   jako původce rod nebo rodinu.
 
 3. Korporace: organizace nebo skupina osob, která se označuje konkrétním
    jménem a která vystupuje a je chápána jako entita.
@@ -493,9 +492,7 @@ b) rozdělení nelze provést bez zásadního porušení kontextu agendy,
 
 c) torzo archiválií jednoho původce se připojilo k archivnímu fondu
    jiného původce, protože mezi činností těchto původců existovala věcná či
-   časová souvislost (např. dokumenty z likvidace původce, korespondence
-   rodičů v osobním fondu jejich potomka, dokumenty o původci vydané po
-   jeho smrti, dokumenty žáka v osobním fondu učitele a naopak),
+   časová souvislost,
 
 d) rozdělením by došlo k vážnému narušení vnitřní struktury manipulace,
 
@@ -531,7 +528,7 @@ V případech neuvedených v předcházejících odstavcích se archiválie
 zpravidla vyčleňují do příslušného archivního souboru. Jde zejména o
 situace, kdy:
 
-a) při uložení ve spisovně nebo po převzetí do archivu došlo k smísení
+a) při uložení ve spisovně nebo po převzetí do archivu došlo ke smísení
    dokumentů různých původců,
 
 b) existuje archivní fond, do kterého přísluší torzo archiválií podle
@@ -598,8 +595,8 @@ b) zjistit údaje z aktuální evidence NAD a z lokačních seznamů a získat
    tak základní informace o archivním souboru a jeho uložení v archivu,
 
 c) zjistit, zda jsou archiválie připravené ke zpracování kompletní, zda
-   nejsou další uloženy ve spisovnách, u původce nebo jeho nástupce
-   (dědice) a zahájit jednání vedoucí k získání těchto archiválií nebo
+   nejsou další uloženy ve spisovnách, u původce nebo jeho nástupce (dědice), a
+   zahájit jednání vedoucí k získání těchto archiválií nebo
    zaznamenat pro účely archivní pomůcky jejich existenci,
 
 d) zjistit na základě evidence NAD, zda část archiválií téhož původce
@@ -615,8 +612,8 @@ e) provést rozbor obdobných archivních souborů a jejich zpracování ve
 
 f) ověřit, zda byl archivní soubor nebo jeho část v minulosti již
    archivně zpracován, např. v jiném archivu (nejlepší srovnání umožňuje
-   sbírka archivních pomůcek odboru archivní správy a spisové služby MV),
-   zajistit archivní pomůcky (i neschválené), předávací soupisy, spisové
+   ústřední evidence NAD), zajistit archivní pomůcky (i neschválené), předávací
+   soupisy, spisové
    plány apod.,
 
 g) zběžně provést průzkum archivního souboru, archivní registratury
@@ -674,7 +671,7 @@ h) delimitace předarchivního dohledu včetně korespondence s archivy,
 i) záznamy o převedení do péče jiného archivu, záznamy o uložení
    archivního souboru v rámci organizačních jednotek archivu,
 
-j) smlouvy týkající se archivního souboru např. smlouvy o úschově, kupní
+j) smlouvy týkající se archivního souboru, např. smlouvy o úschově, kupní
    a darovací smlouvy, smlouvy upravující autorské právo k archiváliím,
    doklady o restituci archiválií,
 
@@ -738,8 +735,8 @@ d) podle druhu archiválií (ne zcela přesně též podle diplomatických
    kategorií) v případě středověkých a některých raně novověkých archivních
    souborů,
 
-e) podle společného znaku abecedně, chronologicky, nebo teritoriálně
-   (např. čísla domu, osobního jména, názvu státu – uplatní se na série
+e) podle společného znaku abecedně, chronologicky nebo teritoriálně (např.
+   čísla domu, osobního jména, názvu státu – uplatní se na série
    tvořené typovými spisy),
 
 f) podle klíčových slov u nemanipulovaných elektronických dokumentů
@@ -754,8 +751,8 @@ chronologicko-numerických řad).
 Přeznačení celých skupin jednoho spisového znaku na jiný (bez narušení
 vazby uvnitř registratury reprezentované registraturními pomůckami,
 případně vzájemnými odkazy v textu jednotlivých dokumentů), stejně jako
-zatřídění archiválií bez označení do existujícího schématu se nepovažuje
-za umělou manipulaci.
+zatřídění archiválií bez označení do existujícího schématu, se nepovažuje za
+umělou manipulaci.
 
 Vyřazení z důvodu přehodnocení významu, přesun a převedení archiválií do péče jiného archivu
 ------------------------------------------------------------------------------------------------
@@ -782,8 +779,8 @@ hospodářským, právním, historickým, kulturním, vědeckým nebo informačn
 významem. Rovněž je nutné respektovat ustanovení darovacích, kupních a
 depozitních smluv a objektivizační kritéria pro výběr archiválií
 stanovená zákonem o archivnictví a spisové službě. Samozřejmá je znalost
-agend původce a jeho úřadování. Každá vnitřní skartace musí být
-zaznamenaná v evidenci vnitřních změn a na evidenčním listu NAD.
+agend původce a jeho úřadování. Každá vnitřní skartace musí být zaznamenána v
+evidenci vnitřních změn a na evidenčním listu NAD.
 
 Rozlišují se dva druhy vnitřní skartace:
 
@@ -838,7 +835,7 @@ pomůcek v různých podobách obsaženy. Významnou úlohu totiž hrají při
 vyhledávání fyzických, ale i digitálních archiválií, které je nutné pro
 jejich zpřístupňování. Evidenční jednotky v archivní pomůcce tak
 umožňují propojit intelektuálně vytvořené úrovně popisu s archiváliemi a
-umožnit jejich vyhledání v depozitáři.
+vyhledat je v depozitáři.
 
 Rozdělení evidenčních jednotek
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -853,8 +850,8 @@ počítání a vykazování množství archiválií. Dílčí evidenční jednot
 upřesňují hlavní evidenční jednotku. Uvádějí se vždy u zpracovaných
 archiválií a v archivních pomůckách. Tam, kde jsou evidenční jednotky
 bez dalšího zpracování jednoznačné a určitelné, uvádějí se i u
-nezpracovaných archiválií. Tento postup se doporučuje vždy, kdy je to
-možné mj. z důvodu předcházení odcizení, identifikace nestabilních
+nezpracovaných archiválií. Tento postup se doporučuje vždy, kdy je to možné,
+mj. z důvodu předcházení odcizení, identifikace nestabilních
 materiálů, ochrany technických nosičů a dat na nich uchovávaných atd.
 Součet počtu zpracovaných, resp. inventarizovaných dílčích evidenčních
 jednotek vždy odpovídá počtu zpracovaných, resp. inventarizovaných
@@ -867,9 +864,9 @@ Evidenční jednotky se člení na jednotky pro:
 
 a) **nezpracované archiválie**, kterými jsou balíky a kartony, datasety
    (datové balíčky); u nezpracovaných kinematografických filmů a zvukových
-   archiválií se uvádí rovněž zjistitelné jednotliviny, kterými jsou
-   filmové pásy, jiné nosiče analogových záznamů, a nosiče digitálních
-   záznamů, resp. fonografické válečky, fonografické dráty, gramofonové
+   archiválií se uvádějí rovněž zjistitelné jednotliviny, kterými jsou
+   filmové pásy, jiné nosiče analogových záznamů a nosiče digitálních záznamů,
+   resp. fonografické válečky, fonografické dráty, gramofonové
    desky, matrice, magnetofonové pásky, audiokazety a kompaktní disky,
 
 b) **zpracované archiválie**, které jsou dále členěny na:
@@ -943,7 +940,7 @@ principů:
 
 Jako evidenční jednotky pro nezpracované archiválie se používají balíky,
 kartony a datasety (datové balíčky); u nezpracovaných kinematografických
-filmů a zvukových archiválií se uvádí rovněž zjistitelné jednotliviny,
+filmů a zvukových archiválií se uvádějí rovněž zjistitelné jednotliviny,
 kterými jsou filmové pásy, jiné nosiče analogových záznamů, nosiče
 digitálních záznamů, fonografické válečky, fonografické dráty,
 gramofonové desky, matrice, magnetofonové pásky, audiokazety (analogové
@@ -971,20 +968,34 @@ archiválie na nestabilních materiálech, které samy podlehnou zničení, a
 proto se místo nich jako originály vykazují jejich kopie.
 
 Grafické listy a kresby a jejich reprodukce tvořící část dokumentu, u
-něhož byla primární rovina textová, a grafika plnila funkci doprovodnou
+něhož byla primární rovina textová a grafika plnila funkci doprovodnou
 (např. ilustrace v knihách, veduty na tovaryšských listech, grafika na
-pozvánkách, v záhlaví dopisů, na diplomech apod.) se evidují samostatně
-pouze tehdy, pokud byly od původního nosiče záznamu uměle odděleny a
+pozvánkách, v záhlaví dopisů, na diplomech apod.), se evidují samostatně pouze
+tehdy, pokud byly od původního nosiče záznamu uměle odděleny a
 nelze je k němu již zařadit. V opačném případě je evidujeme společně s
 jejich nosičem v příslušné skupině (například tisky).
+
+Skutečnost, zda je archiválie evidována jako příslušná evidenční jednotka
+pro jednotliviny nebo nikoli, nemá výhradní vliv na identifikaci typu
+(druhu) archiválie dle konkrétních vnějších a vnitřních znaků a její popis
+v pořádacích softwarech prostřednictvím prvků popisu a rolí entit
+určených pro danou evidenční jednotku. Také jednotlivosti, části
+jednotlivostí nebo složky, které nejsou vykazovány jako evidenční
+jednotky pro jednotliviny (např. fotografie, technické výkresy nebo tisky
+ve spisech), jsou v závislosti na konkrétní hloubce popisu a druhu
+archivní pomůcky popisovány prvky popisu a rolemi entit, které jsou
+stanoveny pro daný typ (druh) archiválie, jako by se jednalo o příslušnou
+evidenční jednotku.
 
 Druhy evidenčních jednotek
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Pro vymezení evidenčních jednotek v archivní praxi jsou důležité
+Pro vymezení evidenčních jednotek a druhů archiválií v archivní praxi jsou
+důležité
 definice těchto evidenčních jednotek, případně jejich podrobnější
 charakteristika a další metodická hlediska. Správné vymezení evidenčních
-jednotek má zásadní význam, neboť zajišťuje srovnatelnost údajů.
+jednotek a druhů archiválií má zásadní význam, neboť zajišťuje srovnatelnost
+údajů v evidenci archiválií a archivním popisu.
 
 1. Listiny do roku 1850
 ^^^^^^^^^^^^^^^^^^^^^^^
@@ -1021,7 +1032,7 @@ neevidují a nevykazují cenné papíry (akcie, obligace, směnky atd.).
 Listiny, které jsou součástí jiné archiválie (např. inserty a transumpty
 v listinách, opisy listin v úředních knihách a jiných rukopisech,
 listiny vložené do spisu – např. stejnopisy smluv, nevyzvednuté osobní
-doklady apod.) se jako jednotliviny neevidují a považují se za její
+doklady apod.), se jako jednotliviny neevidují a považují se za její
 část. Listiny uložené v kartonech se vykazují jako jednotliviny a
 kartony, ve kterých jsou tyto listiny uloženy, se v tomto případě jako
 evidenční jednotky nevykazují. Jako listiny do roku 1850 se neevidují
@@ -1083,8 +1094,8 @@ Mezi obecné znaky úředních knih patří:
   knih veřejného charakteru rovná platnosti listin nebo jiných dokumentů
   právní povahy.
 
-• Forma a struktura zápisů je volena tak, aby v plné míře zajišťovala
-  jejich průkaznost a reprodukovala podstatné součásti předlohy (nejedná
+• Forma a struktura zápisů jsou voleny tak, aby v plné míře zajišťovaly jejich
+  průkaznost a reprodukovaly podstatné součásti předlohy (nejedná
   se tedy pouze o evidenční záznam, který je vlastní registraturním
   pomůckám).
 
@@ -1194,14 +1205,14 @@ archiválie svázány do konvolutu, považuje se za jeden rukopis celý
 svazek, v elektronické podobě obdobně celý dataset (datový balíček).
 Rukopis tvořený několika svazky nebo částmi, které tvoří z hlediska
 autorského záměru jeden formálně a obsahově uzavřený celek a je
-zpravidla spojen společným názvem se vykazuje jako jedna evidenční
+zpravidla spojen společným názvem, se vykazuje jako jedna evidenční
 jednotka. Pokud nejsou rukopisy rozčlenitelné na jednotlivé rukopisy
 (díla), evidují se v kartonech nebo fasciklech. U rukopisů v digitální
 podobě se dále uvádí velikost v bytech.
 
 Mezi rukopisy jsou zařazovány i hudebniny. Hudebniny jsou rukopisné i
-tištěné notové záznamy hudby včetně historických typů písemností jako
-jsou liturgické knihy s notací, kancionály, zpěvníky. Za hudebninu lze
+tištěné notové záznamy hudby včetně historických typů písemností, jako jsou
+liturgické knihy s notací, kancionály, zpěvníky. Za hudebninu lze
 považovat i slovesné záznamy textů, jejichž nápěvy jsou obecně známé či
 na ně odkazují. Jako evidenční jednotky se hudebniny evidují jako
 rukopisy. Pokud nejsou hudebniny rozčlenitelné na jednotlivé rukopisy
@@ -1221,8 +1232,8 @@ Dílčí evidenční jednotky jsou definovány následovně:
 
 **4.1 Podací protokoly/deníky** jsou základní evidenční pomůckou pro
 vedení spisové služby v listinné podobě. Podací protokoly/deníky
-podléhaly v minulosti značné variabilitě, která se projevovala i v
-názvech těchto regis­traturních pomůcek (exhibitní/expeditní jednací
+podléhaly v minulosti značné variabilitě, která se projevovala i v názvech
+těchto registraturních pomůcek (exhibitní/expeditní jednací
 protokoly, protokoly výpravny, knihy kmenových listů, knihy spisových
 značek, knihy pošty apod.). Podací protokoly/deníky jsou vedeny v
 chronologické posloupnosti. Zpravidla mají ustálenou formu, jsou vedeny
@@ -1249,7 +1260,7 @@ podle uložení ve spisovně, popřípadě s dalším vnitřním členěním.
 **4.4 Repertáře** jsou pomocné registraturní pomůcky umožňující hledání
 spisů nebo listin určité registratury nebo její části podle abecedně
 nebo chronologicky seřazených osobních jmen či věcných hesel. Od indexu
-se liší tím, že vedle jména uvádí také stručně obsah spisu nebo listiny.
+se liší tím, že vedle jména uvádějí také stručně obsah spisu nebo listiny.
 
 5. Kartotéky
 ^^^^^^^^^^^^
@@ -1264,21 +1275,21 @@ jednotlivina.
 6. Typáře a jejich samostatné otisky
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Evidenční jednotka označuje celkový počet typářů a otisků, vzniklých
-jejich aplikací. Typáře jsou trojrozměrné předměty, jejichž otištěním se
+Evidenční jednotka označuje celkový počet typářů a otisků vzniklých jejich
+aplikací. Typáře jsou trojrozměrné předměty, jejichž otištěním se
 dociluje reprezentace jejich majitele za účelem ověřování, uzavírání či
 jiného označení dokumentů. Jde především o pečetidla a razítka, dále
 např. razidla, raznice pro slepotisk apod. Typáře se jako jednotliviny
-evidují vždy, jejich otisky pouze pokud jsou samostatné, tj. nejsou
+evidují vždy, jejich otisky pouze tehdy, pokud jsou samostatné, tj. nejsou
 součástí jiné jednotliviny. Hlavní evidenční jednotka se dělí na dílčí
 evidenční jednotky: pečetidla, razítka, samostatné pečetě, odlitky a
 otisky:
 
 **6.1 Pečetidlem (razidlem, raznicí apod.)** je zpravidla kovová deska,
 obvykle zasazená do držadla, která nese negativní obraz, jehož otištěním
-do pečetní hmoty (pečetě), nebo do psací látky dokumentu (razidla,
-raznice), tzn. přímo v dokumentu či na zálepce (tzv. slepotisk, slepé
-pečeti) se dociluje pozitivního obrazu.
+do pečetní hmoty (pečetě) nebo do psací látky dokumentu (razidla,
+raznice), tzn. přímo v dokumentu či na zálepce (tzv. slepotisk, slepé pečetě),
+se dociluje pozitivního obrazu.
 
 **6.2 Razítkem** je pryžová nebo kovová deska, zpravidla zasazená do
 držadla, s aplikovaným negativním obrazem, jíž se dociluje otištění na
@@ -1299,8 +1310,8 @@ a) tvoří-li specializované sbírky, obsahující především originály peč
 b) nacházejí-li se ve sbírkách jiného vymezení, ale mají povahu popsanou
    v předchozím odstavci,
 
-c) tvoří-li samostatnou část archivního fondu (např. vzorové otisky
-   typářů), používaných v dané době původcem, evidence nově zavedených
+c) tvoří-li samostatnou část archivního fondu (např. vzorové otisky typářů,
+   používaných v dané době původcem, evidence nově zavedených
    typářů s jejich otisky, reprodukcemi apod. s poznamenáním o jejich
    vyřazení, úředně nahlášené ztrátě, zneplatnění apod.).
 
@@ -1325,8 +1336,8 @@ zachovací listy, výuční listy, osobní doklady, statuty a stanovy
 organizací a spolků, soudní a notářské dokumenty. Prostřednictvím
 kartonů se eviduje také sbírka listin k pozemkové knize, bez ohledu na
 to, zda je vázána či nikoliv. Mezi kartony se nezapočítávají ty, v nichž
-jsou uloženy výhradně jednotliviny. Pokud jsou v jednom kartonu společně
-uloženy výše uvedené nezpracované archiválie společně se zpracovanými,
+jsou uloženy výhradně jednotliviny. Pokud jsou v jednom kartonu uloženy výše
+uvedené nezpracované archiválie společně se zpracovanými,
 evidují se dva kartony – jeden nezpracovaný a jeden zpracovaný.
 
 8. Fascikly
@@ -1339,13 +1350,13 @@ materiálu), korespondence, účtů, technické dokumentace (nikoli však
 samostatných plánů a technických výkresů, které jsou vykazovány jako
 jednotliviny), hudebnin (pokud nejsou vykazovány jako rukopisy),
 výstřižků apod. Ve fasciklech se evidují rovněž archiválie vztahující se
-k méně významným právním aktům např. zhostné listy, tzv. zachovací
+k méně významným právním aktům – např. zhostné listy, tzv. zachovací
 listy, výuční listy, osobní doklady a statuty a stanovy organizací a
 spolků, soudní a notářské dokumenty, které nemohou být pro své rozměry
 evidovány v kartonech.
 
-9. Mapy, atlasy, technické výkresy, grafické listy, kresby
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+9. Mapy, atlasy, technické výkresy, grafické listy, kresby, malby
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Uvádí se celkový počet kusů jednotlivých map a mapových děl, atlasů,
 plánů, technických výkresů, grafických listů a kreseb. Do dílčích
@@ -1382,8 +1393,8 @@ V případě plánů zobrazujících urbanizované území (zpravidla město,
 dvory, pozemky, plány zobrazující zasazení budov v krajině apod.),
 ortofotomap a souborů kolmých leteckých snímků pořizovaných podle
 pravidel fotogrammetrie se postupuje analogicky jako u mapových děl.
-Šikmé letecké snímky jsou považovány za fotografie, pokud mají formu
-pohlednic (nikoli pravých fotografií), vykazují se jako pohlednice. U
+Šikmé letecké snímky jsou považovány za fotografie; pokud mají formu pohlednic
+(nikoli pravých fotografií), vykazují se jako pohlednice. U
 map v digitální podobě se uvádí počet, v poznámce je uvedena bližší
 charakteristika (geografický informační systém, ortofotomapa, kolmý
 letecký snímek apod.) a velikost v bytech.
@@ -1399,8 +1410,8 @@ náležitosti (doprovodný text, rejstříky), což jej odlišuje od souboru
 map. Atlasy se vykazují jako jednotliviny. Atlasy se nevykazují jako
 staré tisky.
 
-**9.3 Technický výkres** je výkres nebo skupina výkresů používaná v
-technických oborech, vytvořený ve vhodně zvoleném měřítku, zpravidla s
+**9.3 Technický výkres** je výkres nebo skupina výkresů používaná v technických
+oborech, vytvořená ve vhodně zvoleném měřítku, zpravidla s
 kótami. Obsahuje všechny informace nezbytné pro výrobu stroje, přístroje
 a jiného výrobku či jeho součásti a pro realizaci stavby či její části.
 Do této kategorie lze zařadit i výkresy, které nevznikají s cílem výroby
@@ -1417,7 +1428,7 @@ listů a vázaných souborů (cyklů), sérií a alb. Do poznámky se uvede, zda
 jde o soubor, sérii, album apod. Zde se uvádí i užitá grafika (ex
 libris), ilustrace vytržené z knih apod., nikoli však plakáty.
 
-**9.5 Kresba** je výtvarné dílo, které je vytvářeno množstvím kresebných
+**9.5 Kresba, malba** je výtvarné dílo, které je vytvářeno množstvím kresebných
 pomůcek na dvourozměrné médium. Uvádí se počet jednotlivých kreseb a
 jejich svázaných souborů (konvoluty), bez ohledu na to, zda jde o základ
 pro následnou malbu jinou výtvarnou technikou, nebo o samostatné
@@ -1448,8 +1459,8 @@ kopírováním z fotografického filmu či desky na světlocitlivý papír. Jako
 fotografie na papírové podložce se rovněž eviduje „pravá fotografie“,
 což je označení pro fotografii, která na první pohled nese znaky
 poštovní korespondence (tj. z jedné strany obraz a z druhé strany místo
-pro psaný vzkaz), avšak je zhotovena fotografickou cestou nikoliv
-tiskovou technikou. Dále lze jako fotografie na papírové podložce
+pro psaný vzkaz), avšak je zhotovena fotografickou cestou, nikoliv tiskovou
+technikou. Dále lze jako fotografie na papírové podložce
 evidovat tisky digitálních či digitalizovaných fotografií tištěné pomocí
 fototiskáren, plotrů a jiných zařízení. Patří sem i fotografická tabla,
 pokud byla zhotovena fotografickou cestou jako jeden kus snímku.
@@ -1474,7 +1485,7 @@ předlohy/objektu, na němž jsou světla předlohy tonálně převrácená
 obrazového pole 6×6 cm, případně velikosti odvozené (typicky 6×9 cm,
 6×4,5 cm). Svitek může být rozstříhán na jednotlivá obrazová pole nebo
 pásy o několika obrazových polích. V tom případě se počítá každé
-jednotlivé rozstříhané pole, nebo pás jako jeden kus a v poznámce k
+jednotlivé rozstříhané pole nebo pás jako jeden kus a v poznámce k
 evidenční jednotce se uvede, zda jde o pásy nebo pole. Svitkové filmy
 jsou neperforované.
 
@@ -1483,7 +1494,7 @@ světlocitlivou vrstvou. Normalizovaný formát obrazového pole je 36×24
 mm, případně menší (typicky 24×24 mm, 18×24 mm u kinofilmu o šířce 35
 mm) a pás obsahuje obvykle 36 obrazových polí. Pás může být rozstříhán
 na jednotlivá obrazová pole nebo pásy o několika obrazových polích. V
-tom případě se počítá každé jednotlivé rozstříhané pole, nebo pás jako
+tom případě se počítá každé jednotlivé rozstříhané pole nebo pás jako
 jeden kus a v poznámce k evidenční jednotce se uvede, zda jde o pásy
 nebo pole. Kinofilmy mají jednostrannou nebo oboustrannou perforaci.
 Mezi kinofilmy řadíme i stereokotoučky, přičemž se uvádí počet kotoučků.
@@ -1493,13 +1504,18 @@ V poznámce k evidenční jednotce se zapíše, že jde o stereokotoučky.
 fotografického (termografického nebo vezikulárního) filmu (plast) s
 mikrozáznamy.
 
-**10.7 Mikrofiš** je listový film (plast) s mikrozáznamy uspořádanými do
-řádek a sloupců. Dále zpravidla obsahuje okem čitelný titulek s
+**10.7 Mikrofiš** je listový film (plast) s mikrozáznamy uspořádanými do řádků
+a sloupců. Dále zpravidla obsahuje okem čitelný titulek s
 identifikačními údaji.
 
 **10.8 Fotoalbum** je způsob adjustace fotografií na papírové podložce v
 podobě vázané knihy nebo na volných listech určených k prohlížení
-fotografií.
+fotografií. Do této evidenční jednotky patří také fotografické
+knihy/fotoknihy, jako způsob prezentace vytištěných digitálních nebo
+digitalizovaných fotografií v podobě vázané knihy nebo uceleného souboru
+volných listů, které byly zhotoveny zpravidla v jednom nebo omezeném
+počtu exemplářů. Jako fotoalba/fotoknihy se neevidují hromadně šířené
+fotografické publikace, které se vykazují jako tisky.
 
 **10.9 Digitální fotografie** je evidenční jednotka pro zpracované
 archiválie označující fotografickou archiválii vzniklou digitálně a
@@ -1521,8 +1537,8 @@ evidenčních jednotek:
 **11.1 Filmových pásů** (případně počet zvukových a kombinovaných pásů).
 
 Pokud jsou v archivním souboru filmy s různou šíří, vzhledem k možnosti
-jejich zpřístupnění se zapisují do samostatných dílčích evidenčních
-jednotek např. filmové pásy A1 (v poznámce – 8 mm), filmové pásy A2 (v
+jejich zpřístupnění se zapisují do samostatných dílčích evidenčních jednotek,
+např. filmové pásy A1 (v poznámce – 8 mm), filmové pásy A2 (v
 poznámce – 16 mm).
 
 **11.2 Jiných nosičů analogových záznamů.**
@@ -1550,7 +1566,7 @@ Kinematografická díla a záznamy v digitální podobě se uvádějí zvlášť
 uložené na přenosných výměnných datových nosičích a mimo tyto nosiče.
 Důvodem je skutečnost, že zatímco u kinematografických záznamů na nosiči
 není povinný údaj o velikosti, protože není vždy zjistitelný, u
-kinematografických záznamů bez nosiče, je tento údaj zjistitelný vždy.
+kinematografických záznamů bez nosiče je tento údaj zjistitelný vždy.
 Dalším důvodem je rozdílnost péče o tyto druhy archiválií. U záznamů v
 digitální podobě se uvádí jejich velikost v bytech. Jako doplňková
 informace v poznámce (ve zvláštním sloupci) se uvádí u filmových záznamů
@@ -1575,8 +1591,6 @@ audiovizuální díla určená pro televizní vysílání.
 Zvukové archiválie obsahují jakýkoliv zvukový záznam v analogové či
 digitální podobě uložený na záznamovém médiu bez ohledu na jeho vnější
 podobu nebo v datovém souboru.
-
-Zvukové archiválie se dělí na tyto typy evidenčních jednotek:
 
 U nezpracovaných archiválií se uvádějí počty následujících typů
 evidenčních jednotek:
@@ -1623,8 +1637,8 @@ magnetofonový pásek, CD, DVD atd.). U zpracovaných archiválií se uvádí
 počet zvukových děl a dalších zvukových záznamů (obecně Zvukové
 záznamy), a to zvlášť v analogové a zvlášť v digitální podobě. Počet
 zvukových záznamů se uvádí u jednotlivých evidenčních jednotek
-vymezených podle typu nosičů. Zvuková díla a záznamy v digitální podobě
-se uvádějí zvlášť na uložené na přenosných výměnných datových nosičích a
+vymezených podle typu nosičů. Zvuková díla a záznamy v digitální podobě se
+uvádějí zvlášť uložené na přenosných výměnných datových nosičích a
 mimo tyto nosiče. U digitálních zvukových záznamů se uvádí velikost v
 bytech. Jako doplňková informace v poznámce (ve zvláštním sloupci) se
 uvádí u analogových zvukových záznamů počet nosičů.
@@ -1641,7 +1655,8 @@ Do této evidenční jednotky se zahrnují vydané rozmnoženiny určené k
 šíření (zpravidla veřejnému), pokud nejsou součástí spisů. Z těchto
 důvodů mezi tisky náleží i rukopisné plakáty. Do evidenční jednotky se
 nezahrnují knihy, monografie a periodika, které jsou součástí archivních
-knihoven. Mezi tisky neřadíme hudebniny, technickou dokumentaci, mapy,
+knihoven. Mezi tisky neřadíme tištěná úřední akta, hudebniny, technickou
+dokumentaci, mapy,
 atlasy, grafické listy a případné další archiválie, které jsou
 vykazovány jako samostatné evidenční jednotky, případně dílčí evidenční
 jednotky.
@@ -1669,7 +1684,7 @@ nebo s textem dopsaným rukou, předchůdce deskotisku a knihtisku z konce
 letákové noviny a nábožensko-politické pamflety, resp. masová kázání.
 
 **13.2 Tisky po roce 1800** jsou neperiodické publikace, tedy
-rozmnoženiny literárních, vědeckých, nebo uměleckých děl úředního i
+rozmnoženiny literárních, vědeckých nebo uměleckých děl úředního i
 neúředního charakteru určené k veřejnému šíření, které jsou vydány
 jednorázově, popřípadě nejvýše jednou ročně (ročenky) anebo po částech i
 častěji. Pokud tvoří jeden celek, pak je tento celek jednou evidenční
@@ -1685,8 +1700,8 @@ Pro tisky do roku 1800 a po roce 1800 platí tato **společná pravidla**:
   svazek obsahující několik přívazků či přítisků. Dokument z několika
   svazků nebo částí, které tvoří z hlediska autorského nebo vydavatelského
   záměru jeden formálně a obsahově uzavřený celek a je zpravidla spojen
-  společným názvem (vícesvazkové dílo, např. encyklopedie) se vykazuje
-  jako jedna evidenční jednotka.
+  společným názvem (vícesvazkové dílo, např. encyklopedie), se vykazuje jako
+  jedna evidenční jednotka.
 • Jako evidenční jednotky se neevidují tisky, které jsou součástí spisů.
 • Mezi tisky po roce 1800 se rovněž nepočítají korekturní kartáčové
   otisky, separátní otisky článků, výstřižky novin a časopisů po roce
@@ -1807,7 +1822,7 @@ peníze, tj. platidla kovová (mince) a papírová (bankovky, státovky),
 méně pak nouzové, výtěžkové a obchodní peníze, příležitostné mince,
 střelecké, školní aj. odměny, platební peníze, peněžní náhražky
 (potvrzenky, chudinské peníze, stravenky, poukázky na zboží, přídělové
-doklady). Předměty napodobující formu mincí (početní mince, žetony
+doklady). Patří sem i předměty napodobující formu mincí (početní mince, žetony
 pamětní i výherní, kovové známky platební a identifikační) či jejich
 vnější vzhled – medaile (pamětní, portrétní), plakety (většinou obdélné
 a jednostranné) a jiné příležitostné ražby, novoražby, faksimile
@@ -1826,7 +1841,7 @@ provedení (klenot v podobě kříže, medailonu, řádová hvězda a další
 doplňky, řetězy, náprsní velkostuhy, nákrční stuhy, řetízky, stužky pro
 medailon). Dále sem patří vyznamenání odvozená z řádových dekorací
 (stužka se zavěšeným křížem, medailonem, hvězdou) podobná předmětům
-numismatické povahy (pamětní mince, medaile a plakety v kazetách atd.),
+numizmatické povahy (pamětní mince, medaile a plakety v kazetách atd.),
 ceny (vědecké, umělecké, sportovní), skulptury či jiné předměty umělecké
 či uměleckořemeslné povahy a odznaky. Vyznamenání, ceny a odznaky
 většinou nejsou děleny do tříd, ale stupně se rozlišují např. podle
@@ -1838,7 +1853,7 @@ podobě (obdélníkové stužky).
 Uvádí se vždy počet zpracovaných předmětů faleristické povahy,
 specifikace evidovaných předmětů je vždy uvedena v poznámce. Předmět
 numizmatické nebo faleristické povahy, k němuž je dochován spisový
-materiál (například dekret o vydání) se eviduje jako karton, fascikl
+materiál (například dekret o vydání), se eviduje jako karton, fascikl
 nebo balík.
 
 **17.3 Jiné** **–** do této dílčí evidenční jednotky se zařazují všechny
@@ -1896,8 +1911,8 @@ Seznam zkratek používaných pro evidenční jednotky (tučně jsou vyznačeny 
 +--------------+-------------------------------------------------+-------------+
 | **8.**       | **Fascikly**                                    | fas         |
 +--------------+-------------------------------------------------+-------------+
-| **9.**       | **Mapy, technické výkresy, grafické listy,      |             |
-|              | kresby**                                        |             |
+| **9.**       | **Mapy, atlasy, technické výkresy, grafické     |             |
+|              | listy, kresby, malby**                          |             |
 +--------------+-------------------------------------------------+-------------+
 | 9.1          | Mapy                                            | map         |
 +--------------+-------------------------------------------------+-------------+
@@ -1907,7 +1922,7 @@ Seznam zkratek používaných pro evidenční jednotky (tučně jsou vyznačeny 
 +--------------+-------------------------------------------------+-------------+
 | 9.4          | Grafické listy                                  | gli         |
 +--------------+-------------------------------------------------+-------------+
-| 9.5          | Kresby                                          | kre         |
+| 9.5          | Kresby, malby                                   | kre         |
 +--------------+-------------------------------------------------+-------------+
 | **10.**      | **Fotografické archiválie**                     |             |
 +--------------+-------------------------------------------------+-------------+
@@ -2001,50 +2016,44 @@ Archivní pomůcka slouží jak archivářům, tak badatelům. Za platné
 archivní pomůcky se považují pouze ty, které byly schváleny a jsou
 evidovány v evidenci NAD. Poté se předkládají badatelům.
 
-Archivní pomůcky se vytvářejí a zpřístupňují badatelům v listinné i v
-digitální podobě. Listinné pomůcky se badatelům předkládají v badatelně
-archivu. V této podobě jsou přístupné rovněž pomůcky v ústřední knihovně
-pomůcek spravované odborem archivní správy a spisové služby Ministerstva
-vnitra. Zpřístupnění pomůcek této knihovny podléhá badatelskému řádu.
-Pomůcky v digitální podobě mohou být zpřístupněny na monitorech v
-badatelně archivu nebo dálkovým přístupem prostřednictvím webového
+Archivní pomůcky se vytvářejí a zpřístupňují badatelům v listinné i v digitální
+podobě. Badatelům jsou k dispozici v badatelně archivu nebo dálkovým přístupem
+prostřednictvím webového
 rozhraní. Archivní pomůcky v digitální podobě mají zpravidla
 standardizovanou podobu a jejich údaje mohou být využívány při tvorbě
 šířeji koncipovaných informačních systémů. Ve výjimečných případech
 archivní pomůcky nabývají podoby standardní publikace, ať v listinné
 nebo digitální podobě. Archiv nebo kulturně vědecká instituce, která
 popisované archiválie vede v základní nebo druhotné evidenci NAD,
-uchovává příslušnou archivní pomůcku v obou podobách. Archivní pomůcky
-primárně vznikají v českém jazyce, v případě potřeby je přípustné
+uchovává příslušnou archivní pomůcku primárně v digitální podobě, popřípadě též
+v listinné podobě. Archivní pomůcky původně vznikají v českém jazyce, v případě
+potřeby je přípustné
 vytváření cizojazyčných mutací, které se v evidenci NAD evidují jako
 samostatné archivní pomůcky.
 
+Druhy archivních pomůcek
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
 Archivní pomůcky se člení na základní, speciální a referenční:
 
-a) **Základními** archivními pomůckami jsou prozatímní inventární
-   seznam, manipulační seznam prvního a druhého typu, inventář, dílčí
-   inventář a katalog. Prozatímní inventární seznam a manipulační seznam
-   prvního i druhého typu jsou považovány za prozatímní pomůcky v tom
-   smyslu, že v delším časovém horizontu se předpokládá jejich nahrazení
-   pomůckami vyššího typu (inventář, katalog). Základní archivní pomůcky se
-   vytvářejí nejčastěji, jejich struktura má univerzální ustálenou podobu,
-   kterou lze aplikovat na většinu archivních souborů. Archiválie vedené v
-   prozatímním inventárním seznamu a manipulačním seznamu prvního a druhého
-   typu se považují za zpracované, ale neinventarizované. Archiválie vedené
-   v dílčím inventáři, inventáři nebo katalogu jsou považovány za
-   inventarizované. Tato základní pravidla přinesla zcela novou definici
-   manipulačního seznamu a významně pozměnila definici inventáře a
-   katalogu. Tato skutečnost nemá však žádný vliv na platnost schválených
-   archivních pomůcek vytvořených podle dřívějších předpisů (inventář,
-   prozatímní inventární seznam, sdružený a skupinový inventář, katalog).
+a) **Základními** archivními pomůckami jsou manipulační seznam, inventář
+   a katalog. Základní archivní pomůcky se vytvářejí nejčastěji, jejich
+   struktura má univerzální ustálenou podobu, kterou lze aplikovat na
+   většinu archivních souborů. Archiválie vedené v manipulačním seznamu se
+   považují za zpracované, ale neinventarizované. Archiválie vedené
+   v inventáři nebo katalogu jsou považovány za inventarizované. Základní
+   pravidla přinesla nové definice manipulačního seznamu, inventáře
+   a katalogu, nebo je významně pozměnila. Tato skutečnost nemá však žádný
+   vliv na platnost schválených archivních pomůcek vytvořených podle
+   dřívějších předpisů (prozatímní inventární seznam, inventář, dílčí
+   inventář, sdružený a skupinový inventář, katalog).
 
 b) **Speciálními** archivními pomůckami jsou rejstřík, tematický
-   katalog, soupis archiválií a tematický rejstřík.
-
-   Vyhotovují se pouze tam, kde je to účelné, tedy ve speciálních
-   případech. Mohou se vztahovat k jednomu (rejstřík, soupis archiválií) i
-   více archivním souborům (soupis archiválií, tematický katalog, tematický
-   rejstřík). Archivní soubory nebo jejich části popsané pomocí speciálních
+   katalog, soupis archiválií a tematický rejstřík. Vyhotovují se pouze
+   tam, kde je to účelné, tedy ve speciálních případech. Mohou se
+   vztahovat k jednomu (rejstřík, soupis archiválií) i více archivním
+   souborům (soupis archiválií, tematický katalog, tematický rejstřík).
+   Archivní soubory nebo jejich části popsané pomocí speciálních
    archivních pomůcek nemají vnitřní vertikální členění, nejsou členěny do
    sérií. Archiválie opatřené speciální archivní pomůckou jsou považovány
    za inventarizované.
@@ -2057,234 +2066,165 @@ c) **Referenčními** archivními pomůckami jsou soupis fondů, popis fondu,
    nevytvářejí. Podchycení archiválií pomocí referenčních pomůcek se
    neprojevuje ve výkazu zpracovanosti archiválií.
 
-
 Následující text uvádí formální náležitosti jednotlivých typů archivních
-pomůcek (strukturu vlastního popisu archiválií **uvádí kapitola 4 a
-5**). U archivních pomůcek v digitální podobě se všude tam, kde jsou
-podrobně charakterizovány údaje obsažené např. na titulní stránce, v
-tiráži apod. automaticky předpokládá výskyt zmíněných údajů v metadatech
-archivní pomůcky. V závislosti na konkrétním technickém řešení mohou být
-některé části úvodu inventáře v elektronické podobě řešeny odkazem na
-údaje z jiných registrů (např. registru původců apod.).
+pomůcek (strukturu vlastního popisu archiválií uvádějí **kapitoly 4
+a 5**). U archivních pomůcek v digitální podobě jsou zmíněné údaje
+obsaženy v metadatech archivní pomůcky. V závislosti na konkrétním
+technickém řešení mohou být některé části pomůcek v digitální podobě
+řešeny odkazem na údaje z jiných registrů (např. registru původců apod.).
 
-**Prozatímní inventární seznam** je základní seznam všech inventárních
-jednotek archivního souboru nebo jeho částí vycházející z původního
-uspořádání zpracovaných dokumentů nebo vytvořený na základě jiných
-vnitřních vazeb mezi inventárními jednotkami uvnitř archivního souboru s
-uvedením evidenčních jednotek, pořízený pro evidenci archivního
-materiálu a k orientaci v jeho obsahu. Má titulní list a tiráž.
-Prozatímní inventární seznam je prozatímní pomůckou, v delším časovém
-období se předpokládá jeho nahrazení inventářem nebo vyšším typem
-archivní pomůcky.
-
-Nevýhodou prozatímního inventárního seznamu je ne vždy jasné vymezení
-inventárních jednotek a problémy s nestabilitou čísel inventárních
-jednotek, které často znemožňují citaci archiválií podchycených tímto
-typem archivní pomůcky. V minulosti byl tento typ pomůcky vyhotovován ve
-velkých počtech, v současnosti se naopak doporučuje redukce přeměnou
-těchto pomůcek v inventáře nebo manipulační seznamy. Od 1. 7. 2012 tento
-typ archivní pomůcky není vyhotovován.
-
-**Manipulační seznam prvního a druhého typu** je základní archivní
-pomůcka. Obdobně jako prozatímní inventární seznam má prozatímní
-charakter v tom smyslu, že v delším časovém intervalu se předpokládá
-jeho nahrazení inventářem nebo vyšším typem archivní pomůcky. Zpravidla
-vzniká jako výsledek kvalitní práce archiváře provádějícího výběr
-archiválií. Slouží do doby, než vznikne jiný typ archivní pomůcky s
-větší stálostí (např. inventář).
-
-**a) Manipulační seznam prvního typu** se vytváří k jednomu
-**přírůstku** nebo jeho části na základě seznamu popisujícího přírůstek.
-
-**b) Manipulační seznam druhého typu** se vytváří k jednomu **archivnímu
-souboru** nebo jeho části; na základě předávacího seznamu popisujícího
-přírůstek nebo na základě změn, které nastaly s archiváliemi uvnitř
-archivu, je doplněn stávající manipulační seznam; nově vzniklý
-manipulační seznam předchozí manipulační seznam plně nahrazuje.
-
-Volba prvního nebo druhého typu manipulačního seznamu je dána ohledem na
-očekávané přírůstky. Zejména u velkých fondů a u registratur, u kterých
-dochází k časté změně spisových plánů, nemusí být vždy výhodné provádět
-ihned po převzetí přírůstku manipulaci. Je vhodnější ji odložit až na
-pozdější dobu, kdy převzatý materiál bude vykazovat větší (a
-jednotnější) celistvost. Tehdy bude podroben inventarizaci. Naopak u
-fondů s méně častými přírůstky a stabilním spisovým plánem bude možné
-provádět manipulaci hned po převzetí přírůstku a každým novým
-manipulačním seznamem nahradit manipulační seznam předchozí.
-
-Manipulační seznam se vytváří podle potřeby archivu (tj. v závislosti na
-potřebě archivů provádět nahlédací a badatelskou agendu a možnosti
-takový seznam vytvořit na základě předávacího protokolu). Základem je
-elektronická podoba, která se upravuje s každým dalším přírůstkem.
-Manipulační seznamy je možno vytvářet i k sériím. Nová verze archivní
-pomůcky dostane nové číslo archivní pomůcky v NAD. Pokud zcela nahradí
-předchozí pomůcku, tato se z evidence NAD vyřadí. Jde o archivní pomůcku
-ke zpracovaným archiváliím. Zasílána je do druhotné, nikoli však
-ústřední evidence NAD. Její elektronická podoba se ukládá do IS PEvA
-podle přílohy č. 6.
+**Manipulační seznam** je základní archivní pomůcka. Zpravidla vzniká
+jako výsledek kvalitní práce archiváře provádějícího výběr archiválií
+nebo jejich uspořádání v archivu. Pořizuje se k jednomu archivnímu
+souboru nebo jeho části, a to na základě předávacího seznamu popisujícího
+přírůstek nebo jako výsledek standardní tvorby archivního popisu.
+Vytváří se podle potřeby archivu (tj. v závislosti na potřebě archivů
+provádět nahlédací a badatelskou agendu a možnosti takový seznam
+vytvořit).
 
 Manipulační seznam vždy obsahuje:
 
-1. Titulní list obsahující obdobné údaje jako titulní list inventáře a
-   typ manipulačního seznamu.
+1. Základní informace stejné jako u inventáře.
 
-2. Úvod zahrnující údaje o původci (nejméně jeho název, data existence a
-   sídlo) a předávajícím subjektu, údaje o výběru archiválií, nakládání s
-   nimi po převzetí do archivu, číslo a datum vnější změny; údaje o
-   fyzickém stavu a ošetření archiválií; záznam o vytvoření pomůcky (kdo a
-   kdy zpracoval).
+2. Informace o kontextu a struktuře, o podmínkách přístupnosti a využití
+   zahrnující údaje o původci (nejméně jeho název, data existence
+   a sídlo) a předávajícím subjektu, údaje o výběru archiválií, nakládání
+   s nimi po převzetí do archivu, číslo a datum vnější změny; údaje
+   o fyzickém stavu a ošetření archiválií; záznam o vytvoření pomůcky (kdo
+   a kdy zpracoval). **Viz kapitoly 4.3.1, 4.3.3, 4.3.5, 4.4.4, 4.7.1,
+   4.7.3, 6–10.**
 
 3. Jednotky popisu, přičemž hloubka popisu končí alespoň na úrovni
    složka, kterou tvoří hierarchicky nejnižší spisový znak nebo nejnižší
    prvek (entita) umělého schématu třídění, blíže **viz kapitolu 3.4.1**.
-   Pouze v případě manipulačního seznamu může úroveň složka obsahovat více
-   druhů evidenčních jednotek (jedná se o tzv. složku manipulačního
-   seznamu, **viz kapitolu 3.3.3**). V případě, že je rozsah archiválií ve
-   složce manipulačního seznamu větší než jeden karton, jeden DAJ, jeden
-   fascikl, nebo jiná takovému množství odpovídající jednotka s
-   přihlédnutím ke způsobu předkládání, je nutné vytvořit složky samostatně
-   pro každý druh evidenční jednotky, resp. dílčí evidenční jednotky (**viz
-   kapitolu 3.4.1**). U každé složky či podsložky se uvádí alespoň pořadové
-   číslo (průběžné číslo popisných jednotek v rámci manipulačního seznamu),
-   označení ukládací jednotky (ukládací číslo), popis obsahu, dílčí
-   evidenční jednotky a datace. Ukládacím číslem se rozumí jedinečné
-   označení evidenčních jednotek, nebo obalu, v nichž jsou uloženy.
-   Doporučuje se, aby se u manipulačního seznamu prvního typu jednalo o
-   kladná celá čísla ve více samostatných řadách a u manipulačního seznamu
-   druhého typu o kladná celá čísla v jedné řadě.
 
-4. Tiráž s údaji uváděnými jako u inventáře s výjimkou počtu jednotek
-   popisu, ale s výčtem a počtem dílčích evidenčních jednotek.
-
+V případě, že je rozsah archiválií ve složce manipulačního seznamu větší
+než jeden karton, jedna DAJ, jeden fascikl nebo jiná takovému množství
+odpovídající jednotka s přihlédnutím ke způsobu předkládání, je nutné
+vytvořit složky samostatně pro každý druh evidenční jednotky, resp.
+dílčí evidenční jednotky (**viz kapitolu 3.4.1**). U každé složky či
+podsložky se uvádí alespoň pořadové číslo (průběžné číslo jednotek
+popisu v rámci manipulačního seznamu), označení ukládací jednotky
+(ukládací číslo), popis obsahu, dílčí evidenční jednotky a datace.
+Ukládacím číslem se rozumí jedinečné označení evidenčních jednotek nebo
+obalů, v nichž jsou uloženy. Pokud se nepředpokládají zásadní změny
+hierarchie archivního souboru, je možné u jednotek popisu uvést
+referenční označení.
 
 **Inventář** je základní archivní pomůcka. Vytváří se k archivnímu
-souboru. Dílčí inventář se vytváří k uzavřené části archivního souboru
-(např. u neuzavřených archivních souborů). V inventáři i dílčím
-inventáři jsou archiválie popsány v rámci inventárního seznamu, a to v
-sériích úrovně 1 až n, složkách a jednotlivostech dle příslušného
-pořádacího schématu.
+souboru nebo jeho uzavřené části.
 
-Složky jsou členěny dle evidenčních jednotek. Platí, že maximální rozsah
-jednotky popisu pro tento typ pomůcky je 1 karton, 1 DAJ nebo jiná
-takovému množství odpovídající jednotka s přihlédnutím ke způsobu
-předkládání, tedy např. kartotéční zásuvka, krabice, fascikl, obálka
-apod. Pokud je rozsah archiválií v této složce větší než výše uvedené
-množství, složka se rozepíše v podsložkách.
+Inventář obsahuje:
 
-Inventář obsahuje titulní list, úvod se seznamem použitých pramenů a
-literatury (pokud je seznam účelný), inventární seznam, rejstříky (pokud
-jsou účelné) a tiráž. Součástí je i obsah a přílohy k úvodu
-(registraturní plány, schéma archivní struktury fondu nebo sbírky,
-seznam používaných zkratek, případně konkordanční tabulky, převody
-starších a cizojazyčných místních názvů na současné tvary atd.).
+1. Základní informace
 
-**Titulní list inventáře** obsahuje:
+   a) název archivu nebo kulturně vědecké instituce, či jméno nebo název
+      správce, respektive držitele archiválií,
 
-a) název archivu nebo kulturně vědecké instituce, či jméno nebo název
-   správce, respektive držitele archiválií,
+   b) název archivní pomůcky,
 
-b) název archivní pomůcky,
+   c) časové rozmezí archivní pomůcky (totožné s časovým rozsahem
+      archivního souboru nebo jeho části popsané archivní pomůckou),
+      včetně prior a posterior,
 
-c) časové rozmezí archivní pomůcky (totožné s časovým rozsahem
-   archivního souboru nebo jeho části zachycené archivní pomůckou), včetně
-   prior a posterior,
+   d) druh archivní pomůcky,
 
-d) druh archivní pomůcky,
+   e) číslo evidenčního listu Národního archivního dědictví archivního
+      souboru, jehož archiválie jsou popsány v archivní pomůcce,
 
-e) číslo evidenčního listu Národního archivního dědictví archivního
-   souboru, jehož archiválie jsou popsány v archivní pomůcce,
+   f) evidenční číslo archivní pomůcky,
 
-f) evidenční číslo archivní pomůcky,
+   g) jméno tvůrce nebo jména tvůrců archivního popisu, [9]_
 
-g) jméno zpracovatele nebo jména zpracovatelů archivní pomůcky,
+   h) počet evidenčních jednotek popsaných v archivní pomůcce (v závorce
+      se specifikují počty druhů dílčích evidenčních jednotek odpovídající
+      rubrikám evidenčního listu Národního archivního dědictví),
 
-h) místo a rok vyhotovení archivní pomůcky.
+   ch) počet jednotek popisu,
 
+   i) rozsah a velikost archivní pomůckou popsaných archiválií v běžných
+      metrech, respektive bytech,
 
-**Úvod inventáře** je tvořen pěti kapitolami:
+   j) datum vytvoření archivní pomůcky, [10]_
 
-a) dějiny původce archiválií, tj. organizační a kompetenční vývoj
-   instituce s citováním příslušných právních norem; u osobních fondů
-   životopisy osob (v elektronické podobě lze řešit odkazem na údaj v
-   registru původců – **viz dále kapitoly 4.3.1 a 6.2.1**),
+   k) značka archivního souboru, pokud existuje,
 
-b) dějiny archivního souboru, nebo jeho části, tj. popis registratury
-   původce archivního souboru s uvedením jejího vývoje, s údaji o uložení
-   dokumentů, jejich dřívějším zpracování a případných ztrátách před
-   převzetím do archivu a informace o výběru a okolnostech příjmu
-   archiválií (**viz kapitoly 4.3.2, 4.3.5, 4.4.4, 4.7.2**),
+   l) rok vzniku archivní pomůcky. [11]_
 
-c) archivní charakteristika archivního souboru, tj. rozbor stavu
-   zachovalosti, popis a zdůvodnění zvolené pořádací metody a struktury
-   archivní pomůcky, záznam o vyřazení duplikátů, důležité odkazy na jiné
-   dokumenty, archiválie nebo evidence související s archivním souborem,
-   údaje o jeho uzavřenosti a předpokládaných přírůstcích (**viz kapitoly
-   4.3.3, 4.3.6, 4.7.3, 4.5.2**),
+2. Informace o kontextu a struktuře, o podmínkách přístupnosti a využití
 
-d) stručný rozbor obsahu archivního souboru (**viz kapitolu 4.3.4**),
+   a) dějiny původce archiválií, tj. organizační a kompetenční vývoj
+      instituce s citováním příslušných právních norem; u osobních fondů
+      životopisy osob (v elektronické podobě lze řešit odkazem na údaj
+      v registru původců – **viz dále kapitoly 4.3.1 a 6.2.1**),
 
-e) záznam o uspořádání archivního souboru a sestavení archivní pomůcky,
-   tj. kdo, kdy a ve kterém archivu ji zpracoval, kdo sestavil inventář a
-   jaké využil prameny (**viz kapitolu 4.7.1**).
+   b) dějiny archivního souboru nebo jeho části, tj. popis registratury
+      původce archivního souboru s uvedením jejího vývoje, s údaji
+      o uložení dokumentů, jejich dřívějším zpracování a případných
+      ztrátách před převzetím do archivu a informace o výběru
+      a okolnostech příjmu archiválií (**viz kapitoly 4.3.2, 4.3.5**),
 
+   c) archivní charakteristika archivního souboru, tj. rozbor stavu
+      zachovalosti, popis a zdůvodnění zvolené pořádací metody a struktury
+      archivní pomůcky, záznam o vyřazení duplikátů, důležité odkazy na
+      jiné dokumenty, archiválie nebo evidence související s archivním
+      souborem, údaje o jeho uzavřenosti a předpokládaných přírůstcích
+      (**viz kapitoly 4.3.3, 4.3.6, 4.4.4, 4.5.2, 4.7.2**),
 
-**Tiráž inventáře** se umisťuje na poslední straně archivní pomůcky a
-obsahuje tyto údaje:
+   d) stručný rozbor obsahu archivního souboru (**viz kapitolu 4.3.4**),
 
-a) název archivní pomůcky (zpravidla totožný s názvem archivního souboru
-   s případnou specifikací jeho částí),
+   e) záznam o uspořádání archivního souboru a sestavení archivní
+      pomůcky, tj. kdo, kdy a ve kterém archivu ji zpracoval, kdo sestavil
+      inventář a jaké využil prameny (**viz kapitoly 4.7.1, 4.7.3**),
 
-b) časové rozmezí archivní pomůcky (totožné s časovým rozsahem
-   archivního souboru nebo jeho části zachycené archivní pomůckou),
+   f) přílohy, pokud je to účelné, tj. registraturní plány, schéma
+      archivní struktury fondu nebo sbírky, seznam používaných zkratek,
+      případně konkordanční tabulky, převody starších a cizojazyčných
+      místních názvů na současné tvary atd.
 
-c) počet evidenčních jednotek zpřístupněných archivní pomůckou (v
-   závorce se specifikují počty druhů dílčích evidenčních jednotek
-   odpovídající rubrikám evidenčního listu Národního archivního dědictví),
+3. Jednotky popisu
 
-d) počet jednotek popisu, které lze na základě archivní pomůcky
-   zpřístupnit,
+   V inventáři jsou archiválie popsány v rámci inventárního seznamu dle
+   příslušného pořádacího schématu, a to v sériích úrovně 1 až n,
+   složkách, jednotlivostech a případně též částech jednotlivostí.
 
-e) rozsah archivní pomůckou zpřístupněných archiválií v běžných metrech,
-
-f) stav archivní pomůckou zpřístupněných archiválií ke dni,
-
-g) značka archivního souboru, pokud existuje,
-
-h) jméno a příjmení zpracovatele archivního souboru,
-
-i) údaje o tom, kdo archivní pomůcku sestavil (popř. údaj o autorovi
-   úvodu, byl-li jiný než výše uváděný zpracovatel),
-
-j) počet stran archivní pomůcky,
-
-k) údaje o tom, kdo archivní pomůcku schválil s číslem jednacím a datem
-   schválení.
-
+   Složky jsou členěny dle evidenčních jednotek nebo jiných logických
+   vazeb. Platí, že maximální rozsah jednotky popisu pro tento typ
+   pomůcky je 1 karton, 1 DAJ nebo jiná takovému množství odpovídající
+   jednotka s přihlédnutím ke způsobu předkládání, tedy např. kartotéční
+   zásuvka, krabice, fascikl, obálka apod. Pokud je rozsah archiválií
+   v této složce větší než výše uvedené množství, složka se rozepíše
+   v podsložkách (**viz kapitolu 3.4.2**).
 
 **Katalog** je základní archivní pomůcka. Jde o nejpodrobnější typ
 pomůcky, který se vzhledem k časové i odborné náročnosti vytváří spíše
 výjimečně, zpravidla tam, kde existují speciální typy archiválií nebo
 jejich výjimečné části (např. pečetě, veduty), které si zaslouží
 zvláštní pozornost. Katalog se vytváří vždy k archivnímu souboru nebo
-jeho části. V katalogu jsou archiválie popsány pomocí katalogových
-záznamů. Archivní fond je při katalogizaci členěn do sérií úrovně 1 až
-n, složek, jednotlivostí a dle příslušného pořádacího schématu až po
+jeho části.
+
+Katalog obsahuje:
+
+1. Základní informace stejné jako u inventáře.
+
+2. Informace o kontextu a struktuře, o podmínkách přístupnosti a využití
+   stejné jako u inventáře.
+
+3. Jednotky popisu, které odpovídají katalogovým záznamům.
+
+Archivní soubor je při katalogizaci členěn dle příslušného pořádacího
+schématu do sérií úrovně 1 až n, složek, jednotlivostí a případně až po
 části jednotlivostí. Platí, že požadovaný rozsah jednotky popisu pro
-tento typ pomůcky je konkrétní archiválie nebo její část. Její popis
-tvoří katalogový záznam.
+tento typ pomůcky je konkrétní archiválie nebo její část (**viz kapitolu
+3.4.3**).
 
-Katalog obsahuje titulní list, obsah, úvod se seznamem použitých pramenů
-a literatury, katalogové záznamy, rejstříky a tiráž. Součástí je i obsah
-a přílohy k úvodu (registraturní plány, schéma archivní struktury fondu
-nebo sbírky, seznam používaných zkratek, případně konkordanční tabulky,
-převody starších a cizojazyčných místních názvů na současné tvary atd.).
+**Tištěné archivní pomůcky**
 
-Titulní list katalogu obsahuje stejné údaje jako titulní list inventáře.
-Úvod katalogu obsahuje stejné kapitoly jako úvod inventáře, přičemž
-některé z výše uvedených částí úvodu katalogu mohou být v elektronické
-podobě řešeny odkazem na údaje z jiných registrů. Tiráž uvádí stejné
-údaje jako tiráž inventáře, místo počtu popisných jednotek se však uvádí
-počet katalogových záznamů.
+Dle potřeb archivu se vytvářejí základní archivní pomůcky v tištěné
+podobě. Tyto pomůcky obsahují zpravidla titulní list, obsah, úvod
+s jednotlivými kapitolami a seznamem použitých pramenů a literatury
+(pokud je seznam účelný), seznam jednotek popisu, rejstříky a tiráž.
+Součástí jsou také přílohy, pokud jsou účelné.
 
 **Speciální archivní pomůcky**
 
@@ -2309,6 +2249,30 @@ souborů s přesnými údaji o jejich uložení.
 geografický nebo názvový) a věcný ukazatel, vypracovaný k vymezenému
 tématu z jednoho nebo více archivních souborů s údaji o jejich uložení.
 Tematický rejstřík má všechny náležitosti rejstříku.
+
+Aktualizace archivních pomůcek
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Nahrazování původní archivní pomůcky se při opravování, doplňování
+a částečném prohlubování řídí pravidly pro vedení evidence NAD. Podle
+povahy změny archivního popisu jsou určeny situace, kdy vzniká pomůcka
+s novým evidenčním číslem, nahrazující původní, a kdy je pouze
+aktualizována k uvedenému datu.
+
+Archivní pomůcky se zaznamenávají v evidenci archivních pomůcek v systému
+NAD, kde jsou ukládány v elektronické podobě (formě) ve standardizovaném
+formátu stanoveném Ministerstvem vnitra (EAD3). [12]_ Způsob aktualizace
+těchto údajů mezi informačními systémy pro popis archiválií a systémem
+NAD je vhodné řešit automatizovaně.
+
+**Tištěné archivní pomůcky**
+
+Pořizování tištěných stejnopisů archivních pomůcek není povinné
+a udržování jejich aktuálního obsahu v čase s sebou přináší
+nezanedbatelné náklady a komplikace. Způsob aktualizace tištěných
+stejnopisů archivních pomůcek vyplývá z potřeb a možností archivu
+(opětovný tisk celé archivní pomůcky, vložení dodatku do stávajícího
+výtisku).
 
 .. [1]
    Definice provenienčního a pertinenčního principu – **viz kapitolu
@@ -2335,14 +2299,14 @@ Tematický rejstřík má všechny náležitosti rejstříku.
 
 .. [5]
    Jde o vytvoření fondu ze série. Agenda se vyřizovala postupně v rámci
-   Československých závodů kovodělných a strojírenských, (předchůdcem v
+   Československých závodů kovodělných a strojírenských (předchůdcem v
    této agendě bylo prodejní oddělení Škodových závodů v Praze), Českých
    závodů těžkého strojírenství, Českých závodů všeobecné kovovýroby
    (ČZVK), následně tvořila samostatnou skupinu BH v Ministerstvu
    těžkého strojírenství (MTP) a Ministerstvu vnitřního strojírenství,
    vše v letech 1945–1951. Stále stejný útvar byl začleněn postupně do
    řady organizací, přičemž navíc MTP-BH organizačně podléhala stále
-   ČZVK, ale vzhledem k celorezortní působnosti vystupovat navenek jako
+   ČZVK, ale vzhledem k celorezortní působnosti vystupovala navenek jako
    součást MTP.
 
 .. [6]
@@ -2358,7 +2322,27 @@ Tematický rejstřík má všechny náležitosti rejstříku.
    předpisů.
 
 .. [8]
-   Popis evidenčních jednotek upřesňuje Příloha č. 1 vyhlášky č.
+   Popis evidenčních jednotek upřesňuje příloha č. 1 vyhlášky č.
    645/2004 Sb., kterou se provádějí některá ustanovení zákona o
    archivnictví a spisové službě a o změně některých zákonů, ve znění
    pozdějších předpisů.
+
+.. [9]
+   Jedná se o zpracovatele archivního souboru a další osoby, které se
+   podílely na sestavení archivní pomůcky (**viz kapitolu 4.7.1**).
+
+.. [10]
+   Obvykle se jedná o datum posledního generování výstupu archivního
+   popisu (archivní pomůcky nebo její aktualizace – **viz kapitolu
+   2.10.2**).
+
+.. [11]
+   Uvádí se rok, kdy byla pomůcka po schválení zapsána do evidence NAD.
+
+.. [12]
+   Metodický návod č. 6/2022 odboru archivní správy a spisové služby
+   Ministerstva vnitra, kterým se vydává Standard EAD3 pro vytváření,
+   ukládání a zasílání archivních pomůcek a ucelených částí popisu
+   archivních souborů v digitální podobě, 3. 11. 2022. In: Ministerstvo
+   vnitra ČR, Archivnictví, archivní standardy, online in:
+   https://mv.gov.cz/archivni-standardy-2?chapter=1 [citováno 2. 11. 2026].

@@ -73,7 +73,7 @@ Zdroje k publikacím a periodikům
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 **Souborný katalog ČR** – oficiální zdroj spravovaný Národní knihovnou:
-https://www.nkp.cz/katalogy-a-db/souborny-katalog-cr
+https://www.nkp.cz/katalogy-databaze-digitalni-knihovny/souborny-katalog-cr-skc
 
 Zdroje ke geografickým objektům
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -101,7 +101,7 @@ Aplikace Jména světa vznikla jako produkt k uvedeným publikacím a je
 
 **Mapové servery:**
 
-Mapy.cz: https://mapy.cz/
+Mapy.com: https://mapy.com/
 
 Google Maps: https://www.google.cz/maps
 
@@ -117,7 +117,7 @@ https://sovamm.wordpress.com/projekty/aktualni-projekty-sovamm/cz_retro
 Vyhledávání v databázi: http://aleph.nkp.cz/web/cz_retro.htm
 
 Vyhledávání přes mapovou službu:
-https://geoportal.npu.cz/webappbuilder/apps/38/
+https://geoportal.npu.cz/metadataserver/record/basic/585A23ED-BA54-4CCD-B876-1628CA680BD8
 
 HONZÁK, František a kolektiv. **Evropa v proměnách staletí**. 3.
 aktualiz. vyd. Praha: Libri, 2001. ISBN 80-7277-025-X.
@@ -150,7 +150,7 @@ https://drusop.nature.cz/portal/
 
 **Honitby**
 
-https://geoportal.uhul.cz/mapy/mapyhon.html
+https://ga.nli.gov.cz/DsNli/Mysl/
 
 **Prameny, studánky**
 
@@ -168,8 +168,8 @@ https://or.justice.cz/ias/ui/rejstrik
 **Jednotný číselník organizací v ČSSR: abecední uspořádání organizací
 podle stavu ke dni 1. 12. 1977**. Svazek I + II. Praha: Federální
 statistický úřad, 1978 – zde jsou mj. identifikační čísla organizací
-(IČO), např. národních výborů a dalších orgánů a institucí, a adresy
-jejich.
+(IČO), např. národních výborů a dalších orgánů a institucí, a jejich
+adresy.
 
 **Úřady v ČR** – adresy jednotlivých úřadů včetně IČ/IČO
 
@@ -181,7 +181,7 @@ https://rejstrik-firem.kurzy.cz
 
 **Administrativní registr ekonomických subjektů (ARES)**
 
-vyhledávání: https://wwwinfo.mfcr.cz/ares/ares_es.html.cz
+vyhledávání: https://ares.gov.cz/
 
 **Živnostenský rejstřík**
 
@@ -191,7 +191,7 @@ http://www.rzp.cz/
 
 https://rejstriky.msmt.cz/rejskol/
 
-**Rejstřík veřejných výzkumných institucí** – spravuje ministerstvo
+**Rejstřík veřejných výzkumných institucí** – spravuje Ministerstvo
 mládeže, školství a tělovýchovy
 
 https://rvvi.msmt.cz/
@@ -201,12 +201,12 @@ právnických osob** založených registrovanými církvemi a náboženskými
 společnostmi a registrovaných nebo evidovaných podle zákona
 
 č. 3/2002 Sb., o církvích a náboženských společnostech – spravuje
-Ministerstvo kultury ČR:
+Ministerstvo kultury
 
 http://www3.mkcr.cz/cns_internet/
 
 **Rejstřík politických stran a politických hnutí** – spravuje
-ministerstvo vnitra
+Ministerstvo vnitra
 
 https://aplikace.mvcr.cz/seznam-politickych-stran/
 
@@ -215,7 +215,7 @@ zdravotnických informací ČR
 
 https://nrpzs.uzis.cz/
 
-**Registr poskytovatelů sociálních služeb** – spravuje ministerstvo
+**Registr poskytovatelů sociálních služeb** – spravuje Ministerstvo
 práce a sociálních věcí
 
 https://www.mpsv.cz/web/cz/registr-poskytovatelu-sluzeb

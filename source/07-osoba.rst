@@ -18,27 +18,28 @@ základě důvěryhodných informací (například spisovatel Karel Čapek).
 Do této podtřídy nepatří jednotlivé fyzické osoby mající charakter
 korporace nebo používající korporativní jméno. Například živnostník
 používající korporativní jméno podniku, živnost vystupující pod jménem
-fyzické osoby: „\ **Josef Novák** *(firma)*\ “. Tyto entity jsou
-evidovány ve třídě korporace, podtřídě „organizace založené za účelem
+fyzické osoby: „\ **Josef Novák** *(firma)*\ “. Tyto entity jsou evidovány ve
+třídě „korporace“, podtřídě „organizace založené za účelem
 podnikání“.
 
 Fiktivní fyzická osoba
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Osoba, jejíž fyzická existence je prokazatelně smyšlená (například zcela
-fiktivní postavy z literárních a filmových děl – Jára Cimrman), nebo
-fiktivní osoba, k níž je sice fyzická osoba předobrazem, avšak při
+fiktivní postavy z literárních a filmových děl – Jára Cimrman, Rumcajs, kapitán
+Exner), nebo fiktivní osoba, k níž je sice fyzická osoba předobrazem, avšak při
 popisu nelze obě osoby ztotožnit (například postava Boženy Němcové
 v románu Paní komisarka při popisu autorského díla J. Š. Baara).
 
 Pokud není zřejmé, zda se jedná o fyzickou nebo fiktivní fyzickou osobu,
-upřednostňuje se podtřída fyzická osoba.
+upřednostňuje se podtřída „fyzická osoba“. Pohádkové bytosti se evidují
+v podtřídě „bytost“.
 
 Bytost
 ~~~~~~~~~
 
 Bytosti s vlastním jménem evokujícím jméno osoby – např. božstva,
-nadpřirozené a mimozemské bytosti, pohádkové bytosti (osoby i zvířata)
+nadpřirozené a mimozemské bytosti, pohádkové bytosti (víly, čerti či zvířata)
 apod.
 
 Zvíře
@@ -54,7 +55,9 @@ Zásady popisu fyzické osoby
 -------------------------------
 
 Záznam o žijící fyzické osobě smí obsahovat pouze údaje, které byly
-oprávněně (v souladu s právním řádem) zveřejněny.
+oprávněně (v souladu s právním řádem) zveřejněny. Do IS CAM nelze
+zasílat záznam žijící fyzické osoby, pokud je to v rozporu s požadavky na
+ochranu osobních údajů.
 
 Více identit fyzické osoby
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -70,14 +73,16 @@ b) více záznamů k téže entitě – tento postup se používá v případe
 
    1. fyzická osoba používá alternativní identitu s odlišnými životopisnými
       údaji (například uvádí více variant svého životopisu, podle kterých se
-      jeví jako více odlišných osob),
+      jeví jako více odlišných osob); k propojení slouží vztah „změna
+      jména/identity“ – **viz kapitolu 7.3.6, bod 7, písm. w**;
 
-   2. alternativní identita má znaky jiné třídy (například korporace),
+   2. alternativní identita má znaky jiné třídy (například korporace);
 
    3. alternativní identita je vytvořena spoluprací více entit (například
       dva spisovatelé společně vystupující pod jménem alternativního autora).
-      I v tomto případě se jedná o entitu z podtřídy „fyzická osoba“. **Viz
-      kapitolu 7.3.6., bod 7, písm. r**.
+      I v tomto případě se jedná o entitu z podtřídy „fyzická osoba“; k
+      propojení slouží vztah „jiná entita reprezentující tutéž osobu“ –
+      **viz kapitolu 7.3.6, bod 7, písm. r**.
 
 
 Anonymní a blíže neznámé fyzické osoby
@@ -298,7 +303,7 @@ Titul před jménem
 
 **Povinnost:** doporučený PP.
 
-**Pravidla:** Uvádí se akademické a pedagogické tituly před jménem ve
+**Pravidla:** Uvádějí se akademické a pedagogické tituly před jménem ve
 zkrácené podobě, pokud je tato
 
 podoba obvyklá. Například „\ *MUDr.*\ “, „\ *JUDr.* “, „\ *Ing.* “,
@@ -321,8 +326,11 @@ tituly za jménem oddělují čárkou a mezerou.
 a příslušnost k panovnickému rodu u nepanujících členů (např. nepanující
 císařovna, královna, královna-matka, kněžna, arcivévoda, arcivévodkyně,
 princ, princezna, korunní princ, korunní princezna, infant, infantka,
-dauphin apod.) se uvádí pouze ve stručné charakteristice, přičemž se
-tituly uvádějí v češtině. Vyjádření panující hlavy státu se uvádí
+dauphin apod.) se uvádějí pouze ve stručné charakteristice, přičemž se tituly
+píší v češtině. Také všechny typy použití titulu monsignore a nejvyšší dosažená
+vojenská či úřednická hodnost se uvádějí ve stručné charakteristice, pokud to
+zpracovatel považuje za důležitou informaci. Vyjádření panující hlavy státu se
+uvádí
 v obecném doplňku.
 
    **Příklad „obecný doplněk u hlavy státu“ vs. „šlechtický titul ve
@@ -389,7 +397,7 @@ Typy doplňků a jejich pořadí:
 
    U ostatních podtříd se obecný doplněk používá všude.
 
-   **Příklady PREF podtřídy fiktivní fyzická osoba:**
+   **Příklady PREF podtřídy „fiktivní fyzická osoba“:**
 
    hlavní část jména: **Achilleus**
 
@@ -397,9 +405,9 @@ Typy doplňků a jejich pořadí:
 
    hlavní část jména: **Lear**
 
-   obecný doplněk: *literární postava*
+   obecný doplněk: fiktivní *postava*
 
-   **Příklady PREF podtřídy bytost:**
+   **Příklady PREF podtřídy „bytost“:**
 
    hlavní část jména: **Kleió**
 
@@ -417,7 +425,7 @@ Typy doplňků a jejich pořadí:
 
    obecný doplněk: *bohyně*
 
-   **Příklady PREF podtřídy zvíře:**
+   **Příklady PREF podtřídy „zvíře“:**
 
    hlavní část jména: **Delfín**
 
@@ -431,8 +439,9 @@ Typy doplňků a jejich pořadí:
                         
    **Povinnost:** povinný PP za určitých okolností, v ostatních případech doporučený.
 
-   **Pravidla:** U podtřídy „fyzická osoba“ je vyžadován. Používá se rok
-   nebo století z data narození, úmrtí, případně data působnosti.
+   **Pravidla:** U podtřídy „fyzická osoba“ je vyžadován. U ostatních podtříd
+   se uvádí vždy, pokud je datován vznik nebo zánik entity. Používá se rok nebo
+   století z data narození, úmrtí, případně data působnosti.
 
 3. Odlišující doplněk                   
 
@@ -524,8 +533,8 @@ Variantní označení
 Uvádějí se všechna další zjištěná jména entity, např. přezdívky,
 pseudonymy, novinářské zkratky, rozpis zkratek, jazykové a gramatické
 varianty, rodná a přijatá příjmení (pokud nejsou součástí preferovaného
-označení) apod., eventuálně úřední jméno, pokud je jako preferované
-jméno uvedeno jiné označení (např. pseudonym). Rovněž se uvádí forma
+označení) apod., eventuálně úřední jméno, pokud je jako preferované uvedeno
+jiné označení (např. pseudonym). Rovněž se uvádí forma
 jména podle jiných pravidel (např. RDA).
 
 Struktura je stejná jako u preferovaného označení.
@@ -576,6 +585,8 @@ označují prvky popisu):
 před] [titul/y za] ([obecný doplněk] : [chronologický doplněk] :
 [odlišující doplněk])
 
+Odlišující doplněk se neuvádí u VAR.
+
 Narození/vznik
 ~~~~~~~~~~~~~~~~~~~~
 
@@ -597,7 +608,7 @@ rozhodující tato kritéria: pokud je datum narození známo nebo lze
 odhadnout, použije se událost „Narození“, v opačném případě se použije
 událost „Působnost od“.
 
-U podtřídy „fyzická osoba“ platí, že jedna z datací, buď „narození“ nebo
+U podtřídy „fyzická osoba“ platí, že jedna z datací, buď „narození“, nebo
 „působnost od“, je povinná, pokud daná osoba nemá definovanou událost
 „úmrtí“ / „působnost do“ včetně jejich datování.
 
@@ -627,7 +638,9 @@ a) otec (vztah) – vazba na archivní autoritní záznam (dále též jen
 b) matka (vztah) – vazba na záznam matky,
 
 c) místo (vztah) – vazba na záznam místa narození (zpravidla obec, část
-   obce, případně nižší sídelní jednotka),
+   obce, případně nižší sídelní jednotka); záznam katastrálního území se
+   zde nepoužívá, a to ani v případě, že k narození došlo v extravilánu
+   (**viz kapitolu 6.3.8, Vztah**),
 
 d) entita související s narozením (vztah) – vazba na záznam entit ze
    všech tříd souvisejících s narozením.
@@ -659,8 +672,14 @@ Vyplňuje se:
 
 **Povinnost:** nepovinné.
 
-**Pravidla:** dokument (vztah) – vazba na záznam dokumentu, který
-obsahuje údaj o dolní hranici časového rozmezí působnosti osoby.
+**Pravidla:**
+
+a) otec (vztah) – vazba na záznam otce,
+
+b) matka (vztah) – vazba na záznam matky,
+
+c) dokument (vztah) – vazba na záznam dokumentu, který obsahuje údaj
+   o dolní hranici časového rozmezí působnosti osoby.
 
 3. Poznámka k události Působnost od
 '''''''''''''''''''''''''''''''''''
@@ -687,7 +706,7 @@ Pro výběr události (způsobu zániku) jsou rozhodující tato kritéria:
 pokud je datum úmrtí známo nebo lze odhadnout, použije se událost
 „Úmrtí“, v opačném případě se použije událost „Působnost do“.
 
-U podtřídy „fyzická osoba“ platí, že jedna z datací, buď „úmrtí“ nebo
+U podtřídy „fyzická osoba“ platí, že jedna z datací, buď „úmrtí“, nebo
 „působnost do“, je povinná, pokud daná osoba nemá definovanou událost
 „narození“ / „působnost od“ včetně jejich datování.
 
@@ -701,7 +720,7 @@ Vyplňuje se:
 
 **Povinnost:** povinný PP za určitých okolností, jinak doporučený.
 
-**Pravidla:** přesné datum úmrtí, není-li přesné datum známo, může se
+**Pravidla:** Přesné datum úmrtí. Není-li přesné datum známo, může se
 uvést kvalifikovaný odhad.
 
 2. Vztahy spojené s událostí Úmrtí
@@ -711,7 +730,10 @@ uvést kvalifikovaný odhad.
 
 **Pravidla:**
 
-a) místo (vztah) – vazba na záznam místa úmrtí (zpravidla obec),
+a) místo (vztah) – vazba na záznam místa úmrtí (zpravidla obec, část
+   obce, případně nižší sídelní jednotka), záznam katastrálního území se
+   zde nepoužívá, a to ani v případě, že k úmrtí došlo v extravilánu
+   (**viz kapitolu 6.3.8, Vztah**),
 
 b) entita související s úmrtím (vztah) – vazba na záznam entit ze všech
    tříd souvisejících s úmrtím. Například odkaz na kostel (dílo/výtvor), ve
@@ -761,13 +783,13 @@ Stručná charakteristika
 
 Základní biografická informace o osobě. Jedná se o výstižnou
 charakteristiku pro rychlou orientaci a zejména pro použití
-v rejstřících jako doplněk hesla. Začíná malým písmenem, tvoří se jako
-jedna věta bez tečky na konci.
+v rejstřících jako doplněk hesla. Začíná malým písmenem, tvoří se jako slovní
+spojení bez tečky na konci.
 
 Rozsah stručné charakteristiky je omezen.
 
 Znění stručné charakteristiky se vytváří analogicky podle příkladů
-obsažených **v příloze č. 10 a 14** (tematická skupina 11).
+obsažených **v přílohách č. 10 a 14** (tematická skupina 11).
 
    **Příklady:**
 
@@ -792,11 +814,9 @@ obsažených **v příloze č. 10 a 14** (tematická skupina 11).
 
 **Povinnost:** povinný PP u původců, v ostatních případech doporučený.
 
-**Pravidla:** Uvádí se volnou (narativní) formou nebo jako chronologický
-výčet informací o životě, činnosti, funkcích a působení entity. Dále se
-zmíní entitou získané tituly akademické, vědecké, pedagogické, vojenské,
-úřední a čestné. Kde je to vhodné, uvádí se datace jako integrální
-součást narativního popisu. Případné zkratky je nezbytné při jejich
+**Pravidla:** Uvádí se volnou (narativní) formou nebo jako chronologický výčet
+důležitých informací o životě, činnosti, funkcích a působení entity. Případné
+zkratky je nezbytné při jejich
 prvním použití v textu vysvětlit.
 
 Události a vztahy (osoba/bytost)
@@ -840,12 +860,15 @@ a) zaměstnavatel (vztah) – vazba na záznam zaměstnavatele,
 b) korporace veřejného působení (vztah) – vazba na záznam korporace,
    v níž osoba působila,
 
-c) funkce/činnost (vztah) – vazba na záznam funkce nebo pracovní pozici
-   (obecný pojem), např. „\ *králové*\ “\ *, „ministři*\ “\ *,
+c) funkce/činnost (vztah) – vazba na záznam funkce nebo pracovní pozice (obecný
+   pojem), např. „\ *králové*\ “\ *, „ministři*\ “\ *,
    „ředitelé*\ “\ *, „purkmistři*\ “\ *, „učitelé*\ “\ *,
    „arcibiskupové*\ “,
 
-d) spolupracovník (vztah) – vazba na záznam spolupracovníka,
+d) spolupracovník (vztah) – vazba na záznam spolupracovníka – vztah je
+   možné použít i v samostatné události bez vytvoření vztahu „korporace
+   veřejného působení“, jestliže šlo o důležitou, ale širokou či
+   neformální spolupráci, u níž je obtížné konkrétní korporaci určit,
 
 e) nadřízený (vztah) – vazba na záznam nadřízeného,
 
@@ -871,6 +894,8 @@ c) místo (vztah) – vazba na záznam místa členství,
 d) obor činnosti (vztah) – vazba na záznam oboru činnosti (obecný
    pojem).
 
+e) spolučlen (vztah) – vazba na záznam spolučlena.
+
 
 5. záliba / soukromá činnost (událost):
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -883,6 +908,10 @@ b) místo (vztah) – vazba na záznam místa činnosti,
 
 c) obor činnosti (vztah) – vazba na záznam oboru činnosti (obecný
    pojem).
+
+d) osoba související se zálibou / soukromou činností (vztah) – vazba na
+   záznam osoby související se zálibou / soukromou činností popisované
+   entity.
 
 
 6. udělení ocenění (událost):
@@ -898,6 +927,31 @@ c) ocenění (vztah) – vazba na záznam díla/výtvoru představujícího
 
 7. související entity (vztahy mimo událost):
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Řešení rodinných vztahů je následující:
+
+1. U hierarchických rodinných vztahů (předek/potomek) se vztahy vždy
+   připojují pouze zdola nahoru, nikoli opačně. Pro vztahy shora dolů se
+   v žádném případě nesmí používat vztah „další rodinné vztahy“ (bod o).
+   Například v záznamu vnuka se použije vztah „babička“, ale u babičky se
+   směrem k vnukovi nepoužije vztah „další rodinné vztahy“. Rodinné
+   vztahy, které je nutné popsat shora dolů, je samozřejmě možné uvést
+   v prvku popisu „Životopis“.
+
+2. U rodinných vztahů na stejné úrovni (např. „bratr“, „sestra“) se
+   použijí příslušné vztahy u všech relevantních záznamů.
+
+3. Vztahy uvedené níže pod písmeny a), b), e) až n) nelze použít pro
+   nevlastní příbuzné. Pro tyto osoby se používá vztah „o) další rodinné
+   vztahy“.
+
+4. Vztahy uvedené níže pod písmeny g) až l) lze použít pouze pro
+   bezprostředně předcházející generaci, v případě vztahu „babička“
+   a „dědeček“ ob jednu generaci, tj. nikoli pro vlastní příbuzné
+   s předponou „pra“. Pro prababičku, pradědečka a pro další přímé předky
+   s vícenásobnou předponou „pra“ se používá vztah „p) jiný předek“. Pro
+   ostatní příbuzné s předponou „pra“ (např. prastrýc, praprastrýc) se
+   používá vztah „o) další rodinné vztahy“.
 
 a) bratr (vztah),
 
@@ -923,7 +977,7 @@ j) teta (vztah),
 
 k) tchán (vztah),
 
-l) tchýně (vztah),
+l) tchyně (vztah),
 
 m) švagr (vztah),
 
@@ -934,8 +988,11 @@ o) další rodinné vztahy (vztah) – vazba na záznamy dalších osob, které
 
 p) jiný předek (vztah),
 
-q) je členem rodiny/rodu (vztah) – vazba na záznam rodu/rodiny, jejímž
-   byla/je popisovaná entita členem,
+q) je členem rodiny/rodu (vztah) – vazba na záznam rodu/rodiny,
+   jehož/jíž byla/je popisovaná entita členem,
+
+   **Povinnost:** doporučený vztah, pokud záznam hlavního rodu/rodiny
+   existuje.
 
 r) jiná entita reprezentující tutéž osobu (vztah) – vazba na záznam jiné
    entity, kterou je popisovaná entita reprezentována. Například více
@@ -952,7 +1009,7 @@ r) jiná entita reprezentující tutéž osobu (vztah) – vazba na záznam jin�
 s) sídlo (vztah) – vazba na záznam sídla (bydliště); změna sídla se
    provede vícenásobným použitím tohoto vztahu se zápisem datace,
 
-t) vazba na objekt (vztah) – vazba na záznam entity třídy dílo/výtvor,
+t) vazba na objekt (vztah) – vazba na záznam entity třídy „dílo/výtvor“,
    konkrétně podtřídy „stavby, trasy, zásahy do přírodních útvarů
    s vlastním jménem nebo jinou identifikací“,
 
@@ -960,8 +1017,15 @@ u) místo (vztah) – vazba na záznam místa; jde o jiné místo než o míst
    bydliště, studia, zaměstnání / veřejné funkce, záliby / soukromé
    činnosti, členství,
 
-v) významné aktivity (vztah) – vazba na záznam události, již se
-   popisovaná entita aktivně účastnila, nebo na dílo/výtvor, jehož byla/je
+v) významné aktivity (vztah) – vazba na záznam události, jíž se popisovaná
+   entita aktivně účastnila, nebo na dílo/výtvor, jehož byla/je
    autorem nebo na jehož realizaci se aktivně podílela,
 
-w) změna jména/identity (vztah) – vazba na záznam nového jména/identity.
+w) změna jména/identity (vztah) – vazba na záznam nového jména/identity,
+
+x) status osoby – vazba na záznam právního nebo společenského postavení
+   či statusu osoby (obecný pojem), např. „\ *šlechtici (osoby se
+   šlechtickými výsadami)*\ “, „\ *vévodové (šlechtici)*\ “,
+   „\ *nevolníci*\ “, „\ *nezvěstní (úředně potvrzení)*\ “,
+   „\ *váleční uprchlíci*\ “. Nezaměňovat se vztahy „funkce/činnost“
+   ve výše uvedených událostech.

@@ -57,12 +57,11 @@ Archivní autoritní záznamy jsou v archivnictví používány v rámci těchto
    tematický soupis archiválií a migrace dat.
 
 
-Při tvorbě archivních autoritních záznamů je využíván IS CAM (**viz též
-kapitolu 1.3 a přílohu č. 7**). Před vytvořením nového přístupového bodu
+Při tvorbě archivních autoritních záznamů je využíván IS CAM (**viz též kapitoly 1.3, 3.1 a přílohu č. 7**). Před vytvořením nového přístupového bodu
 v externí aplikaci musí být ověřeno, zda již není o dané entitě vytvořen
 záznam v IS CAM. Pokud zde záznam popisující danou entitu již existuje,
-převezme se odtud. Jestliže je to třeba, provede se ještě před jeho
-převzetím příslušná oprava či doplnění. V případě, že archivní autoritní
+převezme se odtud. Jestliže je to třeba, provede se příslušná oprava či
+doplnění. V případě, že archivní autoritní
 záznam v IS CAM neexistuje, vytvoří se v jeho rozhraní nebo v externí
 aplikaci a do IS CAM se uloží. Opravy, doplnění a nové záznamy jsou
 kontrolovány odpovědnými schvalovateli.
@@ -137,7 +136,8 @@ V dalším textu bude pro termíny „název“ a „jméno“ u všech archivn�
 autoritních záznamů používán pojem „jméno“, jestliže se jejich faktický
 význam v daném kontextu nebude lišit.
 
-Psaní jmen v prvku popisu 4.2.3 Obsah, regest není těmito ZP upraveno.
+Psaní jmen v prvcích popisu „Název jednotky popisu“ a „Obsah, tematický popis
+jednotky popisu“ **(viz kapitoly 4.2.3 a 4.3.4)** není těmito ZP upraveno.
 
 Popis původců
 ~~~~~~~~~~~~~~~~~~~
@@ -154,8 +154,8 @@ archivními autoritními záznamy entit a na jednotky popisu jsou
 napojovány v roli původce (dále též „záznam o původci“).
 
 Podle mezinárodního standardu ISAAR(CPF) je popis původce základní
-činností archiváře, bez ohledu na to, zda jsou popisy spravovány
-manuálně nebo prostřednictvím výpočetní techniky. Prostřednictvím
+činností archiváře, bez ohledu na to, zda jsou popisy spravovány manuálně, nebo
+prostřednictvím výpočetní techniky. Prostřednictvím
 informací o původci jsou udržovány údaje o kontextu vzniku a používání
 dokumentů. V praxi mohou být materiály téhož původce uloženy ve více
 archivech, více archivních souborech nebo i v několika různých
@@ -190,19 +190,19 @@ b) doplňují existující záznamy, zejména pokud byly založeny pro potřebu
    role entity ve vztahu k jednotce popisu a neobsahují úplné informace
    potřebné pro popis původce,
 
-c) vytváří nové záznamy, pokud nebyly nalezeny,
+c) vytvářejí nové záznamy, pokud nebyly nalezeny,
 
-d) vytváří vazby mezi archivními autoritními záznamy.
+d) vytvářejí vazby mezi archivními autoritními záznamy.
 
 
-Propojení s evidencí NAD a s popisy archiválií v digitální podobě jsou
-zajišťovány prostřednictvím identifikátoru záznamu IS CAM.
+Propojení s evidencí NAD a s popisy archiválií v digitální podobě je
+zajišťováno prostřednictvím identifikátoru záznamu IS CAM.
 
 Tvorba a použití záznamů o původcích
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Popis původce se povinně vytváří až ve chvíli, kdy je ho třeba –
-například při výběru archiválií nebo do úvodu archivní pomůcky.
+například při výběru archiválií.
 
 V archivních pomůckách sbírek vzniklých neorganicky (mimo úřední činnost
 původce), zejména sbírek archivních, postačí pro popis původce uvádět
@@ -331,8 +331,8 @@ entitě *„současný okres Kolín*\ “, tj. „\ **Kolín** *(Česko : okres 
 
 Počet přístupových bodů připojených k jednotce popisu není nijak omezen
 a v rámci komplexního popisu se používají relevantní archivní autoritní
-záznamy entit ze všech tříd a podtříd. Nelze se tedy například omezit
-jen na entitu z „třídy osoba/bytost“ a třídy „geografický objekt“, pokud
+záznamy entit ze všech tříd a podtříd. Nelze se tedy například omezit jen na
+entitu ze třídy „osoba/bytost“ a třídy „geografický objekt“, pokud
 jednotka popisu současně zachycuje i korporaci a dílo/výtvor (například
 u fotografie odhalení sochy jejím autorem v budově městského úřadu).
 Téměř vždy se pak k jednotce popisu vytvářejí přístupové body s obecnými
@@ -373,17 +373,17 @@ b) uplatnění zásady neopakování informací z vyšších úrovní.
      **PREF:** **narozeniny**
 
 
-Je nutné si také uvědomit, že heslo nemá nahrazovat regest (obsah), ale
-s jistou dávkou abstrakce vytvořit přístupový bod k němu.
+Je nutné si také uvědomit, že heslo nemá nahrazovat regest, ale s jistou dávkou
+abstrakce vytvořit přístupový bod k němu.
 
 V případech, kdy entity mají stejné či velmi podobné jméno, se při
 napojování archivního autoritního záznamu na jednotku popisu důsledně
-rozlišuje, v jakém kontextu entita v popisovaném zdroji informace
-vystupuje a podle toho je k jednotce popisu přiřazován záznam příslušné
+rozlišuje, v jakém kontextu entita v popisovaném zdroji informace vystupuje,
+a podle toho je k jednotce popisu přiřazován záznam příslušné
 entity. Nelze tedy zaměňovat zdánlivě stejné entity. Typický je
 například rozdíl mezi budovou hotelu (třída „dílo/výtvor“) a hotelem
-jako firmou (třída „korporace“), mezi jménem hradu (třída „dílo/výtvor“)
-a stejnojmenným jménem vrchu, na němž se hrad nachází (třída
+jako firmou (třída „korporace“), mezi hradem (třída „dílo/výtvor“)
+a stejnojmenným vrchem, na němž se hrad nachází (třída
 „geografický objekt“), mezi živnostníkem jako firmou (třída „korporace“)
 a fyzickou osobou živnostníka (třída „osoba/bytost“).
 
@@ -398,7 +398,7 @@ Aby bylo možné vyhledávat jednotky popisu, archivní autoritní záznamy a
 přístupové body podle tříd a podtříd entit a řadit je podle abecedy,
 není dovolena kombinace záznamů více entit v rámci jednoho archivního
 autoritního záznamu nebo přístupového bodu, jako například „\ **obce -
-oslavy - Mimoň** *(Mimoň, Česká Lípa, Česko)*\ “, nebo „\ **obce -
+oslavy - Mimoň** *(Mimoň, Česká Lípa, Česko)*\ “ nebo „\ **obce -
 oslavy v Mimoni**\ “. Pro každou z uvedených entit musí být vytvořen
 samostatný záznam a přístupový bod (viz příklad „\ *Oslava narozenin T.
 G. Masaryka v Mimoni v roce 1932*\ “ výše).
@@ -408,16 +408,20 @@ kapitolu 3.2.4**) se přístupový bod společný jednotce popisu a všem jí
 podřízeným jednotkám popisu na nižších úrovních nepřipojuje. Jeho
 působnost na nižších úrovních je zaručena dědičností.
 
-Nejsou-li údaje pro některý prvek popisu entit v době tvorby jejího
+Nejsou-li údaje pro některý doporučený či nepovinný prvek popisu entity v době
+tvorby jejího
 záznamu zpracovateli známy, ponechá se příslušný prvek popisu prázdný
-nebo vyplněný jen zčásti. Eventuální nově zjištěné údaje a opravy se
-vždy musí promítnout v IS CAM.
+nebo vyplněný jen zčásti. Eventuální nově zjištěné údaje a z nich vyplývající
+doplňky a opravy daného záznamu se vždy musí promítnout v IS CAM, tj.
+opravený (revidovaný) záznam musí být do IS CAM odeslán.
 
 Obecné zásady popisu entit
 ------------------------------
 
 Změna prvků popisu a vztahů mezi entitami se připouští ve výjimečných
-případech a podléhá schválení Kolegia.
+případech a podléhá schválení Pracovní skupiny pro Centrální archivní modul pro
+správu záznamů archivních entit a metodiku záznamů archivních entit (dále
+jen „Kolegium“).
 
 Povinnost vyplnění
 ~~~~~~~~~~~~~~~~~~~~~~~~
@@ -440,30 +444,35 @@ c) **povinný PP za určitých okolností, v ostatních případech
    pasáž ZP, v ostatních případech je vyplnění doporučeno; technické
    prostředky IS CAM neověřují, zda je prvek popisu vyplněn,
 
-d) **povinný PP za určitých okolností, v ostatních případech se
+d) **povinný PP za určitých okolností, v ostatních případech
+   nepovinný** = povinný prvek v případech, které stanovuje příslušná
+   pasáž ZP, v ostatních případech není vyplnění povinné; technické
+   prostředky IS CAM neověřují, zda je prvek popisu vyplněn,
+
+e) **povinný PP za určitých okolností, v ostatních případech se
    neuvádí** = povinný prvek, který se uvádí **pouze** v případech, které
    stanovuje příslušná pasáž ZP, za jiných okolností se nevyplňuje;
    technické prostředky IS CAM neověřují, zda je prvek popisu vyplněn,
 
-e) **doporučený PP** = prvek popisu se vyplňuje vždy, pokud je příslušná
+f) **doporučený PP** = prvek popisu se vyplňuje vždy, pokud je příslušná
    informace známá či snadno zjistitelná ze zpracovávaných archiválií, z
    odborné literatury či z jiného věrohodného zdroje (internetové databáze
    apod. – viz též **přílohu č. 13**); technické prostředky IS CAM
    neověřují, zda je prvek popisu vyplněn,
 
-f) **nepovinný PP** = prvek popisu není povinný.
+g) **nepovinný PP** = prvek popisu není povinný.
 
 
 Analogicky lze chápat i výrazy „\ *povinný/é“,* „\ *povinnost dle
 jednotlivých tříd“,* „\ *povinnost dle použití“*, *„doporučený/o“*,
 *„nepovinný/é“* u celků, které popisují seskupení více prvků popisu
-najednou (označení, události, vztahy apod.) a u prvků popisů **v
+najednou (označení, události, vztahy apod.) a u prvků popisu **v
 kapitolách 6 až 13**, kdy je povinnost upřesněna až u konkrétních tříd.
 
 Při tvorbě archivního autoritního záznamu se informace vkládají vždy do
 příslušných prvků popisu tak, jak určují ZP. Nahrazovat požadované údaje
 odkazem na obsah jiného PP (např. odkaz „viz prvek popisu Dějiny“
-zapsaný v PP „Funkce korporace“ či jinde), není přípustné.
+zapsaný v PP „Funkce korporace“ či jinde) není přípustné.
 
 Třída a podtřída entity
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -487,8 +496,8 @@ g) obecný pojem.
 
 Závazný seznam tříd a podtříd je uveden **v příloze č. 8**.
 
-V IS PEvA jsou implementovány stejné třídy a podtřídy jako v IS CAM
-kromě třídy „dílo/výtvor“ a „obecný pojem“, které v evidenci NAD nemají
+V IS PEvA jsou implementovány stejné třídy a podtřídy jako v IS CAM kromě tříd
+„dílo/výtvor“ a „obecný pojem“, které v evidenci NAD nemají
 praktické užití.
 
 Identifikátor archivního autoritního záznamu
@@ -523,13 +532,15 @@ německé označení železniční stanice „\ *Tscherwena (Moldau)*\ “ v
 dobovém jízdním řádu se zapisuje jako „\ *Tscherwena /Moldau/*\ “.
 
 V zájmu jednotného zápisu, který mimo jiné souvisí s kontrolou duplicit,
-se v označení místo pomlčky vždy používá spojovník bez ohledu na
-pravidla pravopisu.
+se v označení místo pomlčky vždy používá spojovník bez ohledu na
+pravidla pravopisu. Vedlejší část jména (**viz níže Struktura označení,
+bod 1, písm. b**) se vždy píše s počátečním velkým písmenem (např.
+„\ **České cementárny a vápenice n. p. Prachovice.** *Závod 03 Vápenný
+Podol*\ “).
 
 Pokud jsou zkratky uvedeny v PREF, jsou v rámci označení ve VAR
 rozepsány, je-li to účelné. Naopak pokud existuje zkratka, ale v PREF
-byla zvolena rozepsaná verze, uvede se zkratka ve VAR (výjimka platí pro
-zkratky označující korporativnost – **viz kapitolu 9.3.1**).
+byla zvolena rozepsaná verze, uvede se zkratka ve VAR.
 
 Při tvorbě označení u příslušných tříd a podtříd se postupuje **podle
 přílohy č. 14**. U entit neuvedených v příloze č. 14 se vytváří
@@ -605,12 +616,15 @@ Každá entita má pouze jedno preferované označení.
 
 Kritéria pro výběr preferovaného označení jsou:
 
-a) u entit uvedených **v příloze č. 14** preferované jméno podle této přílohy,
+a) u entit uvedených **v příloze č. 14** hlavní a vedlejší část
+   preferovaného jména podle této přílohy, ale jen pokud příklad entity
+   nepřipouští variantní způsob jeho zápisu (vyznačeno modrým podbarvením
+   na začátku řádku nebo v prvcích popisu)
 
 b) jméno, pod nímž je entita nejvíce známá, nebo
 
-c) jméno prokazatelně upřednostňované entitou – jen u podtřídy „fyzická
-   osoba“, a tříd „rod/rodina“ a „korporace“, nebo
+c) jméno prokazatelně upřednostňované entitou – jen u podtřídy „fyzická osoba“
+   a tříd „rod/rodina“ a „korporace“, nebo
 
 d) úřední jméno, nebo
 
@@ -636,7 +650,9 @@ uváděno pouze v latince\ [1]_. Znamená to:
 výjimek, kterými jsou:**
 
 1) Entity s preferovaným cizojazyčným jménem uvedené v kapitolách
-jednotlivých tříd entit a **v přílohách č.** **10 a 14**.
+jednotlivých tříd entit a **v přílohách č.** **10 a 14**. Tam, kde se
+**v příloze č. 14** připouští němčina, je možno použít analogicky i
+polštinu a další jazyky.
 
 2) Vyhodnotí-li se označení v cizojazyčné podobě jako preferované na
 základě výše uvedených měřítek a) → e).
@@ -720,10 +736,11 @@ pod bodem „b) jméno, pod nímž je entita nejvíce známá“, se uplatňuje 
 
 **Pravidla:**
 
-Variantní označení se může pro jednu entitu vytvářet v libovolném
-množství, v různých jazycích a jazykových variantách (pravopisných, v
-argotu, dialektu atp.), znakových sadách a také i podle jiných závazných
-pravidel (např. AACR2, RDA, CCO, INTERPI). Do variantního označení se
+Variantní označení se může pro jednu entitu vytvářet v libovolném množství, kdy
+se jméno uvádí v různých jazycích a jazykových variantách (pravopisných, v
+argotu, dialektu atp.) a znakových sadách. Jsou rovněž případy, kdy se celé
+označení uvádí podle jiných závazných pravidel (např. AACR2, RDA, CCO,
+INTERPI). Do variantního označení se
 počítá i označení paralelní, tj. například ekvivalent jména v cizím
 jazyce (pro Berlín „\ *Berlin*\ “; pro Karla IV. „\ *Carolus IV.*\ “).
 
@@ -733,12 +750,13 @@ jazyce (pro Berlín „\ *Berlin*\ “; pro Karla IV. „\ *Carolus IV.*\ “).
 
    **VAR:** *Markalous*, Bohumil, prof.
 
-Struktura variantního označení je po technické stránce stejná jako u
-preferovaného označení.
+Struktura variantního označení je po technické stránce, kromě případu
+odlišujícího doplňku u třídy „osoba/bytost“, stejná jako u preferovaného
+označení.
 
-Všechna označení téže entity se musí lišit alespoň v jedné z částí
-označení (hlavní část jména, vedlejší část jména, u osob i titul před a
-titul za), přičemž se rozlišují velká a malá písmena.
+Všechna označení téže entity se musí lišit alespoň v jedné z těchto částí
+označení: hlavní část jména, vedlejší část jména, u osob i titul před a titul
+za, a geografický doplněk, přičemž se rozlišují velká a malá písmena.
 
 Variantní označení se mimo jiné používá pro tvorbu jiné podoby
 automaticky generovaného označení, což je velmi důležité pro dohledání
@@ -792,31 +810,33 @@ IS CAM.
 Typ formy jména
 '''''''''''''''
 
-**Povinnost:** povinný PP za určitých okolností, v ostatních případech
-doporučený.
+**Povinnost:** povinný PP za určitých okolností, v ostatních případech
+nepovinný.
 
 **Pravidla:**
 
-Provádí se výběr z číselníkové nabídky.
+Provádí se výběr z číselníkové nabídky.
 
 Typ formy jména je možno uplatnit vždy jen jednou u konkrétního
 označení.
 
-Povinně se uvádí, pokud je ve VAR použito označení “podle jiných
-pravidel”.
+Povinně se uvádí, pokud je ve VAR použito označení „podle jiných
+pravidel“.
 
 Typ formy jména „historická/dřívější podoba“, resp. „historická podoba“
-zaznamenává historický název (např. “Falknov” v případě dnešní obce
-Sokolov, “Leškov” v případě dnešní obce Lestkov) nebo transliterovaný
+zaznamenává historický název (např. „\ *Falknov*\ “ v případě dnešní obce
+Sokolov, „\ *Leškov*\ “ v případě dnešní obce Lestkov) nebo transliterovaný
 přepis jména entity z doby její existence, např. „\ *Dacziczky z
 Hesslowa*\ “, „\ *Magistrath zu Neudeckh*\ “, „\ *Carolsbaad*\ “ (tj.
-Karlsbad = Karlovy Vary).
+Karlsbad = Karlovy Vary). Nevyjadřuje překlady a ekvivalenty v cizím
+jazyce, např. „\ *Prag*\ “ (Praha), „\ *Eger*\ “ (Cheb), „\ *Falkenau*\ “
+(Sokolov), „\ *Taus*\ “ (Domažlice), „\ *Klattau*\ “ (Klatovy) ad.
 
-Typ formy jména “podle jiných pravidel” lze použít pouze ve VAR.
+Typ formy jména „podle jiných pravidel“ lze použít pouze ve VAR.
 
 Typ formy jména „zkratka/akronym“ představuje označení vytvořené
 vypuštěním slov nebo písmen z delší podoby pojmenování. Patří sem
-zkratková slova, např. „\ *radar*\ “ či iniciálové zkratky, např.
+zkratková slova, např. „\ *radar*\ “, či iniciálové zkratky, např.
 „\ *DNA*\ “, „\ *KSČ*\ “, „\ *MNV*\ “, „\ *JZD*\ “, „\ *SPT*\ “, „\ *T.
 G. Masaryk*\ “. Nezařazují se sem však zkratky označující
 korporativnost, např. „\ *Prachovická cementárna a vápenice, n. p.*\ “;
@@ -835,7 +855,7 @@ podoba“.
 
    **VAR 1:** hlavní část jména: *Schutzstaffel*
 
-   typ formy jména: *úřední jméno*
+   typ formy jména: *úřední*
 
    **VAR 2:** hlavní část jména: *Ochranný oddíl*
 
@@ -843,16 +863,16 @@ podoba“.
 
    **PREF:** hlavní a vedlejší část jména: **Jezuité.** *Kolej Klatovy*
    – jde o jméno entity podle **přílohy č. 14** + byl přiřazen typ formy
-   jména „\ *uměle vytvořené označení“*.
+   jména „\ *uměle vytvořené“*.
 
    **VAR:** hlavní část jména: *Jezuité Klatovy*
 
-   typ formy jména: *uměle vytvořené označení*
+   typ formy jména: *uměle vytvořené*
 
    **Příklady použití u fyzických osob:**
 
    **PREF:** hlavní část jména: **Jim Čert** – jde o nejvíce známé jméno
-   uvedené entity + byl přiřazen typ formy jména „\ *pseudonym“*.
+   uvedené entity + byl přiřazen typ formy jména „přezdívka/zlidovělá podoba“.
 
    **VAR 1:** hlavní a vedlejší část jména: *Horáček*, František
 
@@ -860,16 +880,16 @@ podoba“.
 
    **VAR 2:** hlavní část jména: *Akord*
 
-   typ formy jména: *přezdívka/zlidovělá podoba jména*
+   typ formy jména: *přezdívka/zlidovělá podoba*
 
-   doba používání jména – datum od: *1979* + datum do: *1981* (při jeho
+   datace použití jména – datum od: *1979* + datum do: *1981* (při jeho
    spolupráci s StB)
 
    **VAR 3:** hlavní část jména: *Homér*
 
-   typ formy jména: *přezdívka/zlidovělá podoba jména*
+   typ formy jména: *přezdívka/zlidovělá podoba*
 
-   doba používání jména – datum od: *23. 10. 1981* + datum do: *14. 3.
+   datace použití jména – datum od: *23. 10. 1981* + datum do: *14. 3.
    1989* (při jeho spolupráci s StB)
 
 Typ formy jména „\ *úřední*\ “ se zapisuje vždy v originálním jazyce.
@@ -920,8 +940,8 @@ Doplněk
 **Pravidla:**
 
 Obsahuje nejnutnější identifikační informace o entitě, které ji odlišují
-od jiných entit, a užívá se, pokud samotné jméno nevypovídá dostatečně o
-charakteru entity, nebo by mohlo dojít k záměně entit (dále viz kapitoly
+od jiných entit, a užívá se, pokud samotné jméno nevypovídá dostatečně
+o charakteru entity nebo by mohlo dojít k záměně entit (dále viz kapitoly
 k jednotlivým třídám entit).
 
 Rozlišují se následující typy doplňků:
@@ -941,12 +961,34 @@ f) odlišující doplněk.
 Použití a pořadí jednotlivých typů doplňků je závislé na konkrétní třídě
 entity.
 
-Pokud se doplněk u preferovaného a variantního označení neliší, u
-variantního označení se neuvádí.
+Pokud se všechny doplňky u preferovaného a variantního označení neliší,
+u variantního označení se nezapisují a přejímají se z preferovaného
+označení.
 
-Pokud je odlišný, je potřeba jej uvést (společně s ostatními doplňky,
-které se neliší) i u variantního označení a zapsat v souladu se ZP pro
-psaní doplňků.
+Pokud je některý z doplňků u variantního označení odlišný, než jaký je
+u označení preferovaného, je třeba jej u tohoto variantního označení
+uvést i s ostatními doplňky, které se neliší, a zapsat ho v souladu se
+ZP pro psaní doplňků (pokud zrovna nezapisujeme VAR podle jiných
+pravidel).
+
+   **Příklad:**
+
+   **PREF:** Truhlářství Novák (Klatovy, Klatovy, Česko : 1890-1948)
+
+   **VAR:** Jan Novák (firma : Klatovy, Klatovy, Česko : 1890-1948) – zde
+   se uvádí obecný doplněk „firma“ a u VAR se zapíše také nezměněný
+   geografický a chronologický doplněk.
+
+Pokud má být u VAR konkrétní doplněk prázdný, u VAR se nevyplňuje a
+vyplňují se jen ostatní doplňky (změněné i nezměněné).
+
+   **Příklad:**
+
+   **PREF:** Jan Novák (firma : Klatovy, Klatovy, Česko : 1890-1948)
+
+   **VAR:** Truhlářství Novák (Klatovy, Klatovy, Česko : 1890-1948) – zde
+   se neuvádí obecný doplněk „firma“ a u VAR se zapíše jen nezměněný
+   geografický a chronologický doplněk.
 
 Společná pravidla pro obecný doplněk
 ''''''''''''''''''''''''''''''''''''
@@ -968,6 +1010,11 @@ Uvádějí se výhradně existující geografické objekty patřící do podtř�
 „administrativně či jinak lidmi vymezená území“ v posloupnosti podle
 správního zařazení platného v současnosti. Doba existence samotné entity
 tedy pro její geografický doplněk nehraje žádnou roli.
+
+Výjimku tvoří pouze záznamy některých entit třídy „geografický objekt“,
+ve kterých je možné v geografickém doplňku uvést i objekty z jiných
+podtříd (**viz kapitolu 12.3.1, zde Geografický doplněk, bod 4 a přílohu
+č. 10**).
 
    **Příklady PREF:**
 
@@ -1010,13 +1057,15 @@ jaké jsou uvedeny pro geografický doplněk **v kapitole 12.3.1**.
 Společná pravidla pro chronologický doplněk
 '''''''''''''''''''''''''''''''''''''''''''
 
-Vychází z datace existence nebo působnosti entity, tudíž se nemůže při
-zápisu podle ZP lišit.
+Zápis chronologického doplňku se vždy odvozuje ze zapsaného
+vzniku/zániku entity a jeho datování podle dále uvedených pravidel.
+Protože se vychází z datace existence nebo působnosti dané entity,
+nemůže se u ní chronologický doplněk v PREF a VAR lišit.
 
 Syntaxe a zásady zápisu chronologického doplňku:
 
 1. **Uvádějí se vždy hodnoty s přesností maximálně na roky a století**;
-   tzn. přesto, že je datace vzniku/zániku, resp. narození/úmrtí známa s
+   tzn. přestože je datace vzniku/zániku, resp. narození/úmrtí známa s
    přesností na den a takto je i zapsána v datačních polích událostí vznik
    a zánik, do doplňku se uvádí pouze rok. V případě, že datace vzniku a
    zániku spadá do intervalu jednoho roku, uvádí se v doplňku nikoliv
@@ -1030,6 +1079,7 @@ Syntaxe a zásady zápisu chronologického doplňku:
    Hranaté závorky se pro odhad v doplňku nepoužívají.
 
 3. **Působnost** se vyjadřuje neurčitým tvarem „působnost od/působnost do“.
+   Více o působnosti **v kapitole 6.3.7**.
 
    **Nejčastější příklady:**
 
@@ -1043,7 +1093,7 @@ Syntaxe a zásady zápisu chronologického doplňku:
 
    c) je-li v události vznik zadána přesná datace vzniku a v události
       zánik uvedena působnost do, doplněk bude např. „\ *1580-působnost do
-      1590*\ “,
+      1590*\ “.
 
    Stejný rok
           
@@ -1055,18 +1105,19 @@ Syntaxe a zásady zápisu chronologického doplňku:
 
    b) je-li v události vznik zadána přesná datace a v události zánik
       působnost do se stejným rokem, jaký je uveden ve vzniku, uvádí se v
-      doplňku vznik i působnost (např. vznik 1. 1. 1520, působnost do 10. 10.
+      doplňku vznik i působnost do (např. vznik 1. 1. 1520, působnost do 10.
+      10.
       1520, doplněk bude „\ *1520-působnost do 1520*\ “),
 
    c) je-li v události vznik zadána působnost od a v události zánik přesná
       datace se stejným rokem, jaký je uveden v působnosti od, uvádí se v
       doplňku působnost od i zánik (např. působnost od 1. 1. 1520, 
-      zánik 10. 10. 1520, doplněk bude „\ *působnost od 1520-1520*\ “),
+      zánik 10. 10. 1520, doplněk bude „\ *působnost od 1520-1520*\ “).
 
    Kombinace s odhadem
 
-   při kombinaci odhadu a působnosti v událostech vznik a zánik, se v
-   chronologickém doplňku píše např. „\ *působnost od asi 1580-působnost do
+   Při kombinaci odhadu a působnosti v událostech vznik a zánik se
+   v chronologickém doplňku píše např. „\ *působnost od asi 1580-působnost do
    asi 1590*\ “ – tj. entita je zmíněna v dokumentu, jehož stáří je
    odhadováno. Odhad „\ *asi*\ “ se zde tedy nevztahuje přímo ke
    vzniku/zániku entity, nýbrž k dataci dokumentu, ve kterém je entita
@@ -1087,18 +1138,21 @@ Syntaxe a zásady zápisu chronologického doplňku:
 
    a) je známo datum vzniku/narození, ale ne datum zániku/úmrtí (je však
       známo, že entita/osoba opravdu zanikla/zemřela) a nepoužije se
-      působnost, např. „\ **Novák,** *Jan (1920-?)“*, *„\ *\ **Rakousko
-      1867-1918.** *K. k. Eisenbahnministerium. Lokalbahnamt (Vídeň, Rakousko
-      : 1896-?)“*;
+      působnost, např. „\ **Novák,** *Jan (1920-?)“*, *„*\ **Rakousko
+      1867-1918.** *K. k. Eisenbahnministerium. Lokalbahnamt (Vídeň,
+      Rakousko : 1896-?)“*;
 
    b) není známo datum vzniku/narození, ale je známo datum zániku/úmrtí a
       nepoužije se působnost, např. „\ **Novák,** *Jan (?-1980)“*,
-      „\ **Dukovany** *(Dukovany, Třebíč, Česko : panství : ?-1850)“*.
+      „\ **Dukovany** *(Dukovany, Třebíč, Česko : panství : ?-1850)*\ “;
+
+   c) zápis chronologického doplňku, který obsahuje jen znak/y „?“, např.
+      „\ *?*\ “, „\ *-?*\ “, „\ *?-*\ “, „\ *?-?*\ “, se nepřipouští.
 
 
 6. **Entita stále existuje** – za letopočet se zapisuje spojovník bez
-   otazníku, např. **Mařík**\ *, Antonín, PhDr.
-   (1957-), archivář…*
+   otazníku, např. „\ **Mrazík**\ *, Antonín,* Ph.D. *(1987-),
+   archivář*\ “.
 
 7. **Jiné textové řetězce** v chronologickém doplňku jako „\ *kolem*\ “
    nebo předložka „\ *po*\ “ nejsou akceptovány. Výjimku představuje
@@ -1113,15 +1167,22 @@ Syntaxe a zásady zápisu chronologického doplňku:
       nalézá slovo či tečka (viz následující příklady).
 
    c) jestliže je dolní nebo horní hranice (nebo obě) datace entity řešena
-      rozsahem, používá se forma širší meze, tj. u „vzniku“, „začátku“,
-      „narození“ dolní mez a u „zániku“, „konce“, „úmrtí“ horní mez. Například
+      rozsahem, používá se forma širší meze, tj. u „\ *vzniku*\ “,
+      „\ *začátku*\ “, „\ *narození*\ “ dolní mez a u „\ *zániku*\ “,
+      „\ *konce*\ “, „\ *úmrtí*\ “ horní mez. Například
       „\ **Václav** *(kníže a svatý : asi 907-asi 935)“*, přičemž u narození
       je v datačním poli v události vznik vložen odhad roku „\ *907*\ “ a u
       úmrtí je v datačním poli v události zánik zapsán odhad rozsahem
       „\ *929/935*\ “.
 
    d) údaj „\ *př. n. l.*\ “ se uvádí za každým záporným letopočtem, např.
-      „\ **Cicero**\ *, Marcus Tullius (106 př. n. l.-43 př. n. l.)“*.
+      „\ **Cicero**\ *, Marcus Tullius (106 př. n. l.-43 př. n. l.)“*.
+
+Konečně spočívá rozdíl mezi datací a chronologickým doplňkem i v tom, že
+zatímco do datace je možné vkládat i přesné datum – nejčastěji den,
+měsíc, rok (pokud jsou tyto údaje známy), do chronologického doplňku se
+píše pouze rok, popř. století. Podrobnější časové údaje do
+chronologického doplňku vkládat nelze.
 
 
 Datace vs. chronologický doplněk
@@ -1251,8 +1312,8 @@ a) datum vzniku / narození / začátku / začátku platnosti, datum zániku /
    úmrtí / konce / konce platnosti,
 
 b) datum působnosti od / do, datum první / poslední písemné zmínky;
-   tento typ datace se používá pouze tehdy, pokud nejsou známa data vzniku
-   nebo zániku.
+   tento typ datace se používá pouze tehdy, pokud nejsou známa či odhadnuta
+   data vzniku nebo zániku.
 
    1) V případě působnosti od/do se uvádí datum prvního/posledního výskytu
       entity, které bylo zjištěno z pramenů. Do poznámky lze pak uvést typ
@@ -1272,7 +1333,7 @@ uvedených událostí. Není-li přesné datum známo, může se uvést
 kvalifikovaný odhad.
 
 Solitérní datace (např. jeden rok, jeden den) se zapisuje stejnou
-hodnotou do polí „datace vzniku…“ / „působnost od“ i „datace zániku…“ /
+hodnotou do polí „datace vzniku...“ / „působnost od“ i „datace zániku...“ /
 „působnost do“.
 
 Technická specifika datace (obecná pro IS CAM; závisí na konkrétní
@@ -1280,13 +1341,16 @@ implementaci v externí aplikaci):
 
 a) maximální přesnost času na sekundy,
 
-b) nejsou uváděna časová pásma, ani juliánský či gregoriánský kalendář,
+b) nejsou uváděna časová pásma ani juliánský či gregoriánský kalendář,
 
 c) otevřený interval se u datací neuplatňuje, neboť datační prvek popisu
    je vždy oddělen pro dolní a horní mez; otevřený interval celé datace
    entity či jednotlivých částí je tak řešen nevyplněním některé z mezí,
 
-d) poznámka k dataci se neuvádí.
+d) poznámka k dataci se neuvádí.
+
+Při zápisu datace se vždy využívá historický kalendář, který neobsahuje
+rok „nula“, nikoli astronomický kalendář, jenž rok „nula“ zahrnuje.
 
 
 Události a vztahy
@@ -1349,10 +1413,13 @@ a) narození / vznik / narození prvního známého člena rodu/rodiny /
    známa datace uvedených událostí.
 
 b) působnost od / první písemná zmínka. Tento způsob vzniku se používá,
-   pokud není známa datace událostí uvedených v bodu a).
+   pokud není známa datace událostí uvedených v bodě a).
 
 
-Analogicky se postupuje u události zánik.
+Analogicky se postupuje u události zánik.
+
+Událost zánik se však vytváří jen v případě, existuje-li spolehlivá
+informace o tom, že popisovaná entita skutečně zanikla.
 
 Vztah
 ^^^^^
@@ -1371,10 +1438,10 @@ Vytváření hierarchických vztahů se **provádí propojením zdola nahoru**,
 tj. připojováním k nadřazené entitě; v tomto případě se reciproční vztah
 nevytváří.
 
-Například u popisu korporace nebude vloženo, jaké má/měla členy (tzn. se
-shora dolů), nýbrž vytvoří se pouze vztah, v jakých organizacích je/byla
-popisovaná korporace členem nebo organizační částí (tj. zezdola nahoru).
-Nebo např. u otce/matky se nezapisuje, jaké měl/a syny/dcery, avšak u
+Například u popisu korporace nebude vloženo, jaké má/měla členy (tzn. shora
+dolů), nýbrž vytvoří se pouze vztah, v jakých organizacích je/byla
+popisovaná korporace členem nebo organizační částí (tj. zdola nahoru). Nebo
+např. u otce/matky se nezapisuje, jaké měl/a syny/dcery, avšak u
 syna/dcery pomocí vztahů se vloží informace, jaké měl/a rodiče.
 
 Všechny vztahy jsou asymetrické; archivní autoritní záznamy se
@@ -1394,18 +1461,36 @@ U vztahů se vyplňuje:
 
 2. **připojená entita** (povinná součást vztahu),
 
-3. **datum začátku/konce vztahu** (nepovinná součást vztahu),
+3. **datum začátku/konce vztahu** (nepovinná součást vztahu) – neuvádí
+   se, je-li datum začátku a konce vztahu shodné s dobou existence entity,
 
-4. **poznámka ke vztahu** (nepovinná součást vztahu). Vyplňuje se pouze
-   za účelem sdělení dalších informací k vytvořenému vztahu, popřípadě k
+4. **poznámka ke vztahu** (nepovinná součást vztahu) – vyplňuje se pouze za
+   účelem sdělení dalších informací k vytvořenému vztahu, popřípadě k
    napojené entitě.
 
 
 V případě potřeby je možno vytvářet více vztahů se stejnou specifikací,
 které se ale musí lišit alespoň v jednom z dílčích prvků popisu. Vztahy
-se stejnou specifikací, které následují po sobě, se vždy rozlišují
-datací, např. u přesunu sídla z Prahy do Brna: u Prahy se doplní datace
-„\ *1999-2019*\ “, u Brna „\ *2019-*\ “.
+se stejnou specifikací, které časově následují po sobě, se rozlišují datací,
+např. u přesunu sídla z Prahy do Brna: u Prahy se doplní datace
+„\ *1999-2019*\ “, u Brna „\ *2019-*\ “.
+
+**Použití geografického objektu typu „katastrální území“ jako připojené
+entity ve vztazích**
+
+Záznamy katastrálních území lze použít pouze v následujících třech
+vztazích se specifikací:
+
+- **příslušnost k** – v záznamech třídy „geografický objekt“,
+
+- **geografická působnost** – v záznamech třídy „korporace“,
+
+- **umístění** – v záznamech třídy „dílo/výtvor“, podtřídy „autorská a
+  umělecká díla“ či „stavby, trasy, zásahy do přírodních útvarů
+  s vlastním jménem nebo jinou identifikací“.
+
+V ostatních vztazích se záznamy katastrálních území napojovat na jiné
+záznamy entit nesmí.
 
 Poznámka
 ~~~~~~~~~~~~~~
@@ -1472,8 +1557,6 @@ Kódované údaje (identifikátory)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 **Povinnost:** povinnost za určitých okolností dle jednotlivých tříd.
-Identifikátor INTERPI je doporučený identifikátor (viz odkaz v **příloze
-č. 13**).
 
 **Pravidla:**
 
@@ -1490,7 +1573,8 @@ d) platnost externího identifikátoru do.
 
 
 Zdroje externích identifikátorů jsou uvedeny v technické dokumentaci IS
-CAM: https://cam.nacr.cz/doc/ontology/itemtypes/idents/idn_type.html.
+CAM:
+https://stands.nacr.cz/cam/current/ontology/itemtypes/idents/idn_type.html.
 
 Zdroje informací
 ~~~~~~~~~~~~~~~~~~~~~~~
@@ -1498,24 +1582,24 @@ Zdroje informací
 **Povinnost:** povinný PP u původců, v ostatních případech doporučený.
 
 **Pravidla:** citace nejdůležitějších zdrojů použitých k tvorbě záznamu.
-Údaje v prvku popisu Odkaz na zdroje informací (viz kap. 6.3.14) jsou
-chápány jako druh informačního zdroje, a nemusí se proto již v prvku
-popisu Zdroje informací uvádět.
+Údaje v prvku popisu „Odkaz na zdroje informací“ (**viz kapitolu
+6.3.14**) jsou chápány jako druh informačního zdroje, a nemusí se proto
+již v prvku popisu „Zdroje informací“ uvádět.
 
 Odkaz na zdroje informací
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 **Povinnost:** nepovinný PP.
 
-**Pravidla:** Slouží k zaznamenání odkazů formou linků/permalinku.
-Zapisuje se jako specifikace odkazu (titulek) a vlastní odkaz ve formě
+**Pravidla:** Slouží k zaznamenání odkazů formou linků/permalinků. Zapisuje se
+jako specifikace odkazu (titulek) a vlastní odkaz ve formě
 URL včetně použitého protokolu. Např. pro webový odkaz:
 https://cs.wikipedia.org/w/index.php?title=Praha&oldid=17444977
 
 .. [1]
    Jako zdroj pro transliteraci nebo transkripci z cizích písem do
-   latinky se používá primárně i Jazyková pravidla pro standardizaci
-   jmen sídelních a nesídelních geografických objektů z území mimo
-   českou republiku,
+   latinky se používají primárně i Jazyková pravidla pro standardizaci
+   jmen sídelních a nesídelních geografických objektů z území mimo
+   Českou republiku
    (https://www.cuzk.cz/Predpisy/Resortni-predpisy-a-opatreni/Resortni-predpisy-a-opatreni/160277222_Jazykova-pravidla_mimo-CR.aspx)
    nebo Wikipedie.

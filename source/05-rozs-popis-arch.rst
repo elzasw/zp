@@ -4,68 +4,86 @@ ROZŠÍŘENÝ POPIS ARCHIVÁLIÍ
 =============================
 
 Úvod
---------
+----
 
 Tato kapitola obsahuje výčet povinných i nepovinných prvků popisu
-specifických pro některé druhy archiválií a evidenčních jednotek (**viz
-kapitolu 2**), archivní pomůcku katalog a pro popis vztahu korporací,
-fyzických osob, geografických jednotek a dalších entit k jednotkám
-popisu. Zde uvedené prvky se používají na úrovních popisu série, série
-nižší úrovně, složka, složka nižší úrovně, jednotlivost a část
-jednotlivosti (**viz kapitolu 3**). Základní prvky popisu jsou uvedeny
-**v kapitole 4**, pravidla pro tvorbu záznamů entit **v kapitolách 6 až
-13**.
+specifických pro některé druhy archiválií, evidenčních jednotek a
+archivních pomůcek (především pro katalog, **viz kapitolu 2**) a pro popis
+vztahu korporací, fyzických osob, geografických jednotek a dalších entit k
+jednotkám popisu. Zde uvedené prvky a role entit se používají na úrovních
+popisu série, série nižší úrovně, složka, složka nižší úrovně,
+jednotlivost a část jednotlivosti (**viz kapitolu 3**). Základní prvky
+popisu jsou uvedeny **v kapitole 4**, pravidla pro tvorbu záznamů entit
+**v kapitolách 6 až 13**.
 
-Povinnost prvků je vztažena k druhům archivních pomůcek (viz kapitoly 2
-a 3), při tvorbě archivního popisu musí být využity pouze ty prvky,
-které jsou pro příslušný druh archivní pomůcky povinné. Nejvíce
-povinných položek má pochopitelně katalog, používání prvků v jiných, než
-určených druzích pomůcek však není vyloučeno. Pokud jsou popisovány
-jednotlivosti v archivní pomůcce inventář, platí povinnost uvádění
-příslušného prvku pouze u jednotlivostí, které nejsou sloučeny do
-jednotky popisu složka (viz kapitolu 3). Pokud je tedy například několik
-map popisováno jedním záznamem v rámci jedné složky, neuvádí se jinak
-povinný prvek Měřítko.
+Povinnost prvků a rolí entit je vztažena k druhům archivních pomůcek (viz
+kapitoly 2 a 3), při tvorbě archivního popisu musí být využity ty prvky,
+které jsou pro příslušný druh archivní pomůcky povinné. Nejvíce povinných
+položek má pochopitelně katalog, používání prvků v jiných než určených
+druzích pomůcek však není vyloučeno. Pokud jsou popisovány jednotlivosti v
+archivní pomůcce inventář, platí povinnost uvádění příslušného prvku pouze
+u jednotlivostí, které nejsou sloučeny do jednotky popisu složka (viz
+kapitolu 3). Pokud je tedy například několik map popisováno jedním
+záznamem v rámci jedné složky, neuvádí se jinak povinný prvek Měřítko.
 
 Povinné prvky musí být použity při tvorbě archivního popisu vždy, plné
 uplatnění škály prvků se předpokládá při zpracování pomocí speciálních
 (databázových) aplikací.
 
 Povinné role entit uvedené u jednotlivých druhů archiválií jsou povinné
-pouze v případě, že v kontextu s danou jednotkou popisu dávají smysl.
-Tak například povinná role entit ve vztahu k mapám a atlasům
+pouze v případě, že v kontextu s danou jednotkou popisu dávají smysl. Tak
+například povinná role entit ve vztahu k mapám a atlasům
 „\ *tiskárna/tiskař“* není povinná v případě, že popisovaná mapa nebyla
-zhotovena tiskovou technikou.
+zhotovena tiskovou technikou. Používání rolí entit u jiných než určených
+druhů archiválií není vyloučeno, pokud u dané jednotky popisu zůstává
+zachován význam role ve vztahu k druhu archiválie (srov. kapitoly 2.9.3 a
+5.2.12). Tak například role „scenárista“ může být použita nejen ve vztahu
+ke kinematografickým filmům nebo zvukovým archiváliím (viz kapitoly 5.13.2
+a 5.14.2), ale také u scénářů, které jsou vykazovány a popisovány jako
+rukopisy nebo množstevní evidenční jednotky (srov. kapitoly 5.5.1 a 5.8).
+Uvedená role však nesmí být použita například u fotografie, na níž je
+obrazově zachycena osoba scenáristy (srov. kapitolu 5.12.1).
+
+V níže vyjmenovaných případech je možné použít zvláštní prvek popisu,
+který příslušnou specifikaci role entit dle kapitoly 5 doplňuje o textovou
+hodnotu, nikoli odkaz na archivní autoritní záznam vytvořený dle kapitol
+6–13. Jedná se o situace, kdy není zakládán záznam entity z důvodu její
+nedostatečné identifikace, tj. případy anonymních a blíže neznámých entit,
+entit převzatých v rámci tzv. inherentního archivního popisu z
+informačních systémů (např. eSSL, samostatných evidencí), případy
+specializace archivního popisu nebo případy importů archivního popisu
+vytvořeného dle jiných pravidel nebo zpracovaného pomocí technických
+nástrojů (např. OCR, AI).
 
 Pravidla uvedená v této kapitole představují do jisté míry kompromisní
-řešení a při jejich tvorbě se bylo třeba vyrovnat s absencí základních
+řešení a při jejich tvorbě bylo třeba se vyrovnat s absencí základních
 metodických materiálů na straně jedné a existencí celé řady
 specializovaných a v různé míře protichůdných norem a metodik na straně
 druhé.
 
-U prvků jsou uváděny definice, povinnost použití v příslušných
-archivních pomůckách, pokud to bylo třeba, pak i specifikace pravidel
-použití a konkrétní příklady. Pokud není uvedeno jinak, je příslušný
-prvek opakovatelný.
+U prvků jsou uváděny definice, povinnost použití v příslušných archivních
+pomůckách, pokud to bylo třeba, pak i specifikace pravidel použití a
+konkrétní příklady. Pokud není uvedeno jinak, je příslušný prvek
+opakovatelný.
 
 Názvy prvků jsou orientační a lze je přiměřeně upravit, musí být však
-ošetřena kompatibilita (databázových) struktur na úrovni národní
-a mezinárodní evidence.
+ošetřena kompatibilita (databázových) struktur na úrovni národní a
+mezinárodní evidence.
 
-V tištěném výstupu se prvky popisující vztah korporací, fyzických osob
-a geografických jednotek k jednotkám popisu řeší prostřednictvím
-rejstříků, ostatní prvky lze připojit **k prvku 4.2.3. Obsah, regest**.
+V tištěném výstupu se prvky popisující vztah archivních autoritních
+záznamů k jednotkám popisu řeší prostřednictvím rejstříků, ostatní prvky
+lze připojit **k prvku 4.3.4 Obsah, tematický popis**.
 
 K níže uvedeným prvkům popisu lze na základě specifických potřeb archivu
 přidat další, jejich náplň se však nesmí ani částečně překrývat s prvky
-jinými a je třeba vzít v úvahu, že nebude zaručen jejich přenos při
-výměně nebo publikování dat. Prvky popisu archiválií uvedené v této
+jinými a je třeba vzít v úvahu, že nemusí být zaručen jejich přenos při
+výměně nebo publikování dat. [1]_ Prvky popisu archiválií uvedené v této
 kapitole tedy neomezují využívání prvků popisu vyžadovaných speciálními
 standardy, které používají specializované archivy (například systém
 archivů sdružených v Mezinárodní federaci filmových archivů – FIAF).
 
-Pro archivní pomůcky jsou použity **zkratky MS (manipulační seznam),
-I (inventář), K (katalog)**. Pokud není uvedeno jinak, jsou příklady jen
+Pro archivní pomůcky jsou použity **zkratky MS (manipulační seznam), I
+(inventář), K (katalog)**. Pokud není uvedeno jinak, jsou příklady jen
 ilustrativní, nikoli závazné.
 
 Univerzální prvky rozšířeného popisu
@@ -125,9 +143,9 @@ doplňující text, tudíž ani prius a posterius.
    originálu), pokud je popisována kopie, která byla prohlášena za
    archiválii, ale nenahrazuje existující předlohu.
 
-4. **Datace vzniku kopie, která nahrazuje zničenou archiválii:** Datace
+4. **Datace vzniku kopie, která nahrazuje zaniklou archiválii:** Datace
    fyzického vzniku kopie, která byla prohlášena za archiválii a nahrazuje
-   existující předlohu.
+   již neexistující předlohu.
 
 5. **Datace zpečetění jednotky popisu:** Používá se pouze u listin,
    pokud se liší od datace vydání nebo okamžiku fyzického vzniku.
@@ -143,7 +161,7 @@ doplňující text, tudíž ani prius a posterius.
    Záznam konfirmace/vidimusu:
 
    +-------------------------------------+------------+-------------------+
-   | **Obsah, regest, název**            | **Datace   | **Datace obsahu   |
+   | **Název**                           | **Datace   | **Datace obsahu   |
    |                                     | vzniku**   | dokumentu**       |
    +-------------------------------------+------------+-------------------+
    | Rudolf II. potvrzuje privilegia     | 1600       | 1400-1600         |
@@ -153,14 +171,14 @@ doplňující text, tudíž ani prius a posterius.
    Podřízený záznam insertu, resp. transumptu z roku 1400:
 
    ============================= =============================
-   **Obsah / regest**            **Datace insertu/transumptu**
+   **Název**                     **Datace insertu/transumptu**
    Václav IV. uděluje právo trhu 1400
    ============================= =============================
 
    Podřízený záznam insertu, resp. transumptu z roku 1500:
 
    +---------------------------------------+------------------------------+
-   | **Obsah / regest**                    | **Datace insertu/            |
+   | **Název**                             | **Datace insertu/            |
    |                                       | transumptu**                 |
    +---------------------------------------+------------------------------+
    | Vladislav Jagelonský uděluje právo    | 1500                         |
@@ -213,8 +231,31 @@ Uvedený výčet není úplný a lze evidovat i další typy datací.
 
 **Povinnost:** Prvek není povinný.
 
-Název autorského díla – prvek byl sloučen s prvkem 4.2.4 Formální název jednotky popisu
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Autorské dílo
+~~~~~~~~~~~~~
+
+**Obsah prvku**: Název autorského díla u rukopisů, hudebnin, map, atlasů,
+technických výkresů, grafických listů, kreseb, tisků do roku 1800 a po
+roce 1800, kinematografických filmů, zvukových archiválií a množstevních
+evidenčních jednotek. Používá se, pokud jednotkou popisu je autorské dílo,
+jeho část nebo verze.
+
+**Pravidla:**
+
+1. Hodnotou prvku je archivní autoritní záznam, který se uvádí v rejstříku
+   děl. Pro tvorbu označení a dalších částí popisu platí pravidla uvedená
+   v kapitole 11. Třída Dílo/výtvor.
+
+2. Názvy autorských děl lze uvádět v prvku 4.2.4 Formální název jednotky
+   popisu.
+
+3. Pokud není název autorského díla znám, nebo jej lze těžko určit, uměle
+   se nevytváří.
+
+4. Legenda na grafických listech a kresbách se popisuje v prvku 5.11.1
+   Legenda.
+
+**Povinnost:** Prvek je nepovinný.
 
 Způsob a forma dochování
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -237,13 +278,13 @@ c) záznamu o listině v rámci jiné listiny (používá se pouze u záznamu
    bližší specifikace se však nevylučuje. U ostatních druhů archiválií je
    třeba způsob dochování kvalifikovaně posoudit a popsat (například za
    originál z hlediska vztahu k předloze nelze prohlásit jediný dochovaný
-   koncept dopisu, nebo jedinou dochovanou distribuční kopii filmu,
+   koncept dopisu nebo jedinou dochovanou distribuční kopii filmu,
    přestože se z určitého hlediska jedná také o originály). Pokud nelze
    způsob a formu dochování spolehlivě určit, uvede se příslušné
    vysvětlení, případně „nelze určit“ (tj. stav jednotky popisu neumožnil
    určení), nebo „neurčeno“ (tj. zpracovatel nebyl schopen hodnotu určit).
 
-2. Otázka pravosti jednotky popisu se řeší **v prvku 4.2.3. Obsah, regest**.
+2. Otázka pravosti jednotky popisu se řeší **v prvku 4.3.4 Obsah, tematický popis**.
 
 
 **Povinnost:** Prvek je povinný pro listiny a otisky typářů v I, K.
@@ -290,7 +331,7 @@ VHS, formát A3).
 
    **Příklad k listinám:** šířka 350 mm, výška 450 mm, plika 100 mm.
 
-**Popis rozměrů u sfragistického materiálu:**\  [1]_ uvádí se tvar
+**Popis rozměrů u sfragistického materiálu:**\  [2]_ uvádí se tvar
 otisku nebo pečetní plochy typáře, dochovaná velikost pečetní plochy,
 aktuální rozměry pečetě nebo pečetní plochy (jen pokud se liší od
 velikosti původní) a výška typáře podle pravidel celostátního soupisu
@@ -408,8 +449,8 @@ apod.
 
 **Pravidla:**
 
-1. Měřítko se vždy uvádí ve tvaru 1:M nebo M:1 podle toho, zda je
-   zachyceno zvětšení či zmenšení oproti skutečné velikosti.
+1. Měřítko se vždy uvádí ve tvaru 1:M nebo M:1 podle toho, zda je zachyceno
+   zmenšení či zvětšení oproti skutečné velikosti.
 
 2. Pokud je na archiválii uvedeno měřítko, uvede se podle vzoru:
    1:100000 nebo 10:1.
@@ -425,7 +466,7 @@ apod.
    měřítko v jazyce dokumentu, tak výsledek výpočtu. Příklad zápisu:
    [1:380000], grafické měřítko: 20 Öst. Meilen = 20 mm.
 
-5. V případě mapového díla obvykle se uvádí pouze měřítko hlavního
+5. V případě mapového díla se obvykle uvádí pouze měřítko hlavního
    listu, u ostatních listů pouze tehdy,
    je-li to účelné. Měřítko je vhodné uvádět také u některých vedut –
    pohledů z ptačí perspektivy či takových, kde je patrný geometrický
@@ -446,8 +487,8 @@ planety Země, vesmíru a jeho částí)
 
 1. V případě fotografií, pohlednic a jiných dokumentů zobrazujících
    konkrétní stavbu, část veřejného prostoru či malé území stačí uvést
-   souřadnice jednoho významného, pokud možno v proměnách času stabilního,
-   bodu poblíž středu mapy. Údaj lze získat odečtením například na
+   souřadnice jednoho významného, pokud možno v proměnách času stabilního, bodu
+   poblíž středu zobrazeného území. Údaj lze získat odečtením například na
    veřejných mapových aplikacích.
 
 2. U map se zjišťují zeměpisné souřadnice mezních bodů daných průsečíky
@@ -507,10 +548,10 @@ pro vytvoření i případné pozdější úpravy jednotky popisu.
 **Pravidla:**
 
 1. Pokud techniku, nosič nebo látku záznamu nelze bezprostředně při
-   tvorbě popisu určit, uvede se obecnější termín (například tisk místo
-   ofset) nebo se uvede příslušné vysvětlení, případně „neurčeno“ (tj.
-   zpracovatel nebyl schopen hodnotu určit například kvůli absenci
-   příslušného technického vybavení).
+   tvorbě popisu určit, uvede se obecnější termín (například tisk namísto
+   ofsetu) nebo se uvede příslušné vysvětlení, případně „neurčeno“ (tj.
+   zpracovatel nebyl schopen hodnotu určit, například kvůli absenci příslušného
+   technického vybavení).
 
 2. Níže uvedené kategorie se při popisu kombinují do logických
    a srozumitelných formulací. Například názvy barev se u sfragistického
@@ -542,7 +583,7 @@ jednotky.
 
 
    **Látka záznamu:** například inkoust, železitoduběnkový inkoust,
-   rudka, olůvko, tuž, tužka černografitová, tužka barevná, tužka
+   rudka, olůvko, tuš, tužka černografitová, tužka barevná, tužka
    inkoustová, náplň kuličkového pera, barva pásky psacího stroje,
    tiskařská barva, toner (náplň laserových tiskáren a kopírek),
    pigmentová barva (například barvy akrylové, akvarelové, olejové,
@@ -567,7 +608,7 @@ jednotky.
    a papírem.
 
    Pokud jsou popisovány evidenční jednotky, které předpokládají
-   existenci vazby (například úřední knihy) a jednotka popisu přitom
+   existenci vazby (například úřední knihy), a jednotka popisu přitom
    nebyla vazbou nikdy opatřena, uvede se „volné listy“.
 
    U map je doporučeno použití prvku zejména v neobvyklých případech
@@ -619,9 +660,15 @@ Jazyk, písmo
 v jednotce popisu. Pokud je jazyková forma nevyhraněná, je uvedena
 příslušná jazyková kombinace.
 
-**Pravidla:** Pokud jazyk, typ písma nebo znakový systém nelze určit,
-uvede se příslušné vysvětlení, případně „neurčeno“ (tj. zpracovatel
-nebyl schopen určit).
+**Pravidla:**
+
+1. Pokud jazyk, typ písma nebo znakový systém nelze určit, uvede se
+   příslušné vysvětlení, případně „neurčeno“ (tj. zpracovatel nebyl
+   schopen určit).
+
+2. Na úrovni archivního souboru se hodnota všech zjištěných jazyků uvádí
+   v samostatném prvku, jehož hodnoty se nedědí na nižší úrovně a měly by
+   být v souladu s údaji v evidenčním listu NAD.
 
 **Povinnost:**
 
@@ -636,7 +683,7 @@ Určení písma a znakového systému je nepovinné s výjimkou textu
 **Jazyky** jednotek popisu jsou uvedeny **v příloze č. 2**.
 
 Viz soubor stažitelný na stránce
-https://www.mvcr.cz/clanek/metodiky.aspx.
+https://mv.gov.cz/metodicke-pokyny-upravujici-vykon-spisove-sluzby-a-archivnictvi?chapter=2.
 
 Edice a literatura
 ~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -683,38 +730,38 @@ Listiny do roku 1850 a po roce 1850
 Popisované role entit ve vztahu k listině:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Pokud není uvedeno jinak, položky jsou povinné pro K, tučně jsou
-vyznačeny položky povinné i pro I (platí i pro následující evidenční
+Pokud není uvedeno jinak, tučně jsou vyznačeny položky povinné pro I a K (platí
+i pro následující evidenční
 jednotky).
 
 +------------------------------------------------+---------------------+
 | **Typy entit**                                 | **Role entit**      |
 +------------------------------------------------+---------------------+
-| **Korporace / Osoba/bytost / Rod/rodina**      | **vydavatel** [2]_  |
+| **Korporace / Osoba/bytost / Rod/rodina**      | **vydavatel** [3]_  |
 +------------------------------------------------+---------------------+
 | **Korporace / Osoba/bytost / Rod/rodina**      | **pečetitel**       |
 +------------------------------------------------+---------------------+
 | **Korporace / Osoba/bytost / Rod/rodina**      | **příjemce**        |
 +------------------------------------------------+---------------------+
-| **Korporace / Osoba/bytost / Rod/rodina**      | **žadatel** [3]_    |
+| **Korporace / Osoba/bytost / Rod/rodina**      | **žadatel** [4]_    |
 +------------------------------------------------+---------------------+
-| Osoba/bytost                                   | svědek [4]_         |
+| Osoba/bytost                                   | svědek [5]_         |
 +------------------------------------------------+---------------------+
 | Osoba/bytost / Rod/rodina                      | ručitel             |
-|                                                | (rukojmě) [5]_      |
+|                                                | (rukojmě) [6]_      |
 +------------------------------------------------+---------------------+
 | Osoba/bytost                                   | písař               |
 +------------------------------------------------+---------------------+
 | **Geografický objekt**                         | **místo             |
-|                                                | vydání**\  [6]_     |
+|                                                | vydání**\  [7]_     |
 +------------------------------------------------+---------------------+
 | Geografický objekt                             | místo vzniku        |
 |                                                | jednotky            |
-|                                                | popisu [7]_         |
+|                                                | popisu [8]_         |
 +------------------------------------------------+---------------------+
 | Geografický objekt                             | místo vzniku        |
 |                                                | předlohy popisované |
-|                                                | kopie [8]_          |
+|                                                | kopie [9]_          |
 +------------------------------------------------+---------------------+
 | Korporace / Rod/rodina / Osoba/bytost /        | související entita  |
 | Geografický objekt / Událost / Dílo/výtvor /   |                     |
@@ -727,27 +774,25 @@ jednotky).
 Popisované role entit ve vztahu k úředním knihám, registraturním pomůckám a kartotékám:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Všechny uvedené prvky jsou povinné pouze pro K.
-
 +------------------------------------------------+---------------------+
 | **Typy entit**                                 | **Role              |
-|                                                | entit**\  [9]_      |
+|                                                | entit**\  [10]_     |
 +------------------------------------------------+---------------------+
-| Korporace / Osoba/bytost                       | autor textu [10]_   |
+| Korporace / Osoba/bytost                       | autor textu [11]_   |
 +------------------------------------------------+---------------------+
 | Korporace / Osoba/bytost                       | tvůrce výtvarné     |
-|                                                | stránky [11]_       |
+|                                                | stránky [12]_       |
 +------------------------------------------------+---------------------+
-| Osoba/bytost                                   | písař [12]_         |
+| Osoba/bytost                                   | písař [13]_         |
 +------------------------------------------------+---------------------+
-| Korporace / Osoba/bytost                       | výrobce [13]_       |
+| Korporace / Osoba/bytost                       | výrobce [14]_       |
 +------------------------------------------------+---------------------+
 | Geografický objekt                             | místo vzniku        |
 |                                                | jednotky popisu     |
 +------------------------------------------------+---------------------+
 | Geografický objekt                             | místo vzniku        |
 |                                                | předlohy popisované |
-|                                                | kopie [14]_         |
+|                                                | kopie [15]_         |
 +------------------------------------------------+---------------------+
 | Korporace / Rod/rodina / Osoba/bytost /        | související entita  |
 | Geografický objekt / Událost / Dílo/výtvor /   |                     |
@@ -759,9 +804,7 @@ Pro popis matrik narozených, oddaných a zemřelých platí standard z roku
 pro účely Základních pravidel v nezbytné míře upraven. Pokud není
 propojená databáze matrik s programem na tvorbu archivních pomůcek
 a s evidencí v IS CAM, je třeba editovat záznamy v každé z těchto
-různých aplikací zvlášť. Převodník prvků je uveden **v příloze č. 3**
-(viz soubor stažitelný na stránce
-https://www.mvcr.cz/clanek/metodiky.aspx).
+různých aplikací zvlášť.
 
 Rukopisy
 ------------
@@ -772,32 +815,32 @@ rukopisy.
 Popisované role entit ve vztahu k rukopisům:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Tučně jsou vyznačeny položky povinné i pro I.
+Tučně jsou vyznačeny položky povinné pro I a K.
 
 +------------------------------------------------+---------------------+
 | **Typy entit**                                 | **Role              |
-|                                                | entit**\  [15]_     |
+|                                                | entit**\  [16]_     |
 +------------------------------------------------+---------------------+
 | **Osoba/bytost**                               | **autor textu**     |
 +------------------------------------------------+---------------------+
 | Korporace / Osoba/bytost / Rod/rodina          | objednatel/příjemce |
-|                                                | [16]_               |
+|                                                | [17]_               |
 +------------------------------------------------+---------------------+
-| Korporace / Osoba/bytost / Rod/rodina          | vlastník [17]_      |
+| Korporace / Osoba/bytost / Rod/rodina          | vlastník [18]_      |
 +------------------------------------------------+---------------------+
 | Korporace / Osoba/bytost                       | překladatel         |
 +------------------------------------------------+---------------------+
 | **Korporace / Osoba/bytost**                   | **tvůrce výtvarné   |
-|                                                | stránky**\  [18]_   |
+|                                                | stránky**\  [19]_   |
 +------------------------------------------------+---------------------+
-| Osoba/bytost                                   | písař [19]_         |
+| Osoba/bytost                                   | písař [20]_         |
 +------------------------------------------------+---------------------+
 | Geografický objekt                             | místo vzniku        |
 |                                                | jednotky popisu     |
 +------------------------------------------------+---------------------+
 | Geografický objekt                             | místo vzniku        |
 |                                                | předlohy popisované |
-|                                                | kopie [20]_         |
+|                                                | kopie [21]_         |
 +------------------------------------------------+---------------------+
 | Korporace / Rod/rodina / Osoba/bytost /        | související entita  |
 | Geografický objekt / Událost / Dílo/výtvor /   |                     |
@@ -813,25 +856,25 @@ jednotky rukopisy, tak v rámci evidenčních jednotek karton a fascikl.
 Popisované role entit ve vztahu k hudebninám:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Tučně jsou vyznačeny položky povinné i pro I.
+Tučně jsou vyznačeny položky povinné pro I a K.
 
 +-----------------------------------------------+---------------------------------+
-| **Typy entit**                                | **Role entit**\  [21]_          |
+| **Typy entit**                                | **Role entit**\  [22]_          |
 +-----------------------------------------------+---------------------------------+
 | Korporace / Osoba/bytost / Rod/rodina         | vydavatel/nakladatel            |
 +-----------------------------------------------+---------------------------------+
 | **Korporace / Osoba/bytost**                  | **autor hudby/skladatel**       |
 +-----------------------------------------------+---------------------------------+
-| **Korporace / Osoba/bytost**                  | **autor textové                 |
-|                                               | složky/textař**\  [22]_         |
+| **Korporace / Osoba/bytost**                  | **autor textu**\  [23]_         |
+|                                               |                                 |
 +-----------------------------------------------+---------------------------------+
-| Korporace / Osoba/bytost                      | autor doprovodného textu [23]_  |
+| Korporace / Osoba/bytost                      | autor doprovodného textu [24]_  |
 +-----------------------------------------------+---------------------------------+
 | Osoba/bytost                                  | opisovač                        |
 +-----------------------------------------------+---------------------------------+
-| Korporace / Osoba/bytost                      | tvůrce výtvarné stránky [24]_   |
+| Korporace / Osoba/bytost                      | tvůrce výtvarné stránky [25]_   |
 +-----------------------------------------------+---------------------------------+
-| **Korporace / Osoba/bytost / Rod/rodina**     | **objednatel/příjemce**\  [25]_ |
+| **Korporace / Osoba/bytost / Rod/rodina**     | **objednatel/příjemce**\  [26]_ |
 +-----------------------------------------------+---------------------------------+
 | Korporace / Osoba/bytost                      | tiskárna/tiskař                 |
 +-----------------------------------------------+---------------------------------+
@@ -839,7 +882,7 @@ Tučně jsou vyznačeny položky povinné i pro I.
 |                                               | popisu**                        |
 +-----------------------------------------------+---------------------------------+
 | **Geografický objekt**                        | **místo vzniku předlohy         |
-|                                               | popisované kopie**\  [26]_      |
+|                                               | popisované kopie**\  [27]_      |
 +-----------------------------------------------+---------------------------------+
 | Korporace / Rod/rodina / Osoba/bytost /       | související entita              |
 | Geografický objekt / Událost / Dílo/výtvor /  |                                 |
@@ -860,9 +903,7 @@ Pro popisy vzniklé již v rámci celostátního soupisu se povinně použije
 pouze **prvek 4.5.2** Odkazy na příbuzné dokumenty, archiválie a pomůcky
 pro vyhledávání. Pokud tomu tak není a databáze pečetí není propojena
 s programem na tvorbu archivních pomůcek a s evidencí národních autorit,
-je třeba editovat záznamy v každé z těchto aplikací zvlášť. Převodník
-prvků je uveden **v příloze č. 4** (viz soubor stažitelný na stránce
-https://www.mvcr.cz/clanek/metodiky.aspx).
+je třeba editovat záznamy v každé z těchto aplikací zvlášť.
 
 S ohledem na definici v kapitole 2 je v tomto textu omezeno používání
 termínu pečetidlo, analogicky k razítkům a raznicím je třeba chápat
@@ -876,7 +917,7 @@ vyhledávání).
 
 **Speciální položky popisu typářů a jejich otisků:**
 
-Opis, nápis, exerque
+Opis, nápis, exergue
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 **Definice opisu:** Textová legenda probíhající po obvodu (okraji) pole
@@ -892,19 +933,19 @@ ní rovněž za opis.
 **Definice nápisu:** Textová legenda umístěná mimo oblast obvodového
 opisu, tj. uprostřed v pečetním poli, a to například na stuze nebo volně
 ve formě slov, ale i písmen, iniciál, monogramů, letopočtů apod. Nápis
-může doprovázet opis, nebo může být jediným textem v poli, s postupným
+může doprovázet opis, nebo může být jediným textem v poli; s postupným
 rozšířením razítek od konce 18. století pak stále více nahrazuje obraz.
 
-**Definice exerque:** Textová legenda, vlastně opis, umístěný na hraně
+**Definice exergue:** Textová legenda, vlastně opis, umístěný na hraně
 pečetě. Typicky se objevuje na mincovních pečetích (například Přemysla
 Otakara II.).
 
 **Pravidla:**
 
 Při zápisu se rozlišuje typ legendy takto: Opis: [text]. Nápis: [text].
-Exerque: [text].
+Exergue: [text].
 
-Způsob epigrafického vydání textu opisu, nápisu a exerque se řídí těmito
+Způsob epigrafického vydání textu opisu, nápisu a exergue se řídí těmito
 edičními zásadami:
 
 1. V případě, že text skutečně není čitelný v důsledku značné deformace
@@ -929,7 +970,7 @@ edičními zásadami:
 5. Zkratky vyjádřené kontrakčním či suspenzním znaménkem nebo jen
    prostým stažením písmen nemusí být rozvedeny. Pokud je k jejich
    rozvedení přikročeno, pak se rozvedený text zkratky umísťuje výlučně do
-   hrotitých závorek, například: D<OMI>NI, PR<E>S<BI>T<E>R, apod.
+   hrotitých závorek, například: D<OMI>NI, PR<E>S<BI>T<E>R.
 
 6. Rytcem typáře omylem obráceně vyrytá písmena (často „Z“, „S“) se
    v přepisu vyznačují korektně, neboť dostupné znaky na klávesnici, dané
@@ -942,15 +983,15 @@ edičními zásadami:
    vyjádřeno toto přerušení dvěma svislými čarami „\|\|“.
 
 8. Je-li text porušen v důsledku poškození, je chybějící písmeno, resp.
-   písmena ohraničena hranatou závorkou \[ \], například: +S´ BENES \[
+   písmena, ohraničeno hranatou závorkou \[ \], například: +S´ BENES \[
    \]ENBERG. Je-li možno počet chybějících písmen odhadnout, je doplněn
-   jejich počet tečkami, například [….]. Chybějící písmena mohou být podle
+   jejich počet tečkami, například [....]. Chybějící písmena mohou být podle
    interpretace zpracovatele doplněna, ale výlučně do hranatých závorek,
    například: HIn[KO]nIS.
 
 9. Pokud v opisu začíná text na jiné pozici než na 12. hod. pomyslného
    ciferníku, je jeho počáteční pozice vyjádřena číslovkou v kulaté
-   závorce, například: (15,oo) +S´ AnSELmI…
+   závorce, například: (15,oo) +S´ AnSELmI...
 
 
 **Opakovatelnost:** Prvek není opakovatelný.
@@ -973,7 +1014,7 @@ heraldických pravidel.
 
 **Speciální prvky popisu pro otisky připojené k dokumentu či na něm
 otištěné (např. přivěšené či přitištěné pečetě, oplatky, otisky razítek,
-slepotisky), nebo od něj druhotně oddělené (odstřižené, vystřižené)
+slepotisky) nebo od něj druhotně oddělené (odstřižené, vystřižené)
 a pro kopie otisků:**
 
 Koroborace dokumentu, k němuž byl popisovaný otisk připojen
@@ -992,8 +1033,8 @@ formule / koroborace.
 Počet otisků původní a současný
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-**Obsah prvku:** Součet počtu otisků, které se na dokumentu dochovaly
-a těch, po nichž zůstala jen stopa a skutečný počet otisků, které se na
+**Obsah prvku:** Součet počtu otisků, které se na dokumentu dochovaly, a těch,
+po nichž zůstala jen stopa, a skutečný počet otisků, které se na
 dokumentu dochovaly (včetně zlomků).
 
 **Pravidla:** Do současného počtu se nezahrnují zaniklé pečetě, po nichž
@@ -1032,7 +1073,7 @@ například v kazetách, přitištěny na tablech apod.
 Popisované role entit ve vztahu k typářům a jejich otiskům:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Tučně jsou vyznačeny položky povinné i pro I.
+Tučně jsou vyznačeny položky povinné pro I a K.
 
 **Typáře**
 
@@ -1051,7 +1092,7 @@ Tučně jsou vyznačeny položky povinné i pro I.
 +-----------------------------------------------+----------------------+
 | **Geografický objekt**                        | **místo vzniku       |
 |                                               | předlohy popisované  |
-|                                               | kopie**\  [27]_      |
+|                                               | kopie**\  [28]_      |
 +-----------------------------------------------+----------------------+
 | Korporace / Rod/rodina / Osoba/bytost /       | související entita   |
 | Geografický objekt / Událost / Dílo/výtvor /  |                      |
@@ -1068,10 +1109,10 @@ Tučně jsou vyznačeny položky povinné i pro I.
 +----------------------------------------------------+-----------------+
 | Geografický objekt                                 | místo vzniku    |
 |                                                    | jednotky        |
-|                                                    | popisu [28]_    |
+|                                                    | popisu [29]_    |
 +----------------------------------------------------+-----------------+
 | Geografický objekt                                 | místo           |
-|                                                    | vydání [29]_    |
+|                                                    | vydání [30]_    |
 +----------------------------------------------------+-----------------+
 | Korporace / Rod/rodina / Osoba/bytost /            | související     |
 | Geografický objekt / Událost / Dílo/výtvor /       | entita          |
@@ -1089,11 +1130,11 @@ Tučně jsou vyznačeny položky povinné i pro I.
 +-----------------------------------------------+----------------------+
 | **Geografický objekt**                        | **místo vzniku       |
 |                                               | jednotky             |
-|                                               | popisu**\  [30]_     |
+|                                               | popisu**\  [31]_     |
 +-----------------------------------------------+----------------------+
 | **Geografický objekt**                        | **místo vzniku       |
 |                                               | předlohy popisované  |
-|                                               | kopie**\  [31]_      |
+|                                               | kopie**\  [32]_      |
 +-----------------------------------------------+----------------------+
 | Korporace / Rod/rodina / Osoba/bytost /       | související entita   |
 | Geografický objekt / Událost / Dílo/výtvor /  |                      |
@@ -1110,10 +1151,8 @@ určených pro Tisky.
 Popisované role entit ve vztahu ke spisům:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Prvek je povinný pouze pro archivní pomůcku K.
-
 +----------------------------------------------------------+----------------------+
-| **Typy entit**                                           | **Role entit** [32]_ |
+| **Typy entit**                                           | **Role entit** [33]_ |
 +----------------------------------------------------------+----------------------+
 | Korporace / Rod/rodina / Osoba/bytost / Geografický      | související entita   |
 | objekt / Událost / Dílo/výtvor / Obecný pojem            |                      |
@@ -1125,7 +1164,7 @@ Mapy, mapová díla, atlasy
 Popisované role entit ve vztahu k mapám a atlasům:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Tučně jsou vyznačeny položky povinné i pro I.
+Tučně jsou vyznačeny položky povinné pro I a K.
 
 +------------------------------------------------+--------------------------+
 | **Typy entit**                                 | **Role entit**           |
@@ -1133,17 +1172,17 @@ Tučně jsou vyznačeny položky povinné i pro I.
 | **Korporace / Osoba/bytost / Rod/rodina**      | **vydavatel/nakladatel** |
 +------------------------------------------------+--------------------------+
 | Korporace / Osoba/bytost / Rod/rodina          | objednatel/příjemce      |
-|                                                | [33]_                    |
+|                                                | [34]_                    |
 +------------------------------------------------+--------------------------+
 | **Korporace / Osoba/bytost**                   | **kartograf**            |
 +------------------------------------------------+--------------------------+
-| Korporace / Osoba/bytost                       | autor textu [34]_        |
+| Korporace / Osoba/bytost                       | autor textu [35]_        |
 +------------------------------------------------+--------------------------+
 | Korporace / Osoba/bytost                       | tvůrce výtvarné stránky  |
-|                                                | [35]_                    |
+|                                                | [36]_                    |
 +------------------------------------------------+--------------------------+
 | Korporace / Osoba/bytost                       | tvůrce technického       |
-|                                                | zpracování [36]_         |
+|                                                | zpracování [37]_         |
 +------------------------------------------------+--------------------------+
 | Korporace / Osoba/bytost                       | fotograf                 |
 +------------------------------------------------+--------------------------+
@@ -1151,10 +1190,10 @@ Tučně jsou vyznačeny položky povinné i pro I.
 +------------------------------------------------+--------------------------+
 | Osoba/bytost                                   | editor                   |
 +------------------------------------------------+--------------------------+
-| Osoba/bytost                                   | kreslič [37]_            |
+| Osoba/bytost                                   | kreslič [38]_            |
 +------------------------------------------------+--------------------------+
 | Korporace / Osoba/bytost                       | výrobce nosiče záznamu   |
-|                                                | [38]_                    |
+|                                                | [39]_                    |
 +------------------------------------------------+--------------------------+
 | Korporace / Osoba/bytost                       | tiskárna/tiskař          |
 +------------------------------------------------+--------------------------+
@@ -1162,7 +1201,7 @@ Tučně jsou vyznačeny položky povinné i pro I.
 |                                                | popisu                   |
 +------------------------------------------------+--------------------------+
 | Geografický objekt                             | místo vzniku předlohy    |
-|                                                | popisované kopie [39]_   |
+|                                                | popisované kopie [40]_   |
 +------------------------------------------------+--------------------------+
 | Korporace / Rod/rodina / Osoba/bytost /        | související entita       |
 | Geografický objekt / Událost / Dílo/výtvor /   |                          |
@@ -1175,28 +1214,28 @@ Technické výkresy
 Popisované role entit ve vztahu k technickým výkresům:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Tučně jsou vyznačeny položky povinné i pro I.
+Tučně jsou vyznačeny položky povinné pro I a K.
 
 +-----------------------------------------------+---------------------------------+
 | **Typy entit**                                | **Role entit**                  |
 +-----------------------------------------------+---------------------------------+
-| **Korporace / Osoba/bytost / Rod/rodina**     | **objednatel/příjemce**\  [40]_ |
+| **Korporace / Osoba/bytost / Rod/rodina**     | **objednatel/příjemce**\  [41]_ |
 +-----------------------------------------------+---------------------------------+
-| **Korporace / Osoba/bytost**                  | **autor**\  [41]_               |
+| **Korporace / Osoba/bytost**                  | **autor**\  [42]_               |
 +-----------------------------------------------+---------------------------------+
 | Korporace / Osoba/bytost                      | schvalovatel technického        |
-|                                               | výkresu [42]_                   |
+|                                               | výkresu [43]_                   |
 +-----------------------------------------------+---------------------------------+
-| Korporace / Osoba/bytost                      | stavitel [43]_                  |
+| Korporace / Osoba/bytost                      | stavitel [44]_                  |
 +-----------------------------------------------+---------------------------------+
-| Korporace / Osoba/bytost                      | výrobce [44]_                   |
+| Korporace / Osoba/bytost                      | výrobce [45]_                   |
 +-----------------------------------------------+---------------------------------+
-| Osoba/bytost                                  | kreslič [45]_                   |
+| Osoba/bytost                                  | kreslič [46]_                   |
 +-----------------------------------------------+---------------------------------+
 | Geografický objekt                            | místo vzniku jednotky popisu    |
 +-----------------------------------------------+---------------------------------+
 | Geografický objekt                            | místo vzniku předlohy           |
-|                                               | popisované kopie [46]_          |
+|                                               | popisované kopie [47]_          |
 +-----------------------------------------------+---------------------------------+
 | Dílo/výtvor                                   | typové označení a název výrobku |
 |                                               | a typové stavby                 |
@@ -1219,7 +1258,7 @@ Legenda
 Popisované role entit ve vztahu ke grafickým listům a kresbám:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Tučně jsou vyznačeny položky povinné i pro I.
+Tučně jsou vyznačeny položky povinné pro I a K.
 
 +------------------------------------------------+----------------------+
 | **Typy entit**                                 | **Role entit**       |
@@ -1229,10 +1268,10 @@ Tučně jsou vyznačeny položky povinné i pro I.
 | Korporace / Osoba/bytost / Rod/rodina          | příjemce             |
 +------------------------------------------------+----------------------+
 | **Korporace / Osoba/bytost**                   | **tvůrce výtvarné    |
-|                                                | stránky**\  [47]_    |
+|                                                | stránky**\  [48]_    |
 +------------------------------------------------+----------------------+
 | **Korporace / Osoba/bytost**                   | **tvůrce technického |
-|                                                | zpracování**\  [48]_ |
+|                                                | zpracování**\  [49]_ |
 +------------------------------------------------+----------------------+
 | Korporace / Osoba/bytost                       | tiskárna/tiskař      |
 +------------------------------------------------+----------------------+
@@ -1241,7 +1280,7 @@ Tučně jsou vyznačeny položky povinné i pro I.
 +------------------------------------------------+----------------------+
 | Geografický objekt                             | místo vzniku         |
 |                                                | předlohy popisované  |
-|                                                | kopie [49]_          |
+|                                                | kopie [50]_          |
 +------------------------------------------------+----------------------+
 | Korporace / Rod/rodina / Osoba/bytost /        | obrazově a/nebo      |
 | Geografický objekt / Událost / Dílo/výtvor /   | zvukově zachycená    |
@@ -1253,8 +1292,7 @@ Tučně jsou vyznačeny položky povinné i pro I.
 +------------------------------------------------+----------------------+
 
 Pro popis vedut platí pravidla celostátního Soupisu vedut vzniklých do
-roku 1850. Převodník prvků je uveden **v příloze č. 5** (viz soubor
-stažitelný na stránce https://www.mvcr.cz/clanek/metodiky.aspx).
+roku 1850.
 
 Fotografické archiválie
 ----------------------------
@@ -1262,31 +1300,31 @@ Fotografické archiválie
 Popisované role entit ve vztahu k fotografickým archiváliím:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Tučně jsou vyznačeny položky povinné i pro I. Tato povinnost v rámci
+Tučně jsou vyznačeny položky povinné pro I a K. Tato povinnost v rámci
 inventáře neplatí pro fotoalba, pokud jejich popis není rozepsán na
 jednotlivé fotografie.
 
 +-------------------------------------------------+-------------------------+
 | **Typy entit**                                  | **Role entit**          |
 +-------------------------------------------------+-------------------------+
-| **Korporace / Osoba/bytost**                    | ** fotograf**\  [50]_   |
+| **Korporace / Osoba/bytost**                    | **fotograf**\  [51]_    |
 +-------------------------------------------------+-------------------------+
-| Korporace / Osoba/bytost / Rod/rodina           | příjemce [51]_          |
+| Korporace / Osoba/bytost / Rod/rodina           | příjemce [52]_          |
 +-------------------------------------------------+-------------------------+
-| Korporace / Osoba/bytost / Rod/rodina           | odesílatel [52]_        |
+| Korporace / Osoba/bytost / Rod/rodina           | odesílatel [53]_        |
 +-------------------------------------------------+-------------------------+
 | Korporace / Osoba/bytost                        | výrobce nosiče záznamu  |
-|                                                 | [53]_                   |
+|                                                 | [54]_                   |
 +-------------------------------------------------+-------------------------+
 | **Geografický objekt**                          | **místo                 |
-|                                                 | fotografování**\  [54]_ |
+|                                                 | fotografování**\  [55]_ |
 +-------------------------------------------------+-------------------------+
 | Korporace / Rod/rodina / Osoba/bytost /         | obrazově a/nebo zvukově |
 | Geografický objekt / Událost / Dílo/výtvor /    | zachycená entita        |
 | Obecný pojem                                    |                         |
 +-------------------------------------------------+-------------------------+
 | Geografický objekt                              | místo vzniku jednotky   |
-|                                                 | popisu [55]_            |
+|                                                 | popisu [56]_            |
 +-------------------------------------------------+-------------------------+
 | Korporace / Rod/rodina / Osoba/bytost /         | související entita      |
 | Geografický objekt / Událost / Dílo/výtvor /    |                         |
@@ -1309,21 +1347,21 @@ podobě.
 Popisované role entit ve vztahu ke kinematografickým filmům:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Tučně jsou vyznačeny položky povinné i pro I.
+Tučně jsou vyznačeny položky povinné pro I a K.
 
 +-------------------------------------------------+--------------------------------+
 | **Typy entit**                                  | **Role entit**                 |
 +-------------------------------------------------+--------------------------------+
 | **Korporace / Osoba/bytost / Rod/rodina**       | **produkční                    |
-|                                                 | společnost/producent**\  [56]_ |
+|                                                 | společnost/producent**\  [57]_ |
 +-------------------------------------------------+--------------------------------+
-| Korporace / Osoba/bytost / Rod/rodina           | objednatel/příjemce [57]_      |
+| Korporace / Osoba/bytost / Rod/rodina           | objednatel/příjemce [58]_      |
 +-------------------------------------------------+--------------------------------+
 | Korporace / Osoba/bytost                        | distributor                    |
 +-------------------------------------------------+--------------------------------+
 | **Osoba/bytost**                                | **režisér**                    |
 +-------------------------------------------------+--------------------------------+
-| **Osoba/bytost**                                | **scénárista**                 |
+| **Osoba/bytost**                                | **scenárista**                 |
 +-------------------------------------------------+--------------------------------+
 | **Osoba/bytost**                                | **kameraman**                  |
 +-------------------------------------------------+--------------------------------+
@@ -1332,10 +1370,10 @@ Tučně jsou vyznačeny položky povinné i pro I.
 | **Korporace / Osoba/bytost**                    | **autor dialogu**              |
 +-------------------------------------------------+--------------------------------+
 | **Korporace / Osoba/bytost**                    | **autor                        |
-|                                                 | hudby/skladatel**\  [58]_      |
+|                                                 | hudby/skladatel**\  [59]_      |
 +-------------------------------------------------+--------------------------------+
-| **Korporace / Osoba/bytost**                    | **autor textové                |
-|                                                 | složky/textař**                |
+| **Korporace / Osoba/bytost**                    | **autor textu**                |
+|                                                 |                                |
 +-------------------------------------------------+--------------------------------+
 | Korporace / Osoba/bytost                        | autor komentáře                |
 +-------------------------------------------------+--------------------------------+
@@ -1344,9 +1382,9 @@ Tučně jsou vyznačeny položky povinné i pro I.
 | Korporace / Osoba/bytost                        | autor triků a speciálních      |
 |                                                 | efektů                         |
 +-------------------------------------------------+--------------------------------+
-| Korporace / Osoba/bytost / Rod/rodina           | interpret hudby [59]_          |
+| Korporace / Osoba/bytost / Rod/rodina           | interpret hudby [60]_          |
 +-------------------------------------------------+--------------------------------+
-| Korporace / Osoba/bytost                        | tvůrce výtvarné stránky [60]_  |
+| Korporace / Osoba/bytost                        | tvůrce výtvarné stránky [61]_  |
 +-------------------------------------------------+--------------------------------+
 | Osoba/bytost                                    | dramaturg                      |
 +-------------------------------------------------+--------------------------------+
@@ -1356,16 +1394,16 @@ Tučně jsou vyznačeny položky povinné i pro I.
 +-------------------------------------------------+--------------------------------+
 | Korporace / Osoba/bytost                        | zvuk/zvukař                    |
 +-------------------------------------------------+--------------------------------+
-| Korporace / Osoba/bytost / Rod/rodina           | účinkující [61]_               |
+| Korporace / Osoba/bytost / Rod/rodina           | účinkující [62]_               |
 +-------------------------------------------------+--------------------------------+
 | Korporace / Osoba/bytost                        | překladatel                    |
 +-------------------------------------------------+--------------------------------+
 | Korporace / Osoba/bytost                        | zpracovatel nosiče záznamu     |
-|                                                 | [62]_                          |
+|                                                 | [63]_                          |
 +-------------------------------------------------+--------------------------------+
-| Korporace / Osoba/bytost                        | výrobce nosiče záznamu [63]_   |
+| Korporace / Osoba/bytost                        | výrobce nosiče záznamu [64]_   |
 +-------------------------------------------------+--------------------------------+
-| Geografický objekt                              | místo natáčení [64]_           |
+| Geografický objekt                              | místo natáčení [65]_           |
 +-------------------------------------------------+--------------------------------+
 | Korporace / Rod/rodina / Osoba/bytost /         | obrazově a/nebo zvukově        |
 | Geografický objekt / Událost / Dílo/výtvor /    | zachycená entita               |
@@ -1391,40 +1429,40 @@ Délka zvukového záznamu
 Popisované role entit ve vztahu ke zvukovým archiváliím:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Tučně jsou vyznačeny položky povinné i pro I.
+Tučně jsou vyznačeny položky povinné pro I a K.
 
 +-------------------------------------------------+--------------------------------+
 | **Typy entit**                                  | **Role entit**                 |
 +-------------------------------------------------+--------------------------------+
 | **Korporace / Osoba/bytost / Rod/rodina**       | **produkční                    |
-|                                                 | společnost/producent**\  [65]_ |
+|                                                 | společnost/producent**\  [66]_ |
 +-------------------------------------------------+--------------------------------+
-| Korporace / Osoba/bytost / Rod/rodina           | objednatel/příjemce [66]_      |
+| Korporace / Osoba/bytost / Rod/rodina           | objednatel/příjemce [67]_      |
 +-------------------------------------------------+--------------------------------+
 | Korporace / Osoba/bytost                        | distributor                    |
 +-------------------------------------------------+--------------------------------+
 | **Osoba/bytost**                                | **režisér**                    |
 +-------------------------------------------------+--------------------------------+
-| **Osoba/bytost**                                | **scénárista**                 |
+| **Osoba/bytost**                                | **scenárista**                 |
 +-------------------------------------------------+--------------------------------+
 | **Korporace / Osoba/bytost**                    | **autor námětu**               |
 +-------------------------------------------------+--------------------------------+
 | **Korporace / Osoba/bytost**                    | **autor dialogu**              |
 +-------------------------------------------------+--------------------------------+
 | **Korporace / Osoba/bytost**                    | **autor                        |
-|                                                 | hudby/skladatel**\  [67]_      |
+|                                                 | hudby/skladatel**\  [68]_      |
 +-------------------------------------------------+--------------------------------+
-| **Korporace / Osoba/bytost**                    | **autor textové                |
-|                                                 | složky/textař**                |
+| **Korporace / Osoba/bytost**                    | **autor textu**                |
+|                                                 |                                |
 +-------------------------------------------------+--------------------------------+
 | Korporace / Osoba/bytost                        | autor komentáře                |
 +-------------------------------------------------+--------------------------------+
 | Korporace / Osoba/bytost                        | autor triků a speciálních      |
 |                                                 | efektů                         |
 +-------------------------------------------------+--------------------------------+
-| Korporace / Osoba/bytost / Rod/rodina           | interpret hudby [68]_          |
+| Korporace / Osoba/bytost / Rod/rodina           | interpret hudby [69]_          |
 +-------------------------------------------------+--------------------------------+
-| Korporace / Osoba/bytost                        | tvůrce výtvarné stránky [69]_  |
+| Korporace / Osoba/bytost                        | tvůrce výtvarné stránky [70]_  |
 +-------------------------------------------------+--------------------------------+
 | Osoba/bytost                                    | dramaturg                      |
 +-------------------------------------------------+--------------------------------+
@@ -1432,16 +1470,16 @@ Tučně jsou vyznačeny položky povinné i pro I.
 +-------------------------------------------------+--------------------------------+
 | Korporace / Osoba/bytost                        | zvuk/zvukař                    |
 +-------------------------------------------------+--------------------------------+
-| Korporace / Osoba/bytost / Rod/rodina           | účinkující [70]_               |
+| Korporace / Osoba/bytost / Rod/rodina           | účinkující [71]_               |
 +-------------------------------------------------+--------------------------------+
 | Korporace / Osoba/bytost                        | překladatel                    |
 +-------------------------------------------------+--------------------------------+
 | Korporace / Osoba/bytost                        | zpracovatel nosiče záznamu     |
-|                                                 | [71]_                          |
+|                                                 | [72]_                          |
 +-------------------------------------------------+--------------------------------+
-| Korporace / Osoba/bytost                        | výrobce nosiče záznamu [72]_   |
+| Korporace / Osoba/bytost                        | výrobce nosiče záznamu [73]_   |
 +-------------------------------------------------+--------------------------------+
-| Geografický objekt                              | místo natáčení [73]_           |
+| Geografický objekt                              | místo natáčení [74]_           |
 +-------------------------------------------------+--------------------------------+
 | Korporace / Rod/rodina / Osoba/bytost /         | obrazově a/nebo zvukově        |
 | Geografický objekt / Událost / Dílo/výtvor /    | zachycená entita               |
@@ -1460,21 +1498,21 @@ Tisky do roku 1800 a po roce 1800
 Popisované role entit ve vztahu k tiskům do roku 1800 a po roce 1800:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Tučně jsou vyznačeny položky povinné i pro I.
+Tučně jsou vyznačeny položky povinné pro I a K.
 
 +----------------------------------------------+--------------------------+
-| **Typy entit**                               | **Role entit**\  [74]_   |
+| **Typy entit**                               | **Role entit**\  [75]_   |
 +----------------------------------------------+--------------------------+
 | **Korporace / Osoba/bytost / Rod/rodina**    | **vydavatel/nakladatel** |
 +----------------------------------------------+--------------------------+
-| Korporace / Osoba/bytost / Rod/rodina        | příjemce [75]_           |
+| Korporace / Osoba/bytost / Rod/rodina        | příjemce [76]_           |
 +----------------------------------------------+--------------------------+
-| Korporace / Osoba/bytost / Rod/rodina        | vlastník [76]_           |
+| Korporace / Osoba/bytost / Rod/rodina        | vlastník [77]_           |
 +----------------------------------------------+--------------------------+
 | **Korporace / Osoba/bytost**                 | **autor textu**          |
 +----------------------------------------------+--------------------------+
 | Korporace / Osoba/bytost                     | tvůrce výtvarné stránky  |
-|                                              | [77]_                    |
+|                                              | [78]_                    |
 +----------------------------------------------+--------------------------+
 | Korporace / Osoba/bytost                     | fotograf                 |
 +----------------------------------------------+--------------------------+
@@ -1489,7 +1527,7 @@ Tučně jsou vyznačeny položky povinné i pro I.
 | Osoba/bytost                                 | lektor                   |
 +----------------------------------------------+--------------------------+
 | Korporace / Osoba/bytost                     | výrobce nosiče záznamu   |
-|                                              | [78]_                    |
+|                                              | [79]_                    |
 +----------------------------------------------+--------------------------+
 | Korporace / Osoba/bytost                     | tiskárna/tiskař          |
 +----------------------------------------------+--------------------------+
@@ -1497,7 +1535,7 @@ Tučně jsou vyznačeny položky povinné i pro I.
 +----------------------------------------------+--------------------------+
 | **Geografický objekt**                       | **místo vzniku předlohy  |
 |                                              | popisované               |
-|                                              | kopie**\  [79]_          |
+|                                              | kopie**\  [80]_          |
 +----------------------------------------------+--------------------------+
 | Korporace / Rod/rodina / Osoba/bytost /      | související entita       |
 | Geografický objekt / Událost / Dílo/výtvor / |                          |
@@ -1510,7 +1548,7 @@ Pohlednice
 Popisované role entit ve vztahu k pohlednicím:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Tučně je vyznačena položka povinná i pro I.
+Tučně je vyznačena položka povinná pro I a K.
 
 +----------------------------------------------+-----------------------+
 | **Typy entit**                               | **Role entit**        |
@@ -1524,7 +1562,7 @@ Tučně je vyznačena položka povinná i pro I.
 | Korporace / Osoba/bytost                     | fotograf              |
 +----------------------------------------------+-----------------------+
 | Korporace / Osoba/bytost                     | tvůrce výtvarné       |
-|                                              | stránky [80]_         |
+|                                              | stránky [81]_         |
 +----------------------------------------------+-----------------------+
 | Korporace / Osoba/bytost                     | tiskárna/tiskař       |
 +----------------------------------------------+-----------------------+
@@ -1532,11 +1570,11 @@ Tučně je vyznačena položka povinná i pro I.
 +----------------------------------------------+-----------------------+
 | Geografický objekt                           | místo vzniku předlohy |
 |                                              | popisované            |
-|                                              | kopie [81]_           |
+|                                              | kopie [82]_           |
 +----------------------------------------------+-----------------------+
 | **Korporace / Rod/rodina / Osoba/bytost /    | **obrazově a/nebo     |
 | Geografický objekt / Událost / Dílo/výtvor / | zvukově zachycená     |
-| Obecný pojem**                               | entita**\  [82]_      |
+| Obecný pojem**                               | entita**\  [83]_      |
 +----------------------------------------------+-----------------------+
 | Korporace / Rod/rodina / Osoba/bytost /      | související entita    |
 | Geografický objekt / Událost / Dílo/výtvor / |                       |
@@ -1548,8 +1586,6 @@ Plakáty
 
 Popisované role entit ve vztahu k plakátům:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-Všechny uvedené prvky jsou povinné pouze pro K.
 
 +------------------------------------------------+----------------------+
 | **Typy entit**                                 | **Role entit**       |
@@ -1569,7 +1605,7 @@ Všechny uvedené prvky jsou povinné pouze pro K.
 +------------------------------------------------+----------------------+
 | Geografický objekt                             | místo vzniku         |
 |                                                | předlohy popisované  |
-|                                                | kopie [83]_          |
+|                                                | kopie [84]_          |
 +------------------------------------------------+----------------------+
 | Korporace / Rod/rodina / Osoba/bytost /        | obrazově a/nebo      |
 | Geografický objekt / Událost / Dílo/výtvor /   | zvukově zachycená    |
@@ -1586,7 +1622,7 @@ Cenné papíry
 Popisované role entit ve vztahu k cenným papírům:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Tučně je vyznačena položka povinná pro I.
+Tučně je vyznačena položka povinná pro I a K.
 
 +------------------------------------------------+---------------------+
 | **Typy entit**                                 | **Role entit**      |
@@ -1605,7 +1641,7 @@ Tučně je vyznačena položka povinná pro I.
 +------------------------------------------------+---------------------+
 | Geografický objekt                             | místo vzniku        |
 |                                                | předlohy popisované |
-|                                                | kopie [84]_         |
+|                                                | kopie [85]_         |
 +------------------------------------------------+---------------------+
 | Korporace / Rod/rodina / Osoba/bytost /        | související entita  |
 | Geografický objekt / Událost / Dílo/výtvor /   |                     |
@@ -1618,7 +1654,7 @@ Tučně je vyznačena položka povinná pro I.
 Popisované role entit ve vztahu ke štočkům:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Tučně je vyznačena položka povinná i pro I.
+Tučně je vyznačena položka povinná pro I a K.
 
 +------------------------------------------------+----------------------+
 | **Typy entit**                                 | **Role entit**       |
@@ -1639,10 +1675,10 @@ Tučně je vyznačena položka povinná i pro I.
 +------------------------------------------------+----------------------+
 | Geografický objekt                             | místo vzniku         |
 |                                                | předlohy popisované  |
-|                                                | kopie [85]_          |
+|                                                | kopie [86]_          |
 +------------------------------------------------+----------------------+
 | **Korporace / Rod/rodina / Osoba/bytost /      | **související        |
-| Geografický objekt / Událost / Dílo/výtvor /   | entita**\  [86]_     |
+| Geografický objekt / Událost / Dílo/výtvor /   | entita**\  [87]_     |
 | Obecný pojem**                                 |                      |
 +------------------------------------------------+----------------------+
 
@@ -1651,8 +1687,6 @@ Digitální archivní jednotky
 
 Popisované role entit ve vztahu k digitálním archivním jednotkám:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-Prvek je povinný pouze pro archivní pomůcku K.
 
 +----------------------------------------------------------+-------------+
 | **Typy entit**                                           | **Role      |
@@ -1668,7 +1702,7 @@ Numizmatické předměty
 Popisované role entit ve vztahu k numizmatickým předmětům:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Tučně je vyznačena položka povinná i pro I.
+Tučně je vyznačena položka povinná pro I a K.
 
 +------------------------------------------------+---------------------+
 | **Typy entit**                                 | **Role entit**      |
@@ -1689,7 +1723,7 @@ Tučně je vyznačena položka povinná i pro I.
 +------------------------------------------------+---------------------+
 | Geografický objekt                             | místo vzniku        |
 |                                                | předlohy popisované |
-|                                                | kopie [87]_         |
+|                                                | kopie [88]_         |
 +------------------------------------------------+---------------------+
 | Korporace / Rod/rodina / Osoba/bytost /        | související entita  |
 | Geografický objekt / Událost / Dílo/výtvor /   |                     |
@@ -1699,15 +1733,49 @@ Tučně je vyznačena položka povinná i pro I.
 Faleristické předměty
 --------------------------
 
+Úroveň vyznamenání / ceny (faleristického předmětu)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**Obsah prvku:** Označení úrovně vyznamenání / ceny (třídy, stupně) dle
+příslušných stanov a výtvarného řešení dekorace.
+
+**Povinnost:** Prvek je povinný pro K, pokud v daném případě existuje.
+
+**Opakovatelnost:** Prvek není opakovatelný.
+
+**Příklady:**
+
+I\. třída (velkokřížníků)
+
+V\. třída (rytířů)
+
+II\. stupeň (stříbrná)
+
+Skupina vyznamenání / ceny (faleristického předmětu)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**Obsah prvku:** Označení skupiny vyznamenání / ceny (vojenská, občanská)
+dle příslušných stanov a výtvarného řešení dekorace.
+
+**Povinnost:** Prvek je povinný pro K, pokud v daném případě existuje.
+
+**Opakovatelnost:** Prvek není opakovatelný.
+
+**Příklady:**
+
+vojenská
+
+občanská (civilní)
+
 Popisované role entit ve vztahu k faleristickým předmětům:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Tučně jsou vyznačeny položky povinné i pro I.
+Tučně je vyznačena položka povinná pro I a K.
 
 +--------------------------------------------------+-----------------------+
 | **Typy entit**                                   | **Role entit**        |
 +--------------------------------------------------+-----------------------+
-| **Korporace / Osoba/bytost / Rod/rodina**        | **vydavatel**\  [88]_ |
+| **Korporace / Osoba/bytost / Rod/rodina**        | **vydavatel**\  [89]_ |
 +--------------------------------------------------+-----------------------+
 | Korporace / Osoba/bytost / Rod/rodina            | příjemce              |
 +--------------------------------------------------+-----------------------+
@@ -1743,8 +1811,6 @@ Jiné
 Popisované role entit ve vztahu k evidenční jednotce Jiné:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Prvek je povinný pouze pro archivní pomůcku K.
-
 +----------------------------------------------------------+-------------+
 | **Typy entit**                                           | **Role      |
 |                                                          | entit**     |
@@ -1754,30 +1820,39 @@ Prvek je povinný pouze pro archivní pomůcku K.
 +----------------------------------------------------------+-------------+
 
 .. [1]
+   Metodický návod č. 6/2022 odboru archivní správy a spisové služby
+   Ministerstva vnitra, kterým se vydává Standard EAD3 pro vytváření,
+   ukládání a zasílání archivních pomůcek a ucelených částí popisu
+   archivních souborů v digitální podobě, 3. 11. 2022. In: Ministerstvo
+   vnitra ČR, Archivnictví, archivní standardy, online in:
+   https://mv.gov.cz/archivni-standardy-2?chapter=1 [citováno 2. 11.
+   2026].
+
+.. [2]
    U otisků razítek a slepotisků to platí přiměřeně k významu dokumentu
    a otisku.
 
-.. [2]
-   Pokud listinu vydává korporace prostřednictvím pověřené Osoba/bytost,
+.. [3]
+   Pokud listinu vydává korporace prostřednictvím pověřené fyzické osoby,
    uvádí se oba subjekty.
 
-.. [3]
+.. [4]
    Používá se pouze tehdy, není-li žadatel (tj. petent) o vyhotovení
    listiny totožný s příjemcem.
 
-.. [4]
-   V případě kombinace rolí svědek a pečetitel u jedné listiny, se
+.. [5]
+   V případě kombinace rolí svědek a pečetitel u jedné listiny se
    uvádějí pouze svědkové, kteří nejsou totožní s pečetiteli.
 
-.. [5]
-   V případě kombinace rolí ručitel a pečetitel u jedné listiny, se
+.. [6]
+   V případě kombinace rolí ručitel a pečetitel u jedné listiny se
    uvádějí pouze ručitelé, kteří nejsou totožní s pečetiteli.
 
-.. [6]
+.. [7]
    Pro místo vzniku kopií, inzertů a transumptů slouží jiné prvky – viz
    níže.
 
-.. [7]
+.. [8]
    Používá se v těchto případech:
 
      • je-li místo vzniku listiny odlišné od místa vydání.
@@ -1785,95 +1860,94 @@ Prvek je povinný pouze pro archivní pomůcku K.
        nahrazující archiválii zaniklou.
      • pro místo vzniku inzertu, resp. transumptu.
 
-
-.. [8]
-   Používá se pro místo vydání, resp. vzniku zničené listiny, která byla
+.. [9]
+   Používá se pro místo vydání, resp. vzniku zaniklé listiny, která byla
    předlohou pro popisovanou kopii, jež ji nahrazuje.
 
-.. [9]
+.. [10]
    Níže uvedené role se nepoužívají pro tvůrce dokumentů vložených nebo
    vlepených, které by při samostatném výskytu samy tvořily jednotky
    popisu, případně i evidenční jednotku (typické například pro obecní
    kroniky). Tito tvůrci jsou, stejně jako uvedené dokumenty, evidováni
    na nižší úrovni popisu.
 
-.. [10]
+.. [11]
    Použije se přiměřeně k významu informace (například u obecních
    kronikářů).
 
-.. [11]
+.. [12]
    Tvůrci ozdobných prvků, kaligrafie, kreseb apod. (s výjimkou výrobců
    knižní vazby).
 
-.. [12]
+.. [13]
    Použije se přiměřeně k významu informace (například u středověkých
    a raně novověkých knih, dále pro zhotovitele čistopisu kroniky, pokud
    nebyl totožný s kronikářem apod.).
 
-.. [13]
+.. [14]
    Výrobce nosiče záznamu (výrobce vazby, ručního papíru atp.).
 
-.. [14]
-   Používá se pro místo vzniku zničené archiválie, která byla předlohou
+.. [15]
+   Používá se pro místo vzniku zaniklé archiválie, která byla předlohou
    pro popisovanou kopii, jež ji nahrazuje.
 
-.. [15]
+.. [16]
    Níže uvedené role se nepoužívají pro tvůrce dokumentů vložených nebo
    vlepených, které by při samostatném výskytu samy tvořily
    jednotlivost, resp. evidenční jednotku (typické například pro
    spolkové kroniky). Tito tvůrci jsou, stejně jako uvedené dokumenty,
    evidováni na nižší úrovni popisu.
 
-.. [16]
+.. [17]
    Zde subjekty, které si dílo objednaly, nebo subjekty, jimž byly
    rukopisy dedikovány.
 
-.. [17]
+.. [18]
    Vlastnictví se identifikuje pomocí supralibros, příjemeckých poznámek
    apod.
 
-.. [18]
+.. [19]
    Tvůrci ozdobných prvků, kaligrafie, kreseb apod.
 
-.. [19]
+.. [20]
    Použije se přiměřeně k významu informace (například u středověkých
    rukopisů, dále pro zhotovitele čistopisu kroniky, pokud nebyl totožný
    s kronikářem apod.).
 
-.. [20]
-   Používá se pro místo vzniku zničené archiválie, která byla předlohou
+.. [21]
+   Používá se pro místo vzniku zaniklé archiválie, která byla předlohou
    pro popisovanou kopii, jež ji nahrazuje.
 
-.. [21]
+.. [22]
    Níže uvedené role se nepoužívají pro tvůrce dokumentů vložených nebo
    vlepených, které by při samostatném výskytu samy tvořily jednotky
    popisu, případně i evidenční jednotku. Tito tvůrci jsou, stejně jako
    uvedené dokumenty, evidováni na nižší úrovni popisu.
 
-.. [22]
-   Používá se i tehdy, je-li autor hudby/skladatel a autor textové
-   složky/textař totožný.
-
 .. [23]
+   Používá se i tehdy, je-li autor hudby/skladatel totožný s autorem
+   textu.
+
+.. [24]
    Používá se pro tvůrce doprovodných textů (například úvodního slova
    k vydání skladby).
 
-.. [24]
-   Tvůrci ozdobných prvků, kaligrafie, kreseb apod. (s výjimkou výrobců
-   knižní vazby)
-
 .. [25]
+   Tvůrci ozdobných prvků, kaligrafie, kreseb apod. (s výjimkou výrobců
+   knižní vazby).
+
+.. [26]
    Zde subjekty, které si dílo objednaly, nebo subjekty, jimž byly
    hudebniny dedikovány.
 
-.. [26]
-   Používá se pro místo vzniku zničené archiválie, která byla předlohou
+.. [27]
+   Používá se pro místo vzniku zaniklé archiválie, která byla předlohou
    pro popisovanou kopii, jež ji nahrazuje.
 
-.. [27]
+.. [28]
    Místo, kde byla vyrobena předloha kopie typáře.
 
-.. [28]
+.. [29]
    Místo, kde otisk vznikl (například místo zpečetění dokumentu,
    provedení sekundárního otisku atd.). Pokud není používán systém
    evidence entit podle kapitoly 7, platí pravidla celostátního soupisu:
@@ -1881,94 +1955,94 @@ Prvek je povinný pouze pro archivní pomůcku K.
    „Určení místa je uváděno i formulacemi převzatými z textu dokumentu,
    jako například „apud Egram“ („u Chebu“)“, nebo „V Chomutově, dne…“,
    nebo „… přede mnou, notářem Janou Kalvodovou, Brno, Na Okrouhlišti
-   323/65…“ atp.).
+   323/65…“ atp.
 
-.. [29]
+.. [30]
    Místo vydání dokumentu, jehož byl popisovaný originální otisk
    součástí. Používá se pouze, pokud se liší od místa vzniku otisku.
 
-.. [30]
+.. [31]
    Místo, kde byla kopie otisku vyrobena.
 
-.. [31]
+.. [32]
    Místo, kde vznikla předloha kopie (většinou originální typář či
    otisk).
 
-.. [32]
+.. [33]
    Přiměřeně významu informace.
 
-.. [33]
+.. [34]
    Subjekty, které si u vydavatele/nakladatele objednaly vydání díla,
    nebo subjekty, kterým byly mapy dedikovány.
 
-.. [34]
+.. [35]
    Tvůrce legendy mapy nebo doprovodných textů (například vlastivědných
    informací k místům na mapě zachyceným, úvodního slova atlasu apod.).
 
-.. [35]
+.. [36]
    Například tvůrce ilustrací.
 
-.. [36]
+.. [37]
    Tvůrci technického zpracování (například rytci).
 
-.. [37]
+.. [38]
    Používá se pouze tehdy, není-li kreslič totožný s tvůrcem mapy nebo
    tvůrcem obsahu mapové části.
 
-.. [38]
+.. [39]
    Výrobce nosiče záznamu (výrobce vazby, ručního papíru atp.)
    s výjimkou tiskáren.
 
-.. [39]
-   Používá se pro místo vzniku zničené archiválie, která byla předlohou
+.. [40]
+   Používá se pro místo vzniku zaniklé archiválie, která byla předlohou
    pro popisovanou kopii, jež ji nahrazuje.
 
-.. [40]
+.. [41]
    Subjekty, které si technické výkresy objednaly, nebo subjekty, kterým
    byly technické výkresy určeny.
 
-.. [41]
+.. [42]
    Projektanti, konstruktéři, architekti, designéři apod. Pokud
    technický výkres zhotovil zaměstnanec korporace, uvedou se oba
    subjekty. Pokud je autor totožný se stavitelem / výrobcem, uvádějí se
    obě role.
 
-.. [42]
+.. [43]
    Subjekty, které technický výkres přezkoušely a schválily.
 
-.. [43]
+.. [44]
    Subjekty, které realizaci stavby provedly nebo měly provést.
 
-.. [44]
+.. [45]
    Subjekty, které předmět technického výkresu vyrobily nebo měly
    vyrobit.
 
-.. [45]
+.. [46]
    Používá se pouze tehdy, není-li kreslič totožný s autorem.
 
-.. [46]
-   Používá se pro místo vzniku zničené archiválie, která byla předlohou
-   pro popisovanou kopii, jež ji nahrazuje.
-
 .. [47]
-   Tvůrci včetně autorů předloh (malíři, grafici apod.).
+   Používá se pro místo vzniku zaniklé archiválie, která byla předlohou
+   pro popisovanou kopii, jež ji nahrazuje.
 
 .. [48]
-   Tvůrci technického zpracování (například rytci).
+   Tvůrci včetně autorů předloh (malíři, grafici apod.).
 
 .. [49]
-   Používá se pro místo vzniku zničené archiválie, která byla předlohou
-   pro popisovanou kopii, jež ji nahrazuje.
+   Tvůrci technického zpracování (například rytci).
 
 .. [50]
+   Používá se pro místo vzniku zaniklé archiválie, která byla předlohou
+   pro popisovanou kopii, jež ji nahrazuje.
+
+.. [51]
    Subjekty, které pořídily fotografický záznam ve smyslu prvotního
    zachycení obrazu na citlivý povrch. Pokud je v případě fotografických
    živností známa pouze korporace a nikoli konkrétní fotograf, který
-   pořídil fotografický záznam, uvede se název korporace, pokud jsou
+   pořídil fotografický záznam, uvede se název korporace; pokud jsou
    známy oba subjekty, uvedou se oba, a to i tehdy, když se jedná
    o podnikající fyzickou osobu.
 
-.. [51]
+.. [52]
    Sem patří subjekty:
 
    • které si vytvoření fotografických záznamů objednaly ve vztahu
@@ -1979,17 +2053,16 @@ Prvek je povinný pouze pro archivní pomůcku K.
 
    • jimž byly určeny fotografie nesoucí znaky poštovní korespondence.
 
-
-.. [52]
+.. [53]
    Subjekty, které zaslaly fotografie nesoucí znaky poštovní
    korespondence.
 
-.. [53]
+.. [54]
    Výrobce kinofilmů, fotografických papírů, papírových podložek, dále
    pak subjekty, které vyvolaly fotografie atp. Pokud bylo vyvolání
    provedeno v zaměstnaneckém poměru, uvádí se pouze korporace.
 
-.. [54]
+.. [55]
    Používá se pro místo vzniku při popisu:
 
    a) analogového nosiče záznamu, který byl na určitém místě použit
@@ -2005,130 +2078,130 @@ Prvek je povinný pouze pro archivní pomůcku K.
    Pokud měl ateliér více poboček a není jasné, ve které z nich
    fotografie vznikla, místo fotografování se neuplatňuje.
 
-.. [55]
+.. [56]
    Používá se pro místo vzniku archiválie (tj. fotoalba, fotografie
    vyvolané z negativu či z digitální fotografie, při převodu z formátu
    RAW atp.), je-li odlišné od místa fotografování.
 
-.. [56]
+.. [57]
    Subjekty, které tvorbu financovaly.
 
-.. [57]
+.. [58]
    Zde subjekty, které si vytvoření filmových záznamů objednaly ve
    vztahu zákazník – dodavatel, nebo subjekty, jimž byly filmové záznamy
    dedikovány.
 
-.. [58]
+.. [59]
    Původní i použité hudby.
 
-.. [59]
+.. [60]
    Včetně dirigentů.
 
-.. [60]
+.. [61]
    Tvůrci výpravy, kostýmů, architekti atd. Dále tvůrci plakátů, obalů
    DVD apod., pokud nejsou tyto jednotky popisovány samostatně.
 
-.. [61]
+.. [62]
    Korporace – soubory včetně divadelních, hudebních, tanečních,
    šermířských, kaskadérských atp. Osoba/bytost – herci, dabéři,
    dubléři, tanečníci, zpěváci, moderátoři, reportéři, redaktoři,
    respondenti, soutěžící atd.
 
-.. [62]
+.. [63]
    Filmové laboratoře, postprodukční společnosti apod.
 
-.. [63]
+.. [64]
    Výrobce filmových pásů apod.
 
-.. [64]
+.. [65]
    Lokace, na nichž se natáčelo.
 
-.. [65]
+.. [66]
    Subjekty, které tvorbu financovaly.
 
-.. [66]
+.. [67]
    Zde subjekty, které si vytvoření zvukových záznamů objednaly ve
    vztahu zákazník – dodavatel, nebo subjekty, jimž byly zvukové záznamy
    dedikovány.
 
-.. [67]
-   Původní i použité hudby včetně autorů textové složky.
-
 .. [68]
-   Včetně dirigentů.
+   Původní i použité hudby včetně autorů textu.
 
 .. [69]
+   Včetně dirigentů.
+
+.. [70]
    Tvůrci plakátů, obalů DVD apod., pokud nejsou tyto jednotky
    popisovány samostatně.
 
-.. [70]
+.. [71]
    Korporace – divadelní, hudební soubory atp. Osoba/bytost – herci,
    dabéři, zpěváci, moderátoři, reportéři, redaktoři, respondenti,
    soutěžící atd.
 
-.. [71]
+.. [72]
    Zvuková studia, postprodukční společnosti apod.
 
-.. [72]
+.. [73]
    Výrobce zvukových pásů apod.
 
-.. [73]
+.. [74]
    Lokace, na nichž se natáčelo.
 
-.. [74]
+.. [75]
    Níže uvedené role se nepoužívají pro tvůrce dokumentů vložených nebo
    vlepených, které by při samostatném výskytu samy tvořily
    jednotlivosti, resp. evidenční jednotku. Tito tvůrci jsou, stejně
    jako uvedené dokumenty, evidováni na nižší úrovni popisu.
 
-.. [75]
+.. [76]
    Subjekty, kterým byl tisk dedikován.
 
-.. [76]
+.. [77]
    Vlastnictví se identifikuje pomocí supralibros, příjemeckých
    poznámek, ex libris apod.
 
-.. [77]
+.. [78]
    Tvůrci ilustrací, obálky apod.
 
-.. [78]
+.. [79]
    Výrobce nosiče záznamu (výrobce vazby, ručního papíru atp.)
    s výjimkou tiskáren.
 
-.. [79]
-   Používá se pro místo vzniku zničené archiválie, která byla předlohou
-   pro popisovanou kopii, jež ji nahrazuje.
-
 .. [80]
-   Včetně tvůrců štočků.
+   Používá se pro místo vzniku zaniklé archiválie, která byla předlohou
+   pro popisovanou kopii, jež ji nahrazuje.
 
 .. [81]
-   Používá se pro místo vzniku zničené archiválie, která byla předlohou
-   pro popisovanou kopii, jež ji nahrazuje.
+   Včetně tvůrců štočků.
 
 .. [82]
-   V I se povinně uvádí pouze zobrazené místo (území).
-
-.. [83]
-   Používá se pro místo vzniku zničené archiválie, která byla předlohou
+   Používá se pro místo vzniku zaniklé archiválie, která byla předlohou
    pro popisovanou kopii, jež ji nahrazuje.
 
+.. [83]
+   V I a K se povinně uvádí pouze zobrazené místo (území).
+
 .. [84]
-   Používá se pro místo vzniku zničené archiválie, která byla předlohou
+   Používá se pro místo vzniku zaniklé archiválie, která byla předlohou
    pro popisovanou kopii, jež ji nahrazuje.
 
 .. [85]
-   Používá se pro místo vzniku zničené archiválie, která byla předlohou
+   Používá se pro místo vzniku zaniklé archiválie, která byla předlohou
    pro popisovanou kopii, jež ji nahrazuje.
 
 .. [86]
-   V I se povinně uvádí pouze zobrazené místo (území).
-
-.. [87]
-   Používá se pro místo vzniku zničené archiválie, která byla předlohou
+   Používá se pro místo vzniku zaniklé archiválie, která byla předlohou
    pro popisovanou kopii, jež ji nahrazuje.
 
+.. [87]
+   V I a K se povinně uvádí pouze zobrazené místo (území).
+
 .. [88]
+   Používá se pro místo vzniku zaniklé archiválie, která byla předlohou
+   pro popisovanou kopii, jež ji nahrazuje.
+
+.. [89]
    Uvádí se i fyzická osoba, která faleristický předmět udělovala nebo
    propůjčovala z pověření korporace. Pokud se liší předávající od
    vydavatele, uvádějí se obě entity.

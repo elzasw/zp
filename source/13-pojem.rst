@@ -22,9 +22,11 @@ Podtřídy obecných pojmů
 Archivní taxonomická kategorie
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Obecné pojmy v této kategorii jsou přímou součástí jednostupňové nebo
+Obecné pojmy v této kategorii jsou přímou součástí jednostupňové, nebo
 dvoustupňové hierarchické struktury obecných pojmů, jsou její součástí
-a zároveň tuto strukturu tvoří.
+a zároveň tuto strukturu tvoří. Jedná se o soubor obecných pojmů
+reprezentujících jednotlivé sféry lidské existence a přírody, na které
+jsou napojovány všechny ostatní (netaxonomické) obecné pojmy.
 
 Základní struktura je dána (**viz přílohu č. 12**) a může být průběžně
 doplňována přesunem entit z podtřídy „netaxonomické obecné pojmy“.
@@ -98,7 +100,7 @@ popisovaných archiválií (blíže **viz pravidla v kapitole 6.2.4**).
    připojených částí
 
    **třída entit „obecný pojem“** – jde o návodný výčet, nemusí být
-   úplný (PREF):
+   úplný **(PREF)**:
 
    **narozeniny**
 
@@ -114,8 +116,12 @@ popisovaných archiválií (blíže **viz pravidla v kapitole 6.2.4**).
 
    **Epidemie cholery** *(Česko : 1836)*
 
+   **třída entit „geografický objekt“ (PREF):**
+
+   **Česko**
+
    **třída entit „obecný pojem“** – jde o návodný výčet, nemusí být
-   úplný (PREF):
+   úplný **(PREF)**:
 
    **epidemie**
 
@@ -128,17 +134,21 @@ popisovaných archiválií (blíže **viz pravidla v kapitole 6.2.4**).
 
    **třída entit „dílo/výtvor“ (PREF):**
 
-   **Karlovy Vary – Mariánské Lázně** *(Česko : železniční trať)*
+   **Karlovy Vary - Mariánské Lázně** *(Česko : železniční trať)*
+
+   **třída entit „geografický objekt“ (PREF):**
+
+   **Karlovarský kraj** *(Česko : kraj : 2000-)*
 
    **třída entit „obecný pojem“** – jde o návodný výčet, nemusí být
-   úplný (PREF):
+   úplný **(PREF)**:
 
    **výstavba**
 
    **železniční stavby**
 
-   **Jednotka popisu:** „Stanovení územního rozsahu pravomocí Okresního
-   národního výboru Karlovy Vary“
+   **Jednotka popisu:** „Stanovení nového územního rozsahu pravomocí
+   Okresního národního výboru Karlovy Vary v roce 1960“
 
    Připojené archivní autoritní záznamy:
 
@@ -152,15 +162,16 @@ popisovaných archiválií (blíže **viz pravidla v kapitole 6.2.4**).
    **Karlovy Vary** *(Česko : okres : 1960-)*
 
    **třída entit „obecný pojem“** – jde o návodný výčet, nemusí být
-   úplný (PREF):
+   úplný **(PREF)**:
 
-   **okresní národní výbory**
+   **okresní národní výbory** *(korporace : 1945-1990)*
 
-   **okresy**
+   **okresy** *(správní území)*
 
    **pravomoci**
 
-   **Jednotka popisu:** „Korespondence s Městským úřadem Kralovice“
+   **Jednotka popisu:** „Korespondence s Městským úřadem Kralovice v 1. polovině
+   20. století“
 
    Připojené archivní autoritní záznamy:
 
@@ -176,9 +187,9 @@ popisovaných archiválií (blíže **viz pravidla v kapitole 6.2.4**).
    v rozsahu původního města bez později připojených částí
 
    **třída entit „obecný pojem“ –** jde o návodný výčet, nemusí být
-   úplný (PREF):
+   úplný **(PREF)**:
 
-   **městské úřady**
+   **městské úřady** *(korporace)*
 
    **úřední korespondence**
 
@@ -187,15 +198,15 @@ popisovaných archiválií (blíže **viz pravidla v kapitole 6.2.4**).
    Připojené archivní autoritní záznamy:
 
    **třída entit „obecný pojem“** – jde o návodný výčet, nemusí být
-   úplný (PREF):
+   úplný **(PREF)**:
 
    **cizinci**
 
    **houslisté**
 
-   **Francouzi**
+   **Francouzi** *(obyvatelé státu)*
 
-   **ubytování** *(cestovní ruch)*
+   **ubytování** *(oblast cestovního ruchu)*
 
    Poznámka: entita Francie se v tomto případě nepoužívá, neboť se
    nejedná o ubytování na území Francie.
@@ -209,7 +220,7 @@ popisovaných archiválií (blíže **viz pravidla v kapitole 6.2.4**).
    **Olomoucké tvarůžky** *(sýr)*
 
    **třída entit „obecný pojem“** – jde o návodný výčet, nemusí být
-   úplný (PREF):
+   úplný **(PREF)**:
 
    **kvalita potravin**
 
@@ -217,7 +228,7 @@ popisovaných archiválií (blíže **viz pravidla v kapitole 6.2.4**).
 
    **sýry**
 
-   **testování** *(zkušebnictví)*
+   **testování** *(proces ve zkušebnictví)*
 
 13.2.2 Příklady netaxonomických obecných pojmů, zásady používání množného a jednotného čísla a variantních označení
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -262,7 +273,7 @@ Někdy však lze použít v preferovaném označení pouze jednotné číslo.
 2. Skupiny nepojmenovaných korporací
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Korporace označené obecným jménem (ne jednotkové třídy vyjádřené
+Korporace označené obecným jménem (ne jednotlivé konkrétní entity vyjádřené
 vlastními jmény); uvádí se v množném čísle.
 
    **Příklady PREF:**
@@ -331,6 +342,12 @@ Uvádí se v jednotném čísle.
 
    **akátové dřevo**
 
+   **daktyloskopie**
+
+   **leptání**
+
+   **marinování**
+
    **žula**
 
 7. Formy a žánry
@@ -360,10 +377,6 @@ obory a předměty.
    **dotační programy**
 
    **krádeže**
-
-   **leptání**
-
-   **marinování**
 
    **nemoci**
 
@@ -401,7 +414,7 @@ Uvádí se v jednotném čísle.
 
    **vlastenectví**
 
-   **teplotní roztažnost**
+   **teplotní roztažnost** *(fyzikální vlastnost)*
 
 10. Vědní disciplíny
 ^^^^^^^^^^^^^^^^^^^^
@@ -414,7 +427,7 @@ Uvádí se v jednotném čísle.
 
    **balneologie**
 
-   **matematika** *(věda)*
+   **matematika** *(nauka)*
 
    **zoologie**
 
@@ -471,7 +484,7 @@ Uvádí se v jednotném čísle.
 
    **láska** *(cit)*
 
-   **morálka**
+   **morálka** *(společenský jev)*
 
    **vlast**
 
@@ -481,14 +494,13 @@ Uvádí se v jednotném čísle.
 Klasifikující jména, která, na rozdíl od obecných jmen živočichů
 a rostlin, zařazují živé organismy do hierarchického uspořádání.
 
-Nepatří sem šlechtěná plemena a odrůdy, která patří do třídy
-„dílo/výtvor“.
+Nepatří sem šlechtěná plemena a odrůdy, které patří do třídy „dílo/výtvor“.
 
 Uvádí se v jednotném čísle.
 
    **Příklady PREF:**
 
-   **homo sapiens** + VAR: *člověk rozumný*
+   **člověk moudrý** + VAR: *homo sapiens*
 
    **otakárek fenyklový**
 
@@ -531,7 +543,7 @@ přístupový bod 2: **podniky** *(korporace)* – archivní taxonomická
 kategorie „hospodářství“
 
 V uvedených případech není třeba vytvářet víceslovné obecné pojmy
-„ředitelé škol“ apod., ani používat obecný doplněk „ředitelé (školy)“
+„ředitelé škol“ apod. ani používat obecný doplněk „ředitelé (školy)“
 apod. Je totiž zachováno preferované jednoslovné označení a jedinečnost
 záznamů, aniž by byla narušena srozumitelnost. Ani archivní taxonomické
 kategorie nejsou z hlediska výsledků vyhledávání v logickém rozporu.
@@ -581,18 +593,18 @@ jednoznačně zařadit do jedné archivní taxonomické kategorie.
 
    **operace srdce**
 
-   **hlavy šroubů**
+   **hlavy svalů**
 
-   **záznamové hlavy**
+   **komínové hlavy**
 
-   Polysémní slovo „operace“ a „hlavy“ patří do různých archivních
-   taxonomických kategorií a je nutné jej zařadit do každé z nich.
-   Upřesnění vytvořením dalších přístupových bodů nebo použití obecného
+   Polysémní slova „operace“ a „hlavy“ patří do různých archivních
+   taxonomických kategorií a je nutné je zařadit do každé z nich. Upřesnění
+   vytvořením dalších přístupových bodů nebo použití obecného
    doplňku je méně vhodné.
 
    **Příklady použití obecného doplňku u homonym:**
 
-   **matematika** *(věda)*
+   **matematika** *(nauka)*
 
    **matematika** *(vyučovací předmět)*
 
@@ -611,7 +623,8 @@ jednoznačně zařadit do jedné archivní taxonomické kategorie.
    víceslovného termínu je méně vhodné.
 
 **3. Vytvoření více vztahů „taxonomická kategorie“** pro termín, který
-lze zařadit do více archivních taxonomických kategorií.
+lze zařadit do více archivních taxonomických kategorií (**viz kapitolu
+13.3.7**).
 
 Součásti a prvky popisu pojmu
 ----------------------------------
@@ -623,19 +636,19 @@ Označení se vytváří slovně nebo zkratkou. Musí být jednoznačné,
 spolehlivé, stručné, výstižné, použitelné a má být zařaditelné do
 archivní taxonomické kategorie (viz výše). Má mít, pokud možno, formu
 substantiva nebo slovního spojení, a to vždy v přirozeném pořadí slov
-(„základní školy“ nikoli „školy základní“). Invertované tvary (obrácený
+(„základní školy“, nikoli „školy základní“). Invertované tvary (obrácený
 slovosled) se uvádějí jako variantní označení.
 
 Respektuje se kodifikovaný pravopisný tvar, pravopisné dublety se
 uvádějí jako variantní označení (např. PREF: **filozofie**; VAR:
 *filosofie*).
 
-Základem označení je substantivum v 1. pádě. Modifikátor má podobu:
+Základem označení je substantivum v 1. pádě. Zpřesnění má podobu:
 
 a) obecného doplňku – např. „\ **školy** *(stavby)*\ “,
 
-b) adjektiva („\ **znalostní databáze**\ “; čárka oddělující základní
-výraz od modifikujícího adjektiva se nepoužívá),
+b) adjektiva („\ **znalostní databáze**\ “; čárka oddělující základní výraz od
+   zpřesňujícího adjektiva se nepoužívá),
 
 c) předložkové vazby („\ **skok do výšky**\ “),
 
@@ -644,21 +657,23 @@ dítěte**\ “, „\ **hod oštěpem**\ “),
 
 e) příslovce („\ **velmi krátké vlny**\ “).
 
-Obecným pojmem může být i sloveso („\ **nepokradeš**\ “).
+Obecným pojmem může být i sloveso, např. „\ **nepokradeš** *(morální
+zásada)*\ “.
 
 Zkratka představuje označení vytvořené vypuštěním slov nebo písmen
-z delší podoby pojmenování a označující tentýž pojem. Dělí se na
-zkratkové slovo, resp. akronym („\ **radar**\ “), iniciálovou zkratku
-(„\ **DNA**\ “, „\ **DIČ**\ “) a useknutý termín („kilo“, „krimi“, „zoo“
-– spadají do hovorového stylu a uvádějí se jako variantní označení – typ
-formy jména „přezdívka/zlidovělá podoba“, resp. „zlidovělá podoba“).
+z delší podoby pojmenování a označující tentýž pojem. Zkratky se dělí
+na zkratková slova, resp. akronymy („\ **radar**\ “, „\ **laser**\ “)
+a iniciálové zkratky („\ **DNA**\ “, „\ **DIČ**\ “). Za zkratky se
+nepovažují useknuté termíny, např. „\ *kilo*\ “, „\ *krimi*\ “, které
+patří mezi typy formy jména „zlidovělá podoba“ (**srov. kapitolu 6.3.5
+Označení, zde Typ formy jména**).
 
 Používají se převážně malá písmena. Velká písmena se používají:
 
 a) jsou-li součástí označení obecného pojmu vlastní jména (např.
 „\ **Češi**\ “, „\ **Thaletova věta**\ “),
 
-b) u zkratek a akronymů.
+b) u iniciálových zkratek.
 
 Preferované označení:
 ^^^^^^^^^^^^^^^^^^^^^
@@ -678,10 +693,11 @@ s rovnocenným významem, upřednostňuje se české označení. V případě,
 je běžně používáno pouze cizojazyčné označení, může se jako preferované
 uvést toto s označením jazyka.
 
-Jako variantní označení se mohou uvést deskriptory jiných systémů (např.
-deskriptory Český teologický tezaurus, EuroVoc, Polytematický
-strukturovaný heslář) pouze tehdy, pokud je možné označit, podle kterých
-pravidel (systému) je deskriptor tvořen.
+Jako variantní označení se mohou uvést deskriptory jiných systémů
+(např. Český teologický tezaurus, EuroVoc, Polytematický strukturovaný
+heslář) pouze tehdy, pokud je možné označit, podle kterých pravidel
+(systému) je deskriptor tvořen (**viz kapitolu 6.3.5, zde Forma
+označení, bod 2**).
 
 Doplněk
 '''''''
@@ -698,11 +714,15 @@ Typy doplňků a jejich pořadí:
 **Povinnost:** povinný PP za určitých okolností, v ostatních případech
 se neuvádí.
 
-**Pravidla:** zpřesňující modifikátor, např. obor – typicky se používá
-pro rozlišení homonym a polysémních slov (**viz kapitolu 13.2.3, bod
-2.**).
+**Pravidla:** Slouží k odlišení a k přesnějšímu vymezení daného
+obecného pojmu. Jako obecný doplněk se používá např. obor – pro
+rozlišení homonym a polysémních slov (**viz kapitolu 13.2.3, bod 2**).
 
    **Příklady PREF:**
+
+   **komise** *(obecní správa)*
+
+   **etické komise**
 
    **divadla** *(stavby)*
 
@@ -720,18 +740,18 @@ pro rozlišení homonym a polysémních slov (**viz kapitolu 13.2.3, bod
 **Povinnost:** povinný PP za určitých okolností, v ostatních případech
 se neuvádí.
 
-**Pravidla:** zpřesňující modifikátor, typicky se používá pro rozlišení
-odlišení různých etap vývoje úřadů:
+**Pravidla:** zpřesňující časový údaj, typicky se používá pro odlišení
+různých etap vývoje úřadů:
 
    **Příklady PREF:**
 
-   **obecní úřady** *(1850-1945)*
+   **obecní úřady** *(korporace : 1850-1945)*
 
-   **obecní úřady** *(1990-)*
+   **obecní úřady** *(korporace : 1990-)*
 
-   **okresní národní výbory** *(1918-1919)*
+   **okresní národní výbory** *(korporace : 1918)*
 
-   **okresní národní výbory** *(1945-1990)*
+   **okresní národní výbory** *(korporace : 1945-1990)*
 
 Typ formy jména
 '''''''''''''''
@@ -853,8 +873,8 @@ platnosti.
    vědeckofantastické drama*
 
    obecný pojem: **helénismus,** *období starověkých dějin antického
-   Středomoří a Předního východu v době od poloviny 4. st. př. n. l. -
-   konce 1. st. př. n. l.*
+   Středomoří a Předního východu v době od poloviny 4. st. př. n. l. do
+   konce 1. st. př. n. l.*
 
    datace začátku platnosti: *1836*
 
@@ -893,7 +913,7 @@ přesné datum známo, může se uvést kvalifikovaný odhad.
 **Povinnost:** nepovinné.
 
 **Pravidla:** dokument (vztah) – vazba na záznam dokumentu, který se
-týká počátku platnosti.
+týká konce platnosti.
 
 3. Poznámka k události Konec platnosti
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -913,8 +933,8 @@ Popis (obecného pojmu)
 
 **Povinnost:** nepovinný PP.
 
-**Pravidla:** popis (definice) obecného pojmu v širším rozsahu než
-umožňuje stručná charakteristika.
+**Pravidla:** popis (definice) obecného pojmu v širším rozsahu, než umožňuje
+stručná charakteristika.
 
 Dějiny
 ~~~~~~~~~~~~~
@@ -942,7 +962,7 @@ Vyplňuje se:
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 a) taxonomická kategorie (vztah) – vztah slouží k hierarchizaci
-a systemizaci obecných pojmů a k udržení vzájemných vazeb mezi pojmy.
+a systematizaci obecných pojmů a k udržení vzájemných vazeb mezi pojmy.
 Takto tvořená hierarchie je řízená a komplexnější oproti paralelním
 hierarchiím tvořeným vztahem „nadřazený pojem“. Taxonomii kontroluje
 a stanovuje Kolegium. Tvoří se vazbou na záznam nadřazeného pojmu
@@ -952,15 +972,14 @@ kategoriím první a druhé úrovně.
 
 **Povinnost:** povinný vztah.
 
-b) nadřazený pojem (vztah) – vazba na záznam nadřazeného pojmu. Tento
-prvek popisu je používán pouze u podtřídy „netaxonomické obecné pojmy“.
-Slouží k vytvoření nezávislých/paralelních netaxonomických hierarchií.
-Například „\ **hydroplány**\ “ → „\ **letouny**\ “.
+b) nadřazený pojem (vztah) – vazba na záznam nadřazeného pojmu. Slouží
+k vytvoření nezávislých/paralelních hierarchií. Například
+„\ **hydroplány**\ “ → „\ **letouny**\ “.
 
 c) související entita (vztah) – vazba na jinou související entitu
-z různých tříd kromě třídy „obecný pojem“,
+z různých tříd kromě třídy „obecný pojem“.
 
-d) související pojem (vztah) – vazba na jiný související pojem z třídy
+d) související pojem (vztah) – vazba na jiný související pojem ze třídy
 „obecný pojem“. Například „\ **numizmatika**\ “ – „\ **mince**\ “.
 
 Kódované údaje (identifikátory)
@@ -968,5 +987,5 @@ Kódované údaje (identifikátory)
 
 **Povinnost:** doporučená část záznamu entity.
 
-**Pravidla:** Uvádí se identifikátor „Kód kategorie“ u entit podtřídy
-„archivní taxonomická kategorie“. Identifikátor stanovuje Kolegium.
+**Pravidla:** Uvádí se identifikátor „Kód archivní taxonomické
+kategorie“ u entit podtřídy „archivní taxonomická kategorie“. Identifikátor stanovuje Kolegium.

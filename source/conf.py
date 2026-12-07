@@ -6,8 +6,8 @@
 # -- Project information -----------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
-project = 'Základní pravidla 3.1'
-copyright = '2020-2023'
+project = 'Základní pravidla 3.2'
+copyright = '2020-2026'
 author = ''
 
 

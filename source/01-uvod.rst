@@ -14,30 +14,33 @@ archivních autoritních záznamů a vytváření přístupových bodů.
 Důvod vydání
 ----------------
 
-Toto vydání ZP vychází ze zkušeností s implementací prvního a druhého
-vydání ZP (2013 a 2015) do archivní praxe, která mimo jiné poukázala na
+Toto vydání ZP vychází ze zkušeností s implementací prvního, druhého
+a třetího vydání ZP (2013, 2015 a 2021/2022) do archivní praxe, která mimo jiné poukázala na
 význam sdílených a kooperativně vytvářených archivních autoritních
 záznamů v rámci sítě českých archivů a vybraných kulturně vědeckých
-institucí, které mají ve své péči archiválie. Cílem tohoto popisu je
-zrychlení, zjednodušení a zpřesnění jmenovaných procesů v oblasti popisu
-entit. ZP původně počítala s nasazením projektu Interoperabilita
+institucí, které mají ve své péči archiválie. Cílem je zrychlení,
+zjednodušení a zpřesnění jmenovaných procesů v oblasti popisu entit
+i celkového zpracování archivních souborů. ZP původně počítala s nasazením projektu Interoperabilita
 v paměťových institucích (dále jen „INTERPI“), potřeby archivní komunity
 si však vyžádaly specifické řešení. Dále ZP reflektují proces vydávání
-metodických pokynů pro zpracování jednotlivých typů archivních souborů.
+metodických pokynů pro zpracování jednotlivých typů archivních souborů,
+dosavadní zkušenosti s publikací archivního popisu a postupující
+standardizaci v oblasti komunikace pořádacích aplikací se systémy
+digitálních archivů.
 
 Vazba na jiné standardy, metodiky a informační systémy
 ----------------------------------------------------------
 
-ZP nadále vychází ze Všeobecného mezinárodního standardu pro archivní
+ZP nadále vycházejí ze Všeobecného mezinárodního standardu pro archivní
 popis ISAD(G), Mezinárodního standardu pro archivní autoritní záznamy
-korporací, osob a rodů ISAAR(CPF) a Me­zinárodního standardu pro popis
-archivů a kulturně vědeckých institucí, které uchovávají archiválie
-ISDIAH, a tyto normy dále rozvádí. Struktura záznamu původce je českou
+korporací, osob a rodů ISAAR(CPF) a Mezinárodního standardu pro popis
+archivů a kulturně vědeckých institucí, které uchovávají archiválie,
+ISDIAH, a tyto normy dále rozvádějí. Struktura záznamu původce je českou
 modifikací mezinárodního standardu ISAAR(CPF), což je standard pro
 tvorbu záznamů korporací, osob a rodů v oboru archivnictví, vydaný
 Mezinárodní archivní radou.
 
-ZP dále vychází ze zásad společných všem nebo většině metodických pokynů
+ZP dále vycházejí ze zásad společných všem nebo většině metodických pokynů
 ke zpracování jednotlivých typů archivních souborů, které ve větší míře
 začaly vznikat po roce 2013, a zohledňují výsledky projektu INTERPI.
 
@@ -69,9 +72,9 @@ u digitálního archivu na digitální archiválie).
 
 Správu a provoz IS CAM upravuje **příloha č. 7** a jiné předpisy.
 
-Podstatnější změny těchto pravidel oproti vydání ZP 3.0 jsou vyznačeny
-červeným písmem, nepodstatné změny, jako jsou opravy překlepů nebo nově
-doplněné či upravené příklady a komentáře, vyznačeny nejsou.
+Věcné a jiné podstatnější změny těchto pravidel oproti vydání ZP 3.1
+jsou vyznačeny červeným písmem. Běžné opravy pravopisu, překlepů a jiné
+podobné změny vyznačeny nejsou.
 
 Struktura metodiky
 ----------------------
@@ -139,7 +142,7 @@ archiválie a pečují o ně, je specifikován standardem ISDIAH.
 Základní text pravidel doplňují přílohy obsahující především konkrétní
 příklady aplikace ZP. Vzhledem k rozsahu některých dokumentů a různé
 míře očekávaného využívání byl u části příloh zvolen způsob zveřejnění
-formou souboru stažitelného na stránkách ministerstva vnitra. Přímo
+formou souboru stažitelného na stránkách Ministerstva vnitra. Přímo
 v tomto textu jsou prezentovány například ukázky jednotek a úrovní
 popisu pro jednotlivé druhy archiválií a evidenčních jednotek a příklady
 popisu původců a archivních autoritních záznamů. Uveden je i výběr

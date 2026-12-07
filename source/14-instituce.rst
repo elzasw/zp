@@ -16,7 +16,7 @@ sestavit jednotný popis institucí, který je možné využít k vytvoření
 podrobného adresáře archivů a kulturně vědeckých institucí na národní
 úrovni. Účel adresáře spočívá v možnosti poskytnout veřejnosti na jednom
 místě základní informace o příslušných institucích doplněné
-o nejrůznější kontakty tak, aby se potencionální zájemci o výzkum snadno
+o nejrůznější kontakty tak, aby se potenciální zájemci o výzkum snadno
 zorientovali v síti archivů a dalších paměťových institucí pečujících
 o archiválie.
 
@@ -81,7 +81,7 @@ aktuálností informací, které obsahují.
 | **Popis instituce –   | **Podrobnější charakteristika     |        |                 | **Prvek ISDIAH**  | **Závaznost** |
 | elementy popisu**     | elementu popisu**                 |        |                 |                   |               |
 +-----------------------+-----------------------------------+--------+-----------------+-------------------+---------------+
-| **1.1 Oblasti         |                                   |        |                 | **5.1**           | **P**         |
+| **1.1 Oblast          |                                   |        |                 | **5.1**           | **P**         |
 | identity**            |                                   |        |                 |                   |               |
 +-----------------------+-----------------------------------+--------+-----------------+-------------------+---------------+
 | 1.1.1 Identifikátor   |                                   |        |                 | 5.1.1             | P             |
@@ -100,6 +100,9 @@ aktuálností informací, které obsahují.
 +-----------------------+-----------------------------------+--------+-----------------+-------------------+---------------+
 | **1.2 Oblast          |                                   |        |                 | **5.2**           | **P**         |
 | kontaktů**            |                                   |        |                 |                   |               |
++-----------------------+-----------------------------------+--------+-----------------+-------------------+---------------+
+| 1.2.1 Umístění a      |                                   |        |                 | 5.2.1             | P             |
+| adresa (adresy)       |                                   |        |                 |                   |               |
 +-----------------------+-----------------------------------+--------+-----------------+-------------------+---------------+
 | 1.2.1.1 Typ adresy    | Poštovní adresa/sídlo/druhá       |        |                 | 5.2.1             | P             |
 | a její pořadí         | badatelna apod.                   |        |                 |                   |               |
@@ -131,7 +134,8 @@ aktuálností informací, které obsahují.
 +-----------------------+-----------------------------------+--------+-----------------+-------------------+---------------+
 | 1.2.2.1 Telefon       |                                   |        |                 | 5.2.2             | P             |
 +-----------------------+-----------------------------------+--------+-----------------+-------------------+---------------+
-| 1.2.2.2 Fax           |                                   |        |                 | 5.2.2             | P             |
+| 1.2.2.2 Fax           |                                   |        |                 | 5.2.2             | P (pokud      |
+|                       |                                   |        |                 |                   | existuje)     |
 +-----------------------+-----------------------------------+--------+-----------------+-------------------+---------------+
 | 1.2.2.3 E-mail        |                                   |        |                 | 5.2.2             | P             |
 +-----------------------+-----------------------------------+--------+-----------------+-------------------+---------------+
@@ -173,9 +177,9 @@ aktuálností informací, které obsahují.
 | historické vazby      |                                   |        |                 |                   |               |
 +-----------------------+-----------------------------------+--------+-----------------+-------------------+---------------+
 | 1.3.2 Mandáty/Zdroje  |                                   |        |                 | 5.3.3             | P             |
-| autority (Uvádí se    |                                   |        |                 |                   |               |
+| autority (Uvádějí se  |                                   |        |                 |                   |               |
 | zdroje, ze kterých    |                                   |        |                 |                   |               |
-| vyplývají, pravomoci, |                                   |        |                 |                   |               |
+| vyplývají pravomoci,  |                                   |        |                 |                   |               |
 | věcná i teritoriální  |                                   |        |                 |                   |               |
 | působnost atd.        |                                   |        |                 |                   |               |
 | Zpravidla je uváděna  |                                   |        |                 |                   |               |
@@ -237,7 +241,7 @@ aktuálností informací, které obsahují.
 | (parkoviště, výtah,   |                                   |        |                 |                   |               |
 | dopravník pro osoby   |                                   |        |                 |                   |               |
 | s fyzickým postižením |                                   |        |                 |                   |               |
-| apod.) Údaj byl po    |                                   |        |                 |                   |               |
+| apod.). Údaj byl po   |                                   |        |                 |                   |               |
 | diskusi rozdělen do   |                                   |        |                 |                   |               |
 | bodů 1.4.4.1,         |                                   |        |                 |                   |               |
 | 1.4.4.2, 1.4.4.3.)    |                                   |        |                 |                   |               |
@@ -291,7 +295,7 @@ aktuálností informací, které obsahují.
 +-----------------------+-----------------------------------+--------+-----------------+-------------------+---------------+
 | 1.5.1.4.9 Další       | Povolení vlastníka                |        |                 | 5.5.1             | V             |
 | podmínky nutné        |                                   |        |                 |                   |               |
-| k zpřístupnění        |                                   |        |                 |                   |               |
+| ke zpřístupnění       |                                   |        |                 |                   |               |
 | archiválií            |                                   |        |                 |                   |               |
 +-----------------------+-----------------------------------+--------+-----------------+-------------------+---------------+
 | 1.5.2 Reprodukční     |                                   |        |                 | 5.5.2             | **P**         |
@@ -324,14 +328,14 @@ aktuálností informací, které obsahují.
 |                       | z produkce archivů a odboru       |        |                 |                   |               |
 |                       | archivní správy a spisové služby  |        |                 |                   |               |
 |                       | MV. Archiv pravidelně pořádá      |        |                 |                   |               |
-|                       | výstavy s regionální tématikou.   |        |                 |                   |               |
+|                       | výstavy s regionální tematikou.   |        |                 |                   |               |
 +-----------------------+-----------------------------------+--------+-----------------+-------------------+---------------+
 | **1.6 Oblast          |                                   |        |                 | **5.6**           | **P**         |
 | kontroly** (uváděny   |                                   |        |                 |                   |               |
 | jsou údaje nezbytné   |                                   |        |                 |                   |               |
 | pro identifikaci      |                                   |        |                 |                   |               |
-| záznamu na místní     |                                   |        |                 |                   |               |
-| a lokální úrovni)     |                                   |        |                 |                   |               |
+| záznamu na lokální    |                                   |        |                 |                   |               |
+| úrovni)               |                                   |        |                 |                   |               |
 +-----------------------+-----------------------------------+--------+-----------------+-------------------+---------------+
 | 1.6.1 Identifikátor   |                                   |        |                 | 5.6.1             | P             |
 | popisu                |                                   |        |                 |                   |               |
