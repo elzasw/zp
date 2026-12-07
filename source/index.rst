@@ -25,6 +25,15 @@ Příloha metodického pokynu odboru archivní správy a spisové služby, kter�
    14-instituce.rst
 
 
+.. Přílohy se nečíslují (stejně jako v HTML). LaTeX číslování podle
+   :numbered: u jednotlivých toctree nerozlišuje a číslo by dostaly všechny
+   kapitoly, proto se pro PDF před přílohami číslování vypíná.
+
+.. raw:: latex
+
+   \setcounter{secnumdepth}{-1}
+
+
 .. toctree::
    :includehidden:
    :maxdepth: 2
