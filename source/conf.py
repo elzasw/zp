@@ -41,6 +41,10 @@ html_theme = 'sphinx_rtd_theme'
 html_static_path = ['_static']
 # These paths are either relative to html_static_path
 # or fully qualified paths (eg. https://...)
+html_js_files = [
+    # Fixes the sidebar no longer following the page after a link click.
+    'js/nav-fix.js',
+]
 html_css_files = [
     'css/custom.css',
 ]

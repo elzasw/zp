@@ -1,3 +1,17 @@
 ﻿.wy-nav-content {
     max-width: 1200px !important; /* Adjust the width as needed */
 }
+
+/* Sidebar navigation: show its scrollbar. The theme makes the scroll area
+   20px wider than the sidebar, which hides the scrollbar, so the long menu
+   (collapse_navigation = False) has no visible way to scroll. */
+.wy-side-scroll {
+    width: auto;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #6a6a6a #343131;
+}
+.wy-side-nav-search,
+.wy-menu-vertical {
+    width: auto;
+}
